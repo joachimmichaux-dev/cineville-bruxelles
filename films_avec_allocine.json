@@ -1,57 +1,5 @@
 [
   {
-    "titre": "18 Holes to Paradise",
-    "annee": 2026,
-    "duree_minutes": 107,
-    "realisateurs": [
-      "Joao Nuno Pinto"
-    ],
-    "synopsis": "Dans un domaine portugais ravagé par la sécheresse, les propriétaires et le personnel racontent la même histoire sous des angles inconciliables, dévoilant ainsi un monde fracturé au bord de l’effondrement. Quand la lutte des classes et le dérèglement climatique s’embrasent sur fond d’implosion familiale.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/aab86b5a-7495-4e16-bee1-b950697cf7fe.png",
-    "seances": [
-      {
-        "heure": "03/12 19:15",
-        "cinema": "Aventure"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000033372",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000033372/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000033372/critiques/spectateurs/",
-      "note_moyenne_spectateurs": null,
-      "nb_notes_spectateurs": null
-    }
-  },
-  {
-    "titre": "2m²",
-    "annee": 2026,
-    "duree_minutes": 80,
-    "realisateurs": [
-      "Volkan Uce"
-    ],
-    "synopsis": "Dans 2m², le réalisateur Volkan Üce suit l’équilibre délicat entre religion et commerce chez un entrepreneur de pompes funèbres turc en Belgique et son homologue en Turquie. Chaque décès soulève une question fondamentale après une vie partagée entre deux pays et deux cultures : où appartient-on, où souhaite-t-on être enterré, dans quels deux mètres carrés ?",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/df2f88fb-da3a-4bc9-b922-c023977e0393.jpg",
-    "seances": [
-      {
-        "heure": "03/12 19:00",
-        "cinema": "Aventure"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000037552",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000037552/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000037552/critiques/spectateurs/",
-      "note_moyenne_spectateurs": null,
-      "nb_notes_spectateurs": null
-    }
-  },
-  {
     "titre": "A HipHop Minute",
     "annee": 2024,
     "duree_minutes": 91,
@@ -76,10 +24,6 @@
     "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6e4bf2c-d3ac-44b7-9601-5f847c59ce70.jpg",
     "seances": [
-      {
-        "heure": "03/12 12:40",
-        "cinema": "Aventure"
-      },
       {
         "heure": "05/12 13:00",
         "cinema": "Le Stockel"
@@ -113,8 +57,14 @@
       "allocine_id": "313265",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-313265/critiques/presse/",
       "note_moyenne_presse": 3.2,
-      "nb_critiques_presse": 21,
+      "nb_critiques_presse": 26,
       "critiques_presse": [
+        {
+          "titre_presse": "20 Minutes",
+          "note": 4.0,
+          "auteur": "Caroline Vié",
+          "citation": "L’humour qui fait partie de l’ADN d’Astérix est toujours présent dans cette comédie animée conçue pour toute la famille."
+        },
         {
           "titre_presse": "Abus de Ciné",
           "note": 4.0,
@@ -182,6 +132,18 @@
           "citation": "Qu’on se rassure, l’esprit est bien là, entre deux gags et trois jeux de mots. Christian Clavier renoue avec Astérix (au doublage). Et le film prône la réconciliation garçons-filles, en même temps que l’entraide entre les peuples."
         },
         {
+          "titre_presse": "Le Journal du Dimanche",
+          "note": 3.0,
+          "auteur": "Stéphanie Belpêche",
+          "citation": "Le scénario original, ancré dans la modernité et très référencé (on pense notamment à la saga \"Black Panther\" de Marvel), est signé Alexandre de La Patellière et Matthieu Delaporte (\"Le Comte de Monte Cristo\"), tandis que le réalisateur Alexandre Heboyan mêle plusieurs techniques d’animation pour rendre ce récit d’aventures sur l’amitié et la parentalité le plus dynamique possible."
+        },
+        {
+          "titre_presse": "Les Fiches du Cinéma",
+          "note": 3.0,
+          "auteur": "Violette Messager",
+          "citation": "Cette nouvelle aventure originale prend place en Nubie - l’occasion de rendre l’univers du Gaulois plus contemporain et inclusif. En dépit de quelques faiblesses, le film propose une aventure rafraîchissante, drôle et rythmée."
+        },
+        {
           "titre_presse": "Les Inrockuptibles",
           "note": 3.0,
           "auteur": "Théo Ribeton",
@@ -192,6 +154,12 @@
           "note": 3.0,
           "auteur": "Cédric Coppola",
           "citation": "Un périple solide, donc, agréable à l’œil (mais loin des standards actuels voire même de la patte 2D des volets datant des années 1960/1970), qui compense ses baisses de régime par sa bonne humeur générale et sa succession de trouvailles malicieusement glissées par les scénaristes."
+        },
+        {
+          "titre_presse": "Paris Match",
+          "note": 3.0,
+          "auteur": "Yannick Vely",
+          "citation": "Scénaristes expérimentés, Alexandre De La Patellière et Matthieu Delaporte (« Le Comte de Monte-Cristo ») reviennent aux fondamentaux de la bande dessinée sans forcer le trait : une histoire de potion magique avec un ingrédient mystère qu'il faut retrouver, promesse d’un voyage en Terre inconnue avec un message dans l’air du temps à destination des petits et des grands enfants (...)."
         },
         {
           "titre_presse": "Première",
@@ -236,6 +204,12 @@
           "citation": "La nouvelle aventure des célèbres personnages de Goscinny et Uderzo peine à réinventer la série dans son humour et ses péripéties."
         },
         {
+          "titre_presse": "Les Echos",
+          "note": 2.0,
+          "auteur": "Chloé Caye",
+          "citation": "Malgré le dépaysement et de nouveaux scénaristes aux commandes, la saga animée commence à s'essouffler."
+        },
+        {
           "titre_presse": "Le Figaro",
           "note": 1.0,
           "auteur": "Olivier Delcroix",
@@ -244,25 +218,8 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-313265/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 124
+      "nb_notes_spectateurs": 163
     }
-  },
-  {
-    "titre": "Au nom de Safia",
-    "annee": 2026,
-    "duree_minutes": 74,
-    "realisateurs": [
-      "Safia Kessas"
-    ],
-    "synopsis": "En Algérie, le silence se transmet comme un héritage. La réalisatrice Safia Kessas part sur les traces d’une autre Safia, sa tante tuée par des soldats français pendant la guerre. Tout au long de son parcours, elle rencontre des mères, des filles, des femmes qui ont appris à se taire pour survivre.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3c9df07e-b9d6-47b0-9b86-e3f4217c8ac0.jpg",
-    "seances": [
-      {
-        "heure": "03/12 19:00",
-        "cinema": "Palace"
-      }
-    ],
-    "allocine": null
   },
   {
     "titre": "Au nom de la loi",
@@ -383,10 +340,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6dc9d4d7-0331-41a9-a7aa-a23f55cfabb4.jpg",
     "seances": [
       {
-        "heure": "03/12 16:40",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "04/12 20:45",
         "cinema": "Le Stockel"
       },
@@ -426,14 +379,20 @@
     "allocine": {
       "allocine_id": "1000021740",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000021740/critiques/presse/",
-      "note_moyenne_presse": 3.1,
-      "nb_critiques_presse": 24,
+      "note_moyenne_presse": 3.2,
+      "nb_critiques_presse": 25,
       "critiques_presse": [
         {
           "titre_presse": "Voici",
           "note": 5.0,
           "auteur": "La Rédaction",
           "citation": "Un petit bonheur, qui rappelle le charisme captivant de son acteur principal."
+        },
+        {
+          "titre_presse": "20 Minutes",
+          "note": 4.0,
+          "auteur": "Caroline Vié",
+          "citation": "Si vous aimez Pedro Pascal, vous allez vous pourlécher les babines devant Behemoth ! de Tony Gilroy. L’acteur est presque de tous les plans de ce film qui est une ode à son talent. Si vous peinez à le supporter, passez votre chemin pour la même raison. Le réalisateur scénariste a conçu cette histoire d’un violoncelliste aussi doué pour son métier que nul dans sa vie personnelle."
         },
         {
           "titre_presse": "Cahiers du Cinéma",
@@ -575,8 +534,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000021740/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.0,
-      "nb_notes_spectateurs": 7
+      "note_moyenne_spectateurs": 2.9,
+      "nb_notes_spectateurs": 52
     }
   },
   {
@@ -811,7 +770,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-312529/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 366
+      "nb_notes_spectateurs": 382
     }
   },
   {
@@ -864,7 +823,7 @@
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-15408/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 4687
+      "nb_notes_spectateurs": 4688
     }
   },
   {
@@ -875,10 +834,6 @@
     "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Mais le clan Roussel n’est pas exactement comme les autres: France, l’impressionnante maîtresse de maison, est la directrice d’un prestigieux festival de photographie. Autour d’elle gravitent un amant tout aussi brillant et cultivé, un père professeur de philosophie, un fils journaliste, une sœur professeur aux beaux-arts et un neveu en prépa littéraire. Stan découvre alors la tradition familiale: à chaque anniversaire de France, on lance une partie de Trivial Pursuit. Il sait qu’il n’a aucune chance face à ces érudits biberonnés à la culture, mais il n’a pas le choix: toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner? Après tout ce n’est qu’un jeu de société…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0c2ebd59-87f1-4967-a244-339637e4c78b.jpg",
     "seances": [
-      {
-        "heure": "03/12 15:25",
-        "cinema": "Aventure"
-      },
       {
         "heure": "04/12 18:00",
         "cinema": "Aventure"
@@ -1101,7 +1056,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-316136/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 1427
+      "nb_notes_spectateurs": 1464
     }
   },
   {
@@ -1127,7 +1082,7 @@
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000040300/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 99
+      "nb_notes_spectateurs": 101
     }
   },
   {
@@ -1181,10 +1136,6 @@
     "synopsis": "Claude, 76 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a59a6b64-b5d9-43f4-a822-13534178c9af.jpg",
     "seances": [
-      {
-        "heure": "03/12 17:45",
-        "cinema": "Le Stockel"
-      },
       {
         "heure": "06/12 18:25",
         "cinema": "Le Stockel"
@@ -1240,8 +1191,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000038378/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 32
+      "note_moyenne_spectateurs": 3.1,
+      "nb_notes_spectateurs": 121
     }
   },
   {
@@ -1254,22 +1205,6 @@
     "synopsis": "Un organisateur de soirées new-yorkais, adepte de la fête, voit son mode de vie trépidant bouleversé par l'arrivée d'un fils de 10 ans dont il ignorait l'existence.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
-      {
-        "heure": "03/12 15:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "03/12 16:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "03/12 20:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "03/12 21:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "04/12 11:30",
         "cinema": "Palace"
@@ -1614,7 +1549,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000036932/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 1940
+      "nb_notes_spectateurs": 1967
     }
   },
   {
@@ -1625,10 +1560,6 @@
     "synopsis": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1fe0bb9e-5799-45df-93ba-869af060ab33.png",
     "seances": [
-      {
-        "heure": "03/12 14:00",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "04/12 18:00",
         "cinema": "Vendôme"
@@ -1793,23 +1724,8 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000043822/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.2,
-      "nb_notes_spectateurs": 228
+      "nb_notes_spectateurs": 233
     }
-  },
-  {
-    "titre": "Coup de coeur du court 2",
-    "annee": 0,
-    "duree_minutes": 0,
-    "realisateurs": [],
-    "synopsis": "Nous vous proposons deux séances de courts métrages pour voyager d’une rive à l’autre de la Méditerranée vers des récits évocateurs et des personnages hauts en couleur à travers des formes cinématographiques variées. Les 12 courts métrages sélectionnés seront autant de découvertes, avec quelques co-productions belges!",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b561a9f2-15d5-469e-9036-d9954480e448.jpeg",
-    "seances": [
-      {
-        "heure": "03/12 21:15",
-        "cinema": "Aventure"
-      }
-    ],
-    "allocine": null
   },
   {
     "titre": "Coward",
@@ -1821,10 +1737,6 @@
     "synopsis": "Pierre, un jeune soldat belge, souhaite faire ses preuves sur le champ de bataille durant la Première Guerre mondiale. À l’arrière du front, il rencontre Francis, chargé de trouver un moyen de remonter le moral des troupes.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d91b4dee-6c83-4dce-8e8d-fcd9cbb45ce8.jpg",
     "seances": [
-      {
-        "heure": "03/12 21:20",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "04/12 16:15",
         "cinema": "Vendôme"
@@ -2109,7 +2021,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000017168/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 850
+      "nb_notes_spectateurs": 900
     }
   },
   {
@@ -2235,8 +2147,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000004190/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.3,
-      "nb_notes_spectateurs": 254
+      "note_moyenne_spectateurs": 3.2,
+      "nb_notes_spectateurs": 266
     }
   },
   {
@@ -2249,10 +2161,6 @@
     "synopsis": "Après avoir échappé de peu à un étrange accident, un adolescent en difficulté est en proie aux visions d'un gros lapin qui le manipule pour commettre une série de crimes.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/772c52e0-a96a-43e4-8128-f60931141693.jpg",
     "seances": [
-      {
-        "heure": "03/12 14:30",
-        "cinema": "Aventure"
-      },
       {
         "heure": "04/12 16:40",
         "cinema": "Aventure"
@@ -2375,7 +2283,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-34193/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 23929
+      "nb_notes_spectateurs": 23930
     }
   },
   {
@@ -2388,22 +2296,6 @@
     "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
-      {
-        "heure": "03/12 13:50",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "03/12 16:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "03/12 18:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "03/12 21:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "04/12 13:50",
         "cinema": "Vendôme"
@@ -2488,14 +2380,50 @@
     "allocine": {
       "allocine_id": "302095",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-302095/critiques/presse/",
-      "note_moyenne_presse": 3.5,
-      "nb_critiques_presse": 13,
+      "note_moyenne_presse": 3.9,
+      "nb_critiques_presse": 31,
       "critiques_presse": [
+        {
+          "titre_presse": "20 Minutes",
+          "note": 5.0,
+          "auteur": "Caroline Vié",
+          "citation": "Ce superbe premier film mêle sensualité et politique autour de deux chauffeurs routiers qui apprennent à s’apprivoiser."
+        },
+        {
+          "titre_presse": "Le Figaro",
+          "note": 5.0,
+          "auteur": "Etienne Sorin",
+          "citation": "Du fioul dans les artères ne ressemble déjà à rien de connu dans le paysage français. Les acteurs sont sensationnels. Ses camions sont aussi rutilants que les trucks US. Du fioul dans les artères est le Mad Max : Fury Road  du sentiment."
+        },
+        {
+          "titre_presse": "Libération",
+          "note": 5.0,
+          "auteur": "Luc Chessel",
+          "citation": "Dans un beau premier long métrage, Pierre Le Gall dépeint avec sensibilité et poésie l’histoire d’amour de deux routiers, mise à l’épreuve par les contraintes du travail."
+        },
+        {
+          "titre_presse": "Paris Match",
+          "note": 5.0,
+          "auteur": "Fabrice Leclerc",
+          "citation": "Pierre Le Gall, quant à lui, a tout bon. Son film ne cache rien de l’homosexualité, de la drague nocturne et des corps incandescents, mais il le fait avec une telle dose d’amour et de tendresse qu’il sait parler à tout le monde, qu’il sait montrer sans une once de voyeurisme."
+        },
+        {
+          "titre_presse": "Positif",
+          "note": 5.0,
+          "auteur": "Hugues Porquier",
+          "citation": "Sans renoncer à son ancrage social, le film s’oriente vers la romance, qu’il déploie avec une grande tendresse, tout en esquissant un captivant récit d’apprentissage."
+        },
         {
           "titre_presse": "Abus de Ciné",
           "note": 4.0,
           "auteur": "Olivier Bachelard",
           "citation": "Se concentrant sur les gestes qui signifient l’envie de rejoindre l’autre, sur les risques pris et les difficultés faisant l’impression de « ne jamais y arriver », le film touche d’autant plus que l’alchimie entre les deux interprètes fonctionne parfaitement."
+        },
+        {
+          "titre_presse": "Bande à part",
+          "note": 4.0,
+          "auteur": "Olivier Pélisson",
+          "citation": "Avec frontalité et douceur, Pierre Le Gall met en scène une histoire d’amour dans un milieu peu filmé. Un premier long-métrage libre et inspirant sur deux routiers, offrant des personnages denses aux formidables Alexis Manenti et Julian Swiezewski."
         },
         {
           "titre_presse": "Cahiers du Cinéma",
@@ -2504,10 +2432,28 @@
           "citation": "Le réalisme du film, son côté direct et sans affèteries, répond à l’exigence du cinéaste à montrer le plus honnêtement possible le monde qu’il explore. Et cela passe par la capacité à trouver du beau y compris dans ces non-lieux a priori ingrats – stations-services, dépôts, zones industrielles – qu’il filme avec une sorte de familiarité, presque de volupté."
         },
         {
+          "titre_presse": "CinemaTeaser",
+          "note": 4.0,
+          "auteur": "Renan Cros",
+          "citation": "Dans la lignée des beaux SEULE LA TERRE de Francis Lee, de WEEK-END d’Andrew Haigh et de tout ce savoir-faire très anglais à oser faire naître les grands sentiments dans le plus brut des réalismes, ce FIOUL DANS LES ARTÈRES révèle un cinéaste à suivre et consacre un acteur, définitivement passionnant."
+        },
+        {
+          "titre_presse": "Dernières Nouvelles d'Alsace",
+          "note": 4.0,
+          "auteur": "Nathalie Chifflet",
+          "citation": "Pierre le Gall filme la sexualité, jusque sur la couche d’une cabine étriquée de camion, lit nocturne et passager des étreintes, comme des acmés de félicité et de grâce. C’est beau et désirable."
+        },
+        {
           "titre_presse": "Elle",
           "note": 4.0,
           "auteur": "Marguerite Baux",
           "citation": "Grâcieux et viril, Alexis Manenti est-il le Gary Cooper de 2026 ?"
+        },
+        {
+          "titre_presse": "GQ",
+          "note": 4.0,
+          "auteur": "Adam Sanchez",
+          "citation": "Pierre Le Gall entreprend et réussit ici le mariage d'une histoire d’amour et de thématiques contemporaines, raconte à travers son duo de nomades la solitude d’un métier et interroge la possibilité d’un amour naissant lorsque deux existences s’écrivent à des milliers de kilomètres de distance."
         },
         {
           "titre_presse": "L'Humanité",
@@ -2516,10 +2462,40 @@
           "citation": "Largement primé dans les festivals internationaux – dont le récent prix de la mise en scène à Chéries-Chéris, le festival du film LGBTQIA + de Paris –, Du fioul dans les artères, le premier long-métrage de Pierre Le Gall, confirme l’élargissement du spectre des thématiques queers."
         },
         {
+          "titre_presse": "L'Obs",
+          "note": 4.0,
+          "auteur": "Xavier Leherpeur",
+          "citation": "Un premier film éblouissant autour du coup de foudre d’un routier."
+        },
+        {
+          "titre_presse": "La Tribune Dimanche",
+          "note": 4.0,
+          "auteur": "Aurélien Cabrol",
+          "citation": "Le film repose sur cette dualité permanente : un drôle d’endroit pour une rencontre gay portée par un casting de haut vol et la volonté manifeste de brosser un tableau tout en nuances."
+        },
+        {
           "titre_presse": "La Voix du Nord",
           "note": 4.0,
           "auteur": "Christophe Caron",
           "citation": "Malgré le décor improbable, un mélo subtil et moderne."
+        },
+        {
+          "titre_presse": "Le Dauphiné Libéré",
+          "note": 4.0,
+          "auteur": "Nathalie Chifflet",
+          "citation": "Si voilà bien un drame de feu, c’est celui-ci, brûlant du romantisme ardent qui foudroie deux chauffeurs routiers que la route du hasard conduit à s’aimer en grand, en fort."
+        },
+        {
+          "titre_presse": "Le Journal du Dimanche",
+          "note": 4.0,
+          "auteur": "Baptiste Thion",
+          "citation": "Loin des clichés, le récit s’inscrit dans une veine naturaliste, son réalisateur collant au réel comme ses personnages au bitume, mais le milieu visité permet surtout à celui-ci de développer une belle et prenante histoire d’amour aux contrastes évidents et aux décors cinégéniques."
+        },
+        {
+          "titre_presse": "Le Parisien",
+          "note": 4.0,
+          "auteur": "Renaud Baronian",
+          "citation": "Ce premier film qui narre la passion contrariée entre deux routiers à travers l’Europe, touche au cœur."
         },
         {
           "titre_presse": "Les Echos",
@@ -2528,16 +2504,34 @@
           "citation": "Derrière l'un des plus beaux titres de l'année, entre documentaire et rom-com, une histoire de passion rare et précieuse."
         },
         {
+          "titre_presse": "Les Fiches du Cinéma",
+          "note": 4.0,
+          "auteur": "Violette Messager",
+          "citation": "Un premier long métrage généreux, à la réalisation délicate, et qui allie intelligence du regard politique et intrigue sentimentale. Un film qui tourne au gaysoil."
+        },
+        {
           "titre_presse": "Les Inrockuptibles",
           "note": 4.0,
           "auteur": "Jacky Goldberg",
           "citation": "Romanesque et politique, toujours en mouvement, le premier long métrage de Pierre Le Gall mêle adroitement la romance entre ces deux hommes que presque tout sépare."
         },
         {
+          "titre_presse": "Ouest France",
+          "note": 4.0,
+          "auteur": "Raphaël Fresnais",
+          "citation": "La solitude de deux chauffeurs routiers face à l’épreuve de l’amour. Un road-movie européen et le tout premier long-métrage de Pierre Le Gall, qui signe une entrée remarquée dans le monde des réalisateurs. Avec deux excellents comédiens, dont Alexis Manenti dans le rôle principal."
+        },
+        {
           "titre_presse": "Première",
           "note": 4.0,
           "auteur": "Camille Ronger",
           "citation": "Le premier long-métrage de Pierre Le Gall est une comédie romantique. Mais loin des clichés qui contaminent parfois le genre, Du fioul dans les artères s’attache à une forme de véracité."
+        },
+        {
+          "titre_presse": "Sud Ouest",
+          "note": 4.0,
+          "auteur": "Julien Rousset",
+          "citation": "La réalisation navigue avec bonheur entre l’intimité des cabines, saisie caméra à l’épaule, et vastes plans aériens. Alexis Manenti est bouleversant en routier solitaire qui s’autorise enfin à être heureux."
         },
         {
           "titre_presse": "Télérama",
@@ -2550,6 +2544,12 @@
           "note": 3.0,
           "auteur": "Corinne Renou-Nativel",
           "citation": "Présenté à Cannes à la Semaine de la critique et en salles ce mercredi 2 décembre 2026, ce premier long métrage sur une histoire d’amour entre deux routiers allie un tableau social juste et une romance déchirante."
+        },
+        {
+          "titre_presse": "Le Monde",
+          "note": 3.0,
+          "auteur": "Bo. B.",
+          "citation": "Alexis Manenti incarne cette dichotomie à la perfection. On retrouve chez l’acteur une forme de rugosité mêlée à une vulnérabilité d’où peut surgir l’émotion. Sa trajectoire interroge en creux nos propres choix : à qui et à quoi est-il donc essentiel de consacrer nos vies ?"
         },
         {
           "titre_presse": "Le Point",
@@ -2572,7 +2572,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-302095/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.2,
-      "nb_notes_spectateurs": 134
+      "nb_notes_spectateurs": 237
     }
   },
   {
@@ -2597,278 +2597,6 @@
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-324508/critiques/spectateurs/",
       "note_moyenne_spectateurs": null,
       "nb_notes_spectateurs": null
-    }
-  },
-  {
-    "titre": "East of Eden",
-    "annee": 1955,
-    "duree_minutes": 115,
-    "realisateurs": [
-      "Elia Kazan"
-    ],
-    "synopsis": "Dans la Californie des années 1910, deux frères luttent pour conserver les faveurs de leur père, affectueux mais strict et attaché à la Bible, alors qu'un vieux secret concernant leur mère, absente depuis longtemps, refait surface.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a2e5ba48-1862-4657-8813-ae86393abf64.jpg",
-    "seances": [
-      {
-        "heure": "03/12 19:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1944",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1944/critiques/presse/",
-      "note_moyenne_presse": 4.5,
-      "nb_critiques_presse": 4,
-      "critiques_presse": [
-        {
-          "titre_presse": "Zurban",
-          "note": 5.0,
-          "auteur": "Véronique Le Bris",
-          "citation": "Un film sombre, douloureux, dans lequel toute une génération a pu se reconnaître."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 5.0,
-          "auteur": "Virgile Dumez",
-          "citation": "Un livre magnifique, un metteur en scène au sommet de sa carrière et une étoile filante brillant de mille feux : trois ingrédients pour un chef-d'oeuvre d'une grande modernité."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "La rédaction",
-          "citation": "Voir la critique sur www.lefigaro.fr"
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Le mythe d'Abel et Caïn réactualisé dans le Deep South d'avant la Grande Guerre."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1944/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 5769
-    }
-  },
-  {
-    "titre": "Electing Ms. Santa",
-    "annee": 2025,
-    "duree_minutes": 96,
-    "realisateurs": [
-      "Raisa Razmerita"
-    ],
-    "synopsis": "",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/f0aacbeb-8dd8-4d85-86f6-74f9993e8967.jpg",
-    "seances": [
-      {
-        "heure": "03/12 20:15",
-        "cinema": "Vendôme"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000033385",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000033385/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000033385/critiques/spectateurs/",
-      "note_moyenne_spectateurs": null,
-      "nb_notes_spectateurs": null
-    }
-  },
-  {
-    "titre": "Fatherland",
-    "annee": 2026,
-    "duree_minutes": 82,
-    "realisateurs": [
-      "Paweł Pawlikowski"
-    ],
-    "synopsis": "En pleine Guerre Froide, le célèbre écrivain Thomas Mann et sa fille Erika, journaliste, actrice et pilote de rallye, traversent l’Allemagne en ruine au volant d'une grande Buick noire, de Francfort, dominée par les Américains, à Weimar, contrôlée par les Soviétiques.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/00a642b7-9b5a-4e59-8850-a2200cf36a42.jpg",
-    "seances": [
-      {
-        "heure": "03/12 19:15",
-        "cinema": "Galeries"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000031164",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000031164/critiques/presse/",
-      "note_moyenne_presse": 4.1,
-      "nb_critiques_presse": 28,
-      "critiques_presse": [
-        {
-          "titre_presse": "Bande à part",
-          "note": 5.0,
-          "auteur": "Isabelle Danel",
-          "citation": "Cette œuvre parfaite, austère et drôle, en apparence minimaliste, ramassée (chose rare) en seulement quatre-vingt-deux minutes, est d’une précision d’horloger. Et nous en dit autant sur le monde d’hier que sur celui d’aujourd’hui."
-        },
-        {
-          "titre_presse": "CinemaTeaser",
-          "note": 5.0,
-          "auteur": "Alice de Brancion",
-          "citation": "Très peu de mouvements de caméra mais chaque objet, chaque geste, chaque lumière y trouve un sens. L’émotion perce, déborde du cadre, déborde Thomas Mann et Erika puis nous envahit."
-        },
-        {
-          "titre_presse": "Dernières Nouvelles d'Alsace",
-          "note": 5.0,
-          "auteur": "Thibault Liessi",
-          "citation": "Dans l’Allemagne de l’après-guerre, un road-movie dans la patrie perdue, en ruines, territoire de la Grand tragédie, à la fois austère et grandiose."
-        },
-        {
-          "titre_presse": "Elle",
-          "note": 5.0,
-          "auteur": "Marguerite Baux",
-          "citation": "Une chef-d'œuvre minimaliste."
-        },
-        {
-          "titre_presse": "Franceinfo Culture",
-          "note": 5.0,
-          "auteur": "Laurence Houot",
-          "citation": "Ce nouveau long-métrage de Pawel Pawlikowski, qui allie beauté formelle et profondeur du propos, fait partie des films de l'année 2026 à ne pas rater."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 5.0,
-          "auteur": "Thibault Liessi",
-          "citation": "Paweł Pawlikowski entremêle aux vies privées l’histoire d’un pays, au moyen d’un montage méticuleux et d’une interprétation sans faille."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 5.0,
-          "auteur": "Florence Colombani",
-          "citation": "Pawel Pawlikowski - auteur des déjà éblouissants Ida et Cold War - signe son chef-d’œuvre avec ce Fatherland sur les pas de Thomas Mann de retour en Allemagne en 1949."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 5.0,
-          "auteur": "Philippe Lançon",
-          "citation": "Le cadre (...) fonctionne comme un rêve : déplacement, condensation, transformation des faits pour accéder à une vérité. Laquelle, comme le rêve, exige la fiction – et un certain silence : celui d’un homme, Thomas Mann, qui semble indifférent aux drames intimes et collectifs qu’il traverse, alors même que son œuvre et son voyage ne cessent de signifier le contraire."
-        },
-        {
-          "titre_presse": "Positif",
-          "note": 5.0,
-          "auteur": "Jean-Dominique Nuttens",
-          "citation": "Paweł Pawlikowski boucle sa splendide trilogie de l’après-guerre après \"Ida\" (2013) et \"Cold War\" (2018) avec ce qui s’apparente à un road movie à haute valeur culturelle et historique."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 5.0,
-          "auteur": "Jacques Morice",
-          "citation": "Un film magistral."
-        },
-        {
-          "titre_presse": "Ecran Large",
-          "note": 4.0,
-          "auteur": "Antoine Desrues",
-          "citation": "Avec l’efficacité et la virtuosité qu’on lui connaît, Paweł Pawlikowski dépeint le processus de deuil d’une patrie à jamais perdue, et le sentiment qu’ont ses personnages de courir après une Histoire qui a déjà fait ses choix. Magistral."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 4.0,
-          "auteur": "Guillaume Loison",
-          "citation": "D’ordinaire, le style un rien psychorigide du cinéaste peut laisser de marbre, mais il trouve avec ce « Fatherland » un supplément de mystère et d’épaisseur psychologique qui hisse son film vers les sommets."
-        },
-        {
-          "titre_presse": "La Tribune Dimanche",
-          "note": 4.0,
-          "auteur": "Charlotte Langrand",
-          "citation": "Ne ménageant personne, il [le réalisateur] déploie une magnifique mise en scène resserrée et sobre (en noir et blanc et format carré) [...] pour mieux sonder les questions d'identité, de patrie ou de culpabilité."
-        },
-        {
-          "titre_presse": "La Voix du Nord",
-          "note": 4.0,
-          "auteur": "Christophe Caron",
-          "citation": "Crépusculaire et fascinant."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "Olivier Mannoni",
-          "citation": "L’errance puissante de Thomas Mann dans une Allemagne déboussolée."
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 4.0,
-          "auteur": "Stéphanie Belpêche",
-          "citation": "Un geste artistique d’une maîtrise hallucinante, grâce au chef opérateur virtuose Łukasz Żal (La Zone d’intérêt), qui signe des plans vertigineux de beauté et de précision."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 4.0,
-          "auteur": "J. Ma.",
-          "citation": "Le réalisateur met en scène ce malaise et prend quelques libertés avec l’histoire – entre autres, Thomas Mann était accompagné durant ce voyage par son épouse Katia, et non par sa fille, laquelle, plus intransigeante que son père, boycottait l’Allemagne. Qu’importe. La nature de cette intervention permet à l’auteur de mettre en parallèle deux Vaterland défaillants, le pays de Thomas Mann en même temps que sa propre paternité."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 4.0,
-          "auteur": "Nathalie Zimra",
-          "citation": "À l’été 1949, Thomas Man, après seize ans d’exil, retourne en Allemagne en compagnie de sa fille Erika. À bord d’une Buick noire, ils traversent un pays dévasté dont les ruines font écho à leur propre délitement et au suicide de Klaus, frère d’Erika."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 4.0,
-          "auteur": "Gael Golhen",
-          "citation": "Thomas Mann écrivait des cathédrales : 1000 pages pour La Montagne magique, quatre tomes pour Joseph et ses frères. Pawel Pawlikowski lui répond par une miniature. 82 minutes dans un format carré et noir et blanc ciselé par Łukasz Żal pour raconter l’écrivain. Ni biopic ni fresque, Fatherland le suit sur un seul épisode de sa vie."
-        },
-        {
-          "titre_presse": "Voici",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Si Fatherland est parfois trop froid pour émouvoir vraiment, il parvient toutefois à fasciner grâce à son splendide noir et blanc et à l'interprétation touchante de ses comédiens."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 4.0,
-          "auteur": "Laurent Cambon",
-          "citation": "Absolument maîtrisé dans l’écriture et la mise en scène, Fatherland s’affiche comme une redoutable charge contre l’hypocrisie communiste, après la chute de l’Allemagne nazie, à travers le personnage contrasté de l’écrivain Thomas Mann. Un coup de force cinématographique."
-        },
-        {
-          "titre_presse": "Abus de Ciné",
-          "note": 3.0,
-          "auteur": "Christophe Brangé",
-          "citation": "L’intime et la grande Histoire coexistent, les questionnements personnels et les tourments philosophiques se chevauchent, mais le résultat reste limité à un projet passionnant par essence, là où on attendait une montée en puissance au fur et à mesure de ce périple. Comme si, pour une fois, un film à Cannes souffrait d’être trop court…"
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 3.0,
-          "auteur": "Jean-Marie Samocki",
-          "citation": "Pawlikowski vise ici l’état contemporain de l’Europe, partagée entre deux façons d’envisager la politisation de l’art, refusant aussi bien le cynisme individuel que la reprise en main du collectif par le politique. C’est dans un effort d’allègement et de suspension que le cœur secret du film affleure, à travers des cauchemars secs et quelques plans en mouvement sur des statues en ruines, tel un aveu lyrique."
-        },
-        {
-          "titre_presse": "Critikat.com",
-          "note": 3.0,
-          "auteur": "Juliette Conti",
-          "citation": "En dépit de sa joliesse formelle encore un peu trop corsetée, il y a dans les dernières secondes de Fatherland les germes d’une réelle émotion qui ne demande qu’à éclore."
-        },
-        {
-          "titre_presse": "La Croix",
-          "note": 3.0,
-          "auteur": "Céline Rouden",
-          "citation": "Primé lors du dernier Festival de Cannes, en salles ce mercredi 2 décembre 2026, le film du réalisateur polonais Pawel Pawlikowski met en scène le désarroi du grand écrivain lors de son retour en Allemagne, mais pâtit d’un excès de formalisme."
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 3.0,
-          "auteur": "Nicolas Moreno",
-          "citation": "Avec Fatherland, le cinéaste aura eu besoin de parvenir jusqu’au bout de son style formaliste pour découvrir qu’une image vaut mieux que mille mots. C’est dans ces instants, devenus rares, que l’on retrouve toute la force du style de Pawlikowski."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 3.0,
-          "auteur": "Thierry Chèze",
-          "citation": "La mise en scène aussi sublime que rigoureuse peut avoir hélas tendance à étouffer les émotions."
-        },
-        {
-          "titre_presse": "Version Femina",
-          "note": 3.0,
-          "auteur": "Hadrien Machart",
-          "citation": "Prix de la mise en scène au dernier Festival de Cannes, son oeuvre, un peu froide mais d’une élégance et d’une maîtrise remarquables, est magistralement interprétée par Hanns Zischler et Sandra Hüller."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000031164/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.5,
-      "nb_notes_spectateurs": 48
     }
   },
   {
@@ -3003,7 +2731,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000016814/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.0,
-      "nb_notes_spectateurs": 379
+      "nb_notes_spectateurs": 402
     }
   },
   {
@@ -3101,14 +2829,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/189e4060-6b87-4c4a-80db-64f4f72f5520.jpg",
     "seances": [
       {
-        "heure": "03/12 14:20",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "03/12 17:00",
-        "cinema": "Cineflagey"
-      },
-      {
         "heure": "05/12 12:05",
         "cinema": "Palace"
       },
@@ -3131,6 +2851,21 @@
       "note_moyenne_spectateurs": null,
       "nb_notes_spectateurs": null
     }
+  },
+  {
+    "titre": "Hollywood, le Pentagone et la CIA ( Theaters of War ) - ATTAC",
+    "annee": null,
+    "duree_minutes": null,
+    "realisateurs": null,
+    "synopsis": null,
+    "affiche_url": null,
+    "seances": [
+      {
+        "heure": "10/12 19:00",
+        "cinema": "Aventure"
+      }
+    ],
+    "allocine": null
   },
   {
     "titre": "Hope",
@@ -3380,7 +3115,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-314882/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.5,
-      "nb_notes_spectateurs": 2566
+      "nb_notes_spectateurs": 2574
     }
   },
   {
@@ -3557,7 +3292,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000004528/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.8,
-      "nb_notes_spectateurs": 2361
+      "nb_notes_spectateurs": 2411
     }
   },
   {
@@ -3804,10 +3539,6 @@
     "synopsis": "Un groupe de lycéens français, en voyage scolaire, sont à Naples dans le but de visiter les ruines de Pompéi, mais ils éprouvent, l'un après l'autre, le désir et la colère en découvrant des corps pétrifiés par le Vésuve en 79.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d777e6cc-389f-4ed5-8aea-207c79e82a24.jpeg",
     "seances": [
-      {
-        "heure": "03/12 16:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "04/12 15:45",
         "cinema": "Palace"
@@ -4078,154 +3809,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-318225/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 2355
-    }
-  },
-  {
-    "titre": "La Machine à écrire et autres sources de tracas",
-    "annee": 2024,
-    "duree_minutes": 72,
-    "realisateurs": [
-      "Nicolas Philibert"
-    ],
-    "synopsis": "Dernier volet du triptyque initié avec Sur l’Adamant puis Averroès & Rosa Parks, le film poursuit sa plongée au sein du pôle psychiatrique Paris centre. Ici, le cinéaste accompagne des soignants bricoleurs au domicile de quelques patients soudain démunis face à un problème domestique, un appareil en panne, etc…",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6fa75868-1170-4809-ba9b-67920d3e98b3.jpg",
-    "seances": [
-      {
-        "heure": "03/12 17:45",
-        "cinema": "Vendôme"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "315423",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-315423/critiques/presse/",
-      "note_moyenne_presse": 4.0,
-      "nb_critiques_presse": 20,
-      "critiques_presse": [
-        {
-          "titre_presse": "Franceinfo Culture",
-          "note": 5.0,
-          "auteur": "Laurence Houot",
-          "citation": "Le cinéaste, à la fois discret et présent, laisse vivre ce qui advient sans déranger, comme il sait si bien le faire. Ainsi, cette trilogie se referme sur une proximité saisissante avec des êtres humains d'une sensibilité rare, qui, au fil des trois films, sont devenus comme des proches nous renvoyant à notre propre humanité, des amis que l'on a du mal à quitter."
-        },
-        {
-          "titre_presse": "Bande à part",
-          "note": 4.0,
-          "auteur": "Isabelle Danel",
-          "citation": "Ce troisième volet vient apporter une note intime, touchante et encore plus humaniste (si c’est possible !) que les deux précédents."
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 4.0,
-          "auteur": "Jean-Marie Samocki",
-          "citation": "L’aboutissement de la démarche de Nicolas Philibert, bien plus qu’une clausule ou un épilogue. Après l’imaginaire et le symbolique, voilà abordée la dimension du réel."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 4.0,
-          "auteur": "Isabelle Danel",
-          "citation": "Touchant. Chacun à leur façon, ces trois documentaires approchent la nécessité et la difficulté de réparer les vivants."
-        },
-        {
-          "titre_presse": "La Voix du Nord",
-          "note": 4.0,
-          "auteur": "Christophe Caron",
-          "citation": "On retrouve quelques visages croisés dans les films précédents, notamment celui de Frédéric, qui vit dans un fascinant capharnaüm débordant de livres, de disques et de dessins, et qui nous embarque une fois encore dans des histoires à l’invraisemblable cohérence. Nous n’oublierons aucun d’entre eux."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 4.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "Dans La Machine à écrire et autres sources de tracas, réparer les objets, les choses, c'est réparer les hommes, les âmes."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "Etienne Sorin",
-          "citation": "Le réalisateur français boucle sa trilogie sur la psychiatrie. Et prouve qu’il sait écouter patients et soignants."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 4.0,
-          "auteur": "J. Ma.",
-          "citation": "La Machine à écrire et autres sources de tracas se découvre enfin aujourd’hui, clôture légère et bricoleuse de la trilogie, filmée en ville, au domicile de quelques patients."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 4.0,
-          "auteur": "Catherine Balle",
-          "citation": "Avec patience, les soignants-bricoleurs résolvent ces petits tracas qui peuvent pourrir la vie. Leurs interventions sont aussi et surtout des moments d’échange. Et un lien, pour ces soignés qui vont plutôt bien, avec le pôle psychiatrique. À travers ces moments pleins de tendresse et d’humanité se tisse une histoire toute simple et bouleversante."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Drôle, léger, profond."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 4.0,
-          "auteur": "Adrien Gombeaud",
-          "citation": "Après « Sur l'Adamant » et « Averroès et Rosa Parks », Nicolas Philibert ajoute à un émouvant codicille à ses deux films sur la psychiatrie."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 4.0,
-          "auteur": "Simon Hoareau",
-          "citation": "Dans le dernier volet de son triptyque sur les soins psychiatriques, N. Philibert se laisse aller à une approche plus dépouillée, presque artisanale. Un choix formel qui lui permet, paradoxalement, de déployer un peu plus une ambition documentaire peu commune."
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 4.0,
-          "auteur": "Jean-Baptiste Morain",
-          "citation": "Philibert s’intéresse à la vie quotidienne, aux “tracas” que sont les objets, les machines, les instruments, les outils, quand ceux-ci tombent en panne et qu’ils bouleversent sans le vouloir la vie de tout un chacun."
-        },
-        {
-          "titre_presse": "Marianne",
-          "note": 4.0,
-          "auteur": "Olivier De Bruyn",
-          "citation": "Un film qui clôt en majesté cette trilogie majeure, et qui fera date."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Un sommet d'humanité et d'espièglerie mêlées."
-        },
-        {
-          "titre_presse": "Positif",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Un petit film de chambre(s), un recueil de nouvelles sautant de lieu en lieu, rappelant que certains des plus beaux gestes documentaires sont intrinsèquement itinérants et buissonniers, en préférant le voyage à la destination."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 4.0,
-          "auteur": "Thierry Chèze",
-          "citation": "Nicolas Philibert clôt ici en beauté une trilogie qui restera un marqueur dans sa carrière."
-        },
-        {
-          "titre_presse": "Sud Ouest",
-          "note": 4.0,
-          "auteur": "Julien Rousset",
-          "citation": "A nouveau, Nicolas Philibert filme à hauteur d’homme, avec discrétion et acuité. Un dernier volet émouvant, peut-être le plus intime et personnel de ce triptyque."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 4.0,
-          "auteur": "Laurent Cambon",
-          "citation": "Avec ce dernier volet sur la maladie psychiatrique en Île-de-France, Nicolas Philibert termine en beauté ce qui ressemble à un conte où la souffrance mentale s’incarne dans les objets du quotidien."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 3.0,
-          "auteur": "Cécile Marchand Ménard",
-          "citation": "Être présent, à l’écoute et faire le lien, voilà une méthode également éprouvée par Nicolas Philibert derrière sa caméra. « Et moi, je n’ai pas droit à un chocolat ? », l’entend-on glisser à Muriel, rappel discret et malicieux de sa présence empathique hors champ… qui participe, une fois de plus, à élaborer un film sensible et juste."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-315423/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.8,
-      "nb_notes_spectateurs": 137
+      "nb_notes_spectateurs": 2365
     }
   },
   {
@@ -4238,10 +3822,6 @@
     "synopsis": "Narcissique, le cinéma se contemple en action : Truffaut filme un tournage fictif dont il serait le réalisateur. Un regard ému sur la vie professionnelle et privée des acteurs et techniciens, et succès international (Oscar du meilleur film étranger).",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/57a75389-567d-468e-8b8e-aa7f712d8484.jfif",
     "seances": [
-      {
-        "heure": "03/12 15:00",
-        "cinema": "Cinematek"
-      },
       {
         "heure": "06/12 18:00",
         "cinema": "Cinematek"
@@ -4322,50 +3902,6 @@
     "synopsis": "1943. De nazi’s bezetten België en gebruiken de nationale krant Le Soir als propagandamiddel. Terwijl het verboden is om Wapenstilstand op 11 november te herdenken, krijgt een groep verzetsstrijders een gewaagd idee: wat als ze erin zouden slagen een valse editie van Le Soir te drukken om de Belgen een hart onder de riem te steken? Hetzelfde papier, dezelfde titel, hetzelfde formaat, maar gevuld met artikelen die de bezetter belachelijk maken. Dit is het waanzinnige avontuur en het waargebeurde verhaal van een vals nummer van een echte krant…\n\n",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d98872e4-57d7-4b9d-9b4c-e346975f024c.jpg",
     "seances": [
-      {
-        "heure": "03/12 13:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "03/12 13:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "03/12 13:25",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "03/12 15:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "03/12 15:50",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "03/12 16:20",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "03/12 16:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "03/12 18:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "03/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "03/12 21:10",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "03/12 21:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "04/12 13:00",
         "cinema": "Palace"
@@ -5022,32 +4558,6 @@
     }
   },
   {
-    "titre": "Les fraises",
-    "annee": 2026,
-    "duree_minutes": 101,
-    "realisateurs": [
-      "Laila Marrakchi"
-    ],
-    "synopsis": "Hasna et Meriem quittent pour la première fois le Maroc. Elles rejoignent l’Andalousie comme saisonnières dans les serres de fraises, pour offrir une vie meilleure à leurs familles. Très vite, elles sont confrontées à la dure réalité de leur situation. Ensemble, elles vont s’insurger contre tout un système d’exploitation, au risque de tout perdre.\n\nUn film sur la sororité et l’urgence d’ouvrir les yeux sur les conditions de travail des saisonnières immigrées.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/4b062e77-e453-4f14-988f-6d994af31fee.jpg",
-    "seances": [
-      {
-        "heure": "03/12 20:45",
-        "cinema": "Palace"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000016065",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000016065/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000016065/critiques/spectateurs/",
-      "note_moyenne_spectateurs": null,
-      "nb_notes_spectateurs": null
-    }
-  },
-  {
     "titre": "Little Odessa",
     "annee": null,
     "duree_minutes": null,
@@ -5076,32 +4586,6 @@
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-11315/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
       "nb_notes_spectateurs": 2408
-    }
-  },
-  {
-    "titre": "Mariage au goût d'orange",
-    "annee": 2026,
-    "duree_minutes": 115,
-    "realisateurs": [
-      "Christophe Honoré"
-    ],
-    "synopsis": "Mars 1978, dans les faubourgs de Nantes. C’est aujourd’hui qu’on marie Jacques, le petit dernier de la fratrie Puig. Banni de la famille, le père n’assiste pas aux noces. Les frères et sœurs sont en revanche tous et toutes là, heureux·ses de se retrouver. Entre Jacques et Martine, c’est un mariage d’amour. Mais l’amour peut-il sauver des blessures de l’enfance ?",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c04c6292-ee59-422a-819b-d13042562735.jpg",
-    "seances": [
-      {
-        "heure": "03/12 21:30",
-        "cinema": "Palace"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000033622",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000033622/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000033622/critiques/spectateurs/",
-      "note_moyenne_spectateurs": null,
-      "nb_notes_spectateurs": null
     }
   },
   {
@@ -5347,18 +4831,6 @@
     "synopsis": "Couronné d’un Grand Prix au dernier Festival de Cannes, Minotaur entremêle le récit d’un adultère bourgeois à celui de la décadence des oligarques à l’aube de la guerre en Ukraine. Le dissident russe Zviaguintsev signe un film glaçant, à la mise en scène millimétrée, et dresse un constat terrible sur notre époque.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
-      {
-        "heure": "03/12 14:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "03/12 18:10",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "03/12 18:30",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "04/12 13:20",
         "cinema": "Vendôme"
@@ -5657,23 +5129,8 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000022205/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 1653
+      "nb_notes_spectateurs": 1654
     }
-  },
-  {
-    "titre": "Moeder Suriname – Mama Sranan",
-    "annee": null,
-    "duree_minutes": null,
-    "realisateurs": null,
-    "synopsis": null,
-    "affiche_url": null,
-    "seances": [
-      {
-        "heure": "03/12 19:00",
-        "cinema": "Cinema RITCS"
-      }
-    ],
-    "allocine": null
   },
   {
     "titre": "Naza",
@@ -5851,10 +5308,6 @@
     "synopsis": "",
     "affiche_url": null,
     "seances": [
-      {
-        "heure": "03/12 21:25",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "04/12 13:40",
         "cinema": "Vendôme"
@@ -6185,7 +5638,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000007388/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 3556
+      "nb_notes_spectateurs": 3562
     }
   },
   {
@@ -6215,30 +5668,6 @@
     "synopsis": "James Gray retourne à ses premières amours avec ce thriller tendu mâtiné de tragédie familiale situé dans le milieu de la pègre russe new yorkaise. En filmant la descente aux enfers de deux frères embarqués malgré eux dans un bras de fer avec le crime, le cinéaste déploie des trésors de mise en scène pour figurer la contamination du quotidien par un mal invisible. \n",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dca65ba0-edd2-4ef2-b16b-8ed1d8fed667.jpg",
     "seances": [
-      {
-        "heure": "03/12 16:05",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "03/12 18:50",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "03/12 19:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "03/12 21:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "03/12 21:10",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "03/12 21:30",
-        "cinema": "Galeries"
-      },
       {
         "heure": "04/12 12:20",
         "cinema": "Galeries"
@@ -6639,7 +6068,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000014559/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 1189
+      "nb_notes_spectateurs": 1281
     }
   },
   {
@@ -6874,10 +6303,6 @@
     "synopsis": "Sur le plateau d’un film intime, une réalisatrice s’escrime à diriger une scène de lit cruciale entre deux acteurs qui se détestent. En huis clos, Catherine Breillat dissèque - sous forme d’autobiographie brute - le tournage de son film À ma sœur ! En confiant à Anne Parillaud d’incarner son double à l’écran, la cinéaste bouscule la censure et explore l’artifice du cinéma à travers une tension psychologique et charnelle.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/afad4bd4-f6ff-44fc-b18c-7f2411392750.jpg",
     "seances": [
-      {
-        "heure": "03/12 20:00",
-        "cinema": "Cinematek"
-      },
       {
         "heure": "08/12 18:00",
         "cinema": "Cinematek"
@@ -7142,7 +6567,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000024131/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 360
+      "nb_notes_spectateurs": 363
     }
   },
   {
@@ -7213,14 +6638,6 @@
     "synopsis": "Directrice d’un établissement pour personnes âgées, Marie-Lou s’efforce d’instaurer une philosophie de prise en charge innovante, fondée sur l’écoute et le respect de la dignité des résidents, malgré les résistances d’une partie de son personnel. Sa rencontre avec Mari, une metteuse en scène japonaise confrontée à un cancer, va profondément infléchir son parcours. En nouant une amitié profonde et solidaire, les deux femmes unissent leurs forces dans un combat commun : rendre possible ce qui semblait impossible.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
     "seances": [
-      {
-        "heure": "03/12 11:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "03/12 14:30",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "04/12 14:00",
         "cinema": "Vendôme"
@@ -7505,7 +6922,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000024105/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 1963
+      "nb_notes_spectateurs": 1965
     }
   },
   {
@@ -7548,10 +6965,6 @@
     "synopsis": "Dans l’intimité de leurs chambres, une réalisatrice écoute des hommes de sa génération lui parler de sexe. À mesure qu’ils se racontent, elle cherche à saisir comment la violence peut s’immiscer dans nos sexualités, souvent sans même qu’on s’en aperçoive.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6ea964e2-d42e-41df-94ea-9a7ac219c54e.png",
     "seances": [
-      {
-        "heure": "03/12 14:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "04/12 13:15",
         "cinema": "Palace"
@@ -7620,14 +7033,6 @@
     "synopsis": "Harry est le dernier pickpocket de New York. Les temps sont durs, mais un jour la chance tourne : il dérobe une mystérieuse clef USB qu’il revend à prix d’or. Mais ce précieux butin appartient à une organisation criminelle impitoyable prête à tout pour le récupérer. Harry n’a que quelques heures pour retrouver la clef, et la restituer.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
-      {
-        "heure": "03/12 12:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "03/12 17:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "04/12 19:45",
         "cinema": "Aventure"
@@ -7949,7 +7354,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-25444/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 4787
+      "nb_notes_spectateurs": 4788
     }
   },
   {
@@ -8133,7 +7538,7 @@
       "nb_critiques_presse": 0,
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-324492/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 2.9,
+      "note_moyenne_spectateurs": 2.8,
       "nb_notes_spectateurs": 12
     }
   },
@@ -8369,7 +7774,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-322884/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 374
+      "nb_notes_spectateurs": 376
     }
   },
   {
@@ -8380,30 +7785,6 @@
     "synopsis": "Après Banshees of Inisherin, Martin McDonagh enfonce le clou avec cette comédie noire où l’on retrouve son goût des duos mal assortis, ici incarné par les irrésistibles Sam Rockwell et John Malkovich. Quelques jours avant le coup d’État de 1973 au Chili, deux agents de la CIA se retirent sur l’île de Pâques pour méditer sur la moralité de leurs actions.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
-      {
-        "heure": "03/12 13:40",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "03/12 14:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "03/12 16:10",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "03/12 18:20",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "03/12 18:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "03/12 21:00",
-        "cinema": "Cineflagey"
-      },
       {
         "heure": "04/12 14:00",
         "cinema": "Palace"
@@ -8754,7 +8135,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-298024/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 2500
+      "nb_notes_spectateurs": 2524
     }
   },
   {
@@ -8810,32 +8191,6 @@
     }
   },
   {
-    "titre": "Women in Love",
-    "annee": 1969,
-    "duree_minutes": 127,
-    "realisateurs": [
-      "Ken Russell"
-    ],
-    "synopsis": "Sur fond d’homosexualité latente, le panthéisme généreux de D.H. Lawrence, transposé brillamment par Ken Russell en séquences jouant sur le paroxysme des passions.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/128ce06f-7204-42ce-bc73-6e44a2d196c9.jpg",
-    "seances": [
-      {
-        "heure": "03/12 21:15",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "3069",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-3069/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-3069/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 59
-    }
-  },
-  {
     "titre": "Zendegi va digar hich",
     "annee": 1991,
     "duree_minutes": 94,
@@ -8860,22 +8215,5 @@
       "note_moyenne_spectateurs": 3.7,
       "nb_notes_spectateurs": 117
     }
-  },
-  {
-    "titre": "È piccerella + Fantasia 'e surdate",
-    "annee": 0,
-    "duree_minutes": 0,
-    "realisateurs": [
-      "Elvira Notari"
-    ],
-    "synopsis": "Séance dédiée à la cinéaste italienne Elvira Notari, qui rassemble les rares exemples de sa filmographie subsistant aujourd’hui. On retrouve dans Fantasia ‘e surdate, les thèmes qui lui sont chers : le mélodrame, la jalousie, la passion et le poids de l’honneur, ancrés dans les réalités des rues. Le drame passionnel È piccerella, inspiré d’une chanson populaire napolitaine, met en scène la frivole Margaretella et l’honnête Tore. ",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/487116f9-f5bb-4a07-9871-d4a0d6f9b61c.jpg",
-    "seances": [
-      {
-        "heure": "03/12 18:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": null
   }
 ]

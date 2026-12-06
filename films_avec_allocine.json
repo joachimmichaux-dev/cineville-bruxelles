@@ -1,215 +1,5 @@
 [
   {
-    "titre": "A HipHop Minute",
-    "annee": 2024,
-    "duree_minutes": 91,
-    "realisateurs": [],
-    "synopsis": "Une œuvre symbolique et documentaire-hommage plutôt qu’un cours d’histoire. Sa force tient à son point de départ : le regard d’un fan créatif devenu cinéaste, qui parvient à faire parler des figures majeures du hip-hop de leur parcours, de leur héritage et de la façon dont elles se souviennent de 1986. Ou l’écho d’un retour vers le futur du documentaire \"Big Fun in the Big Town\" de Bram van Splunteren. Inspiré, comme de nombreux \"Nederhoppers\", le Belge Pascal Garnier retourne à New York environ trente-cinq ans plus tard, où il tente de retrouver les mêmes artistes pour poser un regard rétrospectif. Il s’adjoint l’aide de Bill Adler, ancien attaché de presse du label Def Jam qui lui donne un accès exclusif sur des archives d’une période explosive.",
-    "affiche_url": null,
-    "seances": [
-      {
-        "heure": "05/12 21:30",
-        "cinema": "Nova"
-      }
-    ],
-    "allocine": null
-  },
-  {
-    "titre": "Astérix : Le Royaume de Nubie",
-    "annee": 2026,
-    "duree_minutes": 86,
-    "realisateurs": [
-      "Alexandre Heboyan"
-    ],
-    "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6e4bf2c-d3ac-44b7-9601-5f847c59ce70.jpg",
-    "seances": [
-      {
-        "heure": "06/12 10:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "06/12 12:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "06/12 14:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 14:35",
-        "cinema": "Le Stockel"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "313265",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-313265/critiques/presse/",
-      "note_moyenne_presse": 3.2,
-      "nb_critiques_presse": 26,
-      "critiques_presse": [
-        {
-          "titre_presse": "20 Minutes",
-          "note": 4.0,
-          "auteur": "Caroline Vié",
-          "citation": "L’humour qui fait partie de l’ADN d’Astérix est toujours présent dans cette comédie animée conçue pour toute la famille."
-        },
-        {
-          "titre_presse": "Abus de Ciné",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Un esprit intact pour une aventure africaine efficace et bourrée de références amusantes."
-        },
-        {
-          "titre_presse": "Femme Actuelle",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Cette animation a un mérite notable : elle peut amener une nouvelle génération d'enfants dans l'univers d'Astérix."
-        },
-        {
-          "titre_presse": "La Tribune Dimanche",
-          "note": 4.0,
-          "auteur": "Marc-Aurèle Garreau",
-          "citation": "Truffé de clins d’œil à la culture classique et pop, le film réussit aussi bien ses gags et son humour intergénérationnel – avec un traitement malin de thèmes très actuels – que sa célébration historiquement rigoureuse de la civilisation nubienne."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 4.0,
-          "auteur": "Renaud Baronian",
-          "citation": "Hilarant, très fidèle à l'esprit des codes de la saga."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 4.0,
-          "auteur": "Victoria Gairin",
-          "citation": "Dans cette épopée dépaysante, on rit (beaucoup), on s’amuse de tous les clins d’œil à notre actualité, et l’on applaudit ce petit vent frais qui souffle sur la saga. Réjouissant."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 4.0,
-          "auteur": "Philippe Lemoine",
-          "citation": "Imaginée par le duo Alexandre de La Patellière et Matthieu Delaporte à qui l’on doit «Le Comte de Monte-Cristo», cette nouvelle aventure en dessin animé est à destination d’un très large public."
-        },
-        {
-          "titre_presse": "Télé 2 semaines",
-          "note": 4.0,
-          "auteur": "F.-X.T.",
-          "citation": "Une jolie réussite."
-        },
-        {
-          "titre_presse": "Télé Loisirs",
-          "note": 4.0,
-          "auteur": "F.-X.T.",
-          "citation": "Cette aventure au scénario original est une belle surprise."
-        },
-        {
-          "titre_presse": "Ecran Large",
-          "note": 3.0,
-          "auteur": "Antoine Desrues",
-          "citation": "S’il est plombé par sa seconde moitié plus mécanique, Le Royaume de Nubie a le mérite d’être un vrai film burlesque, qui ose en plus amener du neuf dans le cœur de la relation entre Astérix et Obélix. Simple, mais efficace."
-        },
-        {
-          "titre_presse": "La Croix",
-          "note": 3.0,
-          "auteur": "Charlotte de Frémont",
-          "citation": "L’animation de cette quête inédite pèche un peu par son manque d’inventivité, mais les ingrédients scénaristiques d’un bon Astérix sont réunis."
-        },
-        {
-          "titre_presse": "La Voix du Nord",
-          "note": 3.0,
-          "auteur": "Christophe Caron",
-          "citation": "Qu’on se rassure, l’esprit est bien là, entre deux gags et trois jeux de mots. Christian Clavier renoue avec Astérix (au doublage). Et le film prône la réconciliation garçons-filles, en même temps que l’entraide entre les peuples."
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 3.0,
-          "auteur": "Stéphanie Belpêche",
-          "citation": "Le scénario original, ancré dans la modernité et très référencé (on pense notamment à la saga \"Black Panther\" de Marvel), est signé Alexandre de La Patellière et Matthieu Delaporte (\"Le Comte de Monte Cristo\"), tandis que le réalisateur Alexandre Heboyan mêle plusieurs techniques d’animation pour rendre ce récit d’aventures sur l’amitié et la parentalité le plus dynamique possible."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 3.0,
-          "auteur": "Violette Messager",
-          "citation": "Cette nouvelle aventure originale prend place en Nubie - l’occasion de rendre l’univers du Gaulois plus contemporain et inclusif. En dépit de quelques faiblesses, le film propose une aventure rafraîchissante, drôle et rythmée."
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 3.0,
-          "auteur": "Théo Ribeton",
-          "citation": "Le petit moustachu se prépare à refaire chauffer le tiroir-caisse dans un nouveau film animé bien équilibré entre respect du ton de Goscinny et petites modernisations."
-        },
-        {
-          "titre_presse": "Nice-Matin",
-          "note": 3.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Un périple solide, donc, agréable à l’œil (mais loin des standards actuels voire même de la patte 2D des volets datant des années 1960/1970), qui compense ses baisses de régime par sa bonne humeur générale et sa succession de trouvailles malicieusement glissées par les scénaristes."
-        },
-        {
-          "titre_presse": "Paris Match",
-          "note": 3.0,
-          "auteur": "Yannick Vely",
-          "citation": "Scénaristes expérimentés, Alexandre De La Patellière et Matthieu Delaporte (« Le Comte de Monte-Cristo ») reviennent aux fondamentaux de la bande dessinée sans forcer le trait : une histoire de potion magique avec un ingrédient mystère qu'il faut retrouver, promesse d’un voyage en Terre inconnue avec un message dans l’air du temps à destination des petits et des grands enfants (...)."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 3.0,
-          "auteur": "Thierry Chèze",
-          "citation": "Et pour partir à l’assaut de ce monument, il peut compter sur un duo qui par deux fois déjà (Renaissance et The Prodigies) s’était essayé à l’écriture d’un film d’animation : Alexandre de la Patellière et Mathieu Delaporte. Et leur patte, enlevée, inventive, malicieuse se retrouve dans ce Royaume de Nubie (...)."
-        },
-        {
-          "titre_presse": "Sud Ouest",
-          "note": 3.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Le doublage, assuré par Christian Clavier dans le rôle d’Astérix et François-Xavier Demaison dans celui d’Obélix, est un autre atout sympathique. Preuve que ces sacrés Gaulois résistent au temps et n’ont pas fini de boire leur fameuse potion magique !"
-        },
-        {
-          "titre_presse": "Télé 7 Jours",
-          "note": 3.0,
-          "auteur": "Julien Barcilon",
-          "citation": "Réjouissant."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 3.0,
-          "auteur": "Adèle Buijtenhuijs",
-          "citation": "Un épisode bien ficelé aux anachronismes savoureux."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 3.0,
-          "auteur": "Arthur Champilou",
-          "citation": "Bien que réalisée en images de synthèse, la mise en scène s’inscrit graphiquement dans la lignée du dessin animé traditionnel, offrant à ses personnages et à ses décors des modélisations rompant avec le photoréalisme convenu des blockbusters d’animation contemporains : des corps, des animaux, des plantes disproportionnés, des expressions faciales burlesques, des mouvements défiant les lois de l’anatomie humaine et de la physique."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 2.0,
-          "auteur": "Nicolas Schaller",
-          "citation": "Quelques calembours et gags bon enfant, certes, un certain soin apporté aux couleurs, mais que tout cela est platounet, sans panache ni personnalité. Si loin de la facture et de la drôlerie pétaradantes de la série d’Alain Chabat « le Combat des chefs »."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 2.0,
-          "auteur": "Pauline Croquet",
-          "citation": "La nouvelle aventure des célèbres personnages de Goscinny et Uderzo peine à réinventer la série dans son humour et ses péripéties."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 2.0,
-          "auteur": "Chloé Caye",
-          "citation": "Malgré le dépaysement et de nouveaux scénaristes aux commandes, la saga animée commence à s'essouffler."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 1.0,
-          "auteur": "Olivier Delcroix",
-          "citation": "Le film d’animation signé des scénaristes du Comte de Monte-Cristo est complètement à côté de la plaque. La faute à l’infantilisation du village gaulois qui réduit à néant l’esprit de la bande dessinée."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-313265/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 232
-    }
-  },
-  {
     "titre": "Au nom de la loi",
     "annee": null,
     "duree_minutes": null,
@@ -310,7 +100,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-15801/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.8,
-      "nb_notes_spectateurs": 3588
+      "nb_notes_spectateurs": 3589
     }
   },
   {
@@ -323,14 +113,6 @@
     "synopsis": "Violoncelliste de talent, Alex Serian (Pedro Pascal) revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6dc9d4d7-0331-41a9-a7aa-a23f55cfabb4.jpg",
     "seances": [
-      {
-        "heure": "05/12 21:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "06/12 10:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "06/12 21:30",
         "cinema": "Aventure"
@@ -507,222 +289,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000021740/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.1,
-      "nb_notes_spectateurs": 94
-    }
-  },
-  {
-    "titre": "Benvenuta",
-    "annee": 1983,
-    "duree_minutes": 106,
-    "realisateurs": [
-      "André Delvaux"
-    ],
-    "synopsis": "Un scénariste recueille les propos d’une romancière sur sa passion intense vécue avec un Napolitain et décrite dans un de ses livres. En se racontant, elle revit l’émotion de cette relation. Réelle ou inventée ? D’après Suzanne Lilar, un Delvaux quintessentiel.\n\n",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/4ee17ae4-2db0-4708-9f17-418974721858.jpeg",
-    "seances": [
-      {
-        "heure": "05/12 18:30",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "30484",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-30484/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-30484/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 2.9,
-      "nb_notes_spectateurs": 20
-    }
-  },
-  {
-    "titre": "Big Fun in the Big Town",
-    "annee": 1986,
-    "duree_minutes": 40,
-    "realisateurs": [
-      "Bram van Splunteren"
-    ],
-    "synopsis": "Deux faces, comme un disque : d’un côté une équipe de télé qui part à l’aventure, de l’autre une culture qui n’attend personne. Tout le film se joue dans l’écart entre les deux. Septembre 1986, un réalisateur néerlandais, Bram van Splunteren, atterrit à N.Y avec son équipe.Venu de la radio, spécialiste de rock, auquel il consacrera de nombreux documentaires, il vient découvrir le Hip Hop qui sera une véritable claque, qu’il veut transcrire en images. Ce qui sera facilité par Marcel Vanthilt qui apporte ici son énergie si particulière en menant les rencontres avec enthousiasme communicatif. Huit jours pour comprendre ce que veut dire \"hip hop\". Pas de filet mais l’intuition qu’il se passe là-bas quelque chose que l’Europe ne voit pas arriver. Un documentaire à l’état brut, tout comme cette culture où la caméra \"écoute\". Personne ne cherche à fabriquer une légende : on est dans l’atelier, pas dans le musée, ni le zoo. Une culture dans le conflit entre avènement et dépossession. Les Last Poets, les anciens, portent déjà la parole avant que le genre ait un nom. Les jeunes, eux, arrivent avec des baskets, des rimes et de l’ambition. Ils ont filmé un début et une fin, le commencement d’un empire, un genre qui va conquérir la planète.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/00a994a1-cff0-41b8-ae61-b65ae1dcca23.jpg",
-    "seances": [
-      {
-        "heure": "05/12 19:00",
-        "cinema": "Nova"
-      }
-    ],
-    "allocine": null
-  },
-  {
-    "titre": "Billie, à la croisée des mondes",
-    "annee": 2026,
-    "duree_minutes": 109,
-    "realisateurs": [
-      "Jason Hand",
-      "Fawn Veerasunthorn"
-    ],
-    "synopsis": "Dans \"Billie, à la croisée des mondes\" Billie, une adolescente impulsive et anticonformiste, découvre qu’elle possède de mystérieux pouvoirs magiques. Lorsque ceux-ci se libèrent de façon inattendue, elle est entraînée dans une aventure spectaculaire qui l’emmène de sa banlieue jusqu’à Hexe, un vaste monde peuplé de sorcières. Billie est alors contrainte de faire équipe avec sa mère prudente, Alice. En perçant des secrets de famille longtemps enfouis, elles découvrent des révélations qui pourraient changer à jamais le monde des sorcières.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2678dcee-9ae6-4952-9aad-fd56e50dbdb2.jpg",
-    "seances": [
-      {
-        "heure": "06/12 10:45",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "06/12 12:15",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "06/12 14:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 14:30",
-        "cinema": "Aventure"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "312529",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-312529/critiques/presse/",
-      "note_moyenne_presse": 3.1,
-      "nb_critiques_presse": 22,
-      "critiques_presse": [
-        {
-          "titre_presse": "20 Minutes",
-          "note": 5.0,
-          "auteur": "Caroline Vié",
-          "citation": "Magique et festif."
-        },
-        {
-          "titre_presse": "Franceinfo Culture",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "De l'aventure, des paysages oniriques et des personnages fantastiques, le film rassemble tous les ingrédients d'un beau voyage imaginaire comme Disney sait le faire."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "N. V.",
-          "citation": "Billie à la croisée des mondes s’avère esthétiquement magnifique et rempli de trouvailles visuelles (qu’autorise volontiers la magie !)."
-        },
-        {
-          "titre_presse": "Le Journal du Geek",
-          "note": 4.0,
-          "auteur": "Julie Hay",
-          "citation": "Billie à la croisée des mondes change la recette Disney et parvient à s'illustrer comme une aventure rafraichissante au sein d'une écurie qui a longtemps remâché ses idées. La grande révolution, la vraie, n'est pas encore là, mais c'est déjà assez nouveau pour qu'on se laisse prendre au jeu."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 4.0,
-          "auteur": "R.B.",
-          "citation": "S’il est un peu trop agité par moments, et affublé d’un graphisme un peu trop criard à d’autres, ce nouveau Disney de Noël séduit par ses personnages étonnants et des séquences drôles et enlevées. Centré sur de beaux personnages féminins, « Billie à la croisée des mondes », devrait séduire les plus jeunes et leurs familles. Et permet d’entendre la voix de Jodie Foster, qui double de façon épatante la très méchante grand-mère..."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 4.0,
-          "auteur": "Philippe Lemoine",
-          "citation": "Un Disney de Noël efficace qui fait la part belle aux héroïnes."
-        },
-        {
-          "titre_presse": "Abus de Ciné",
-          "note": 3.0,
-          "auteur": "Ray Lamaj",
-          "citation": "Si, sur le papier, cette histoire et cet univers avaient tout pour permettre d’explorer des thématiques fort intéressantes, le film finit par devenir un récit très lambda, d’aventure familiale, calibré pour ne froisser personne et rassembler le plus de monde possible, ce qui en fait, paradoxalement, un produit qui reste éloigné du spectateur."
-        },
-        {
-          "titre_presse": "Dernières Nouvelles d'Alsace",
-          "note": 3.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "Du Disney familial pur jus."
-        },
-        {
-          "titre_presse": "Ecran Large",
-          "note": 3.0,
-          "auteur": "Antoine Desrues",
-          "citation": "On s’attendait à bien pire, et le film a le mérite de surprendre quand il interroge les sacrifices de la maternité. Mais \"Billie, à la croisée des mondes\" n’arrive que trop rarement à convoquer cette magie qu’on espère d’un tel monde enchanté… et d’un Disney de Noël."
-        },
-        {
-          "titre_presse": "La Croix",
-          "note": 3.0,
-          "auteur": "La rédaction",
-          "citation": "Billie, ado turbulente, découvre qu’elle est issue d’une longue lignée de sorcières. Catapultées dans le royaume des sortilèges, Billie et sa mère devront affronter leur aïeule, reine jalouse de son pouvoir. Production de Noël de Disney, ce film d’animation sympathique réhabilite la figure de la sorcière tout en sublimant des traumas familiaux."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 3.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "Une aventure effrénée dans la lignée de Rebelle et Vaiana."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 3.0,
-          "auteur": "Philippe Guedj",
-          "citation": "Surtout, le film fait beaucoup d’emprunts aux succès de la pop culture récente – un trio de sorcières échappé de K-Pop Demon Hunters, des visions dans un monde intermédiaire qui ressemblent furieusement à celles de Stranger Things, un univers globalement inspiré de Harry Potter… Si le film remplit son office de sortie festive auprès des plus jeunes, il se laisse aussi bien vite oublier."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 3.0,
-          "auteur": "Ameline Grout",
-          "citation": "Malgré une méchante réjouissante et un lien mère/fille touchant, cette aventure Disney peine à s’affranchir de ses recettes, déjà bien trop connues."
-        },
-        {
-          "titre_presse": "Nice-Matin",
-          "note": 3.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Le royaume de Hexe, où se déroule la majorité de l’intrigue, épate par sa diversité et sa cohérence. Disney ose aussi (enfin) insérer un peu de politique en montrant un peuple réprimé."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 3.0,
-          "auteur": "Pierre Lunn",
-          "citation": "On attendait Disney au tournant. Billie à la croisée des mondes est le premier film original du studio depuis le naufrage de Wish, autant dire un crash-test. Verdict : ça passe. Pas très haut, mais ça passe."
-        },
-        {
-          "titre_presse": "Sud Ouest",
-          "note": 3.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Un manque de prise de risque qui ne doit pas faire oublier les qualités intrinsèques de cette œuvre, qui met donc en scène cette fameuse Billie et sa maman, deux sorcières unies pour faire face à la grand-mère, dotée de redoutables pouvoirs."
-        },
-        {
-          "titre_presse": "Télé Loisirs",
-          "note": 3.0,
-          "auteur": "La Rédaction",
-          "citation": "Un travail titanesque pour un résultat qui devrait enchanté toute la famille."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 3.0,
-          "auteur": "Cécile Mury",
-          "citation": "La dernière production des studios Disney évoque les liens mère-fille avec intelligence et tendresse, dans un univers qui laisse cependant un goût de déjà-vu."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 2.0,
-          "auteur": "P. Cr.",
-          "citation": "Billie est une ado effrontée dont le style rappelle les héroïnes des sitcoms de la chaîne Disney Channel, au tournant des années 2000. Quant au design des personnages, il relève de cette 3D caractéristique des films de Disney des années 2010, une valeur sûre dont certaines IA génératives se sont inspirées. Rien qui n’empêche une certaine lassitude d’affleurer chez le spectateur."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 2.0,
-          "auteur": "Adrien Gombeaud",
-          "citation": "Enième histoire de monde parallèle et de sorcière qui s'ignore, le cru de Noël 2026 du mythique studio américain manque d'inspiration… et de chansons."
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 1.0,
-          "auteur": "Michaël Mélinard",
-          "citation": "Le scénario est indigent et les images d’une rare laideur."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 1.0,
-          "auteur": "Arthur Champilou",
-          "citation": "À notre plus grand regret, ce nouveau film atteste que The Walt Disney Company a définitivement cédé à toutes les conventions des plateformes de streaming."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-312529/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 412
+      "nb_notes_spectateurs": 121
     }
   },
   {
@@ -733,10 +300,6 @@
     "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Mais le clan Roussel n’est pas exactement comme les autres: France, l’impressionnante maîtresse de maison, est la directrice d’un prestigieux festival de photographie. Autour d’elle gravitent un amant tout aussi brillant et cultivé, un père professeur de philosophie, un fils journaliste, une sœur professeur aux beaux-arts et un neveu en prépa littéraire. Stan découvre alors la tradition familiale: à chaque anniversaire de France, on lance une partie de Trivial Pursuit. Il sait qu’il n’a aucune chance face à ces érudits biberonnés à la culture, mais il n’a pas le choix: toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner? Après tout ce n’est qu’un jeu de société…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0c2ebd59-87f1-4967-a244-339637e4c78b.jpg",
     "seances": [
-      {
-        "heure": "05/12 18:00",
-        "cinema": "Aventure"
-      },
       {
         "heure": "06/12 18:00",
         "cinema": "Aventure"
@@ -947,7 +510,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-316136/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 1524
+      "nb_notes_spectateurs": 1577
     }
   },
   {
@@ -961,35 +524,13 @@
       {
         "heure": "06/12 18:30",
         "cinema": "Cinematek"
-      }
-    ],
-    "allocine": null
-  },
-  {
-    "titre": "Chaplin",
-    "annee": 1992,
-    "duree_minutes": 144,
-    "realisateurs": [
-      "Richard Attenborough"
-    ],
-    "synopsis": "Un génie du music-hall immigre aux États-Unis et révolutionne le septième art en inventant le personnage de Charlot, devenant la star la plus célèbre et contestée du monde. De son enfance misérable dans les bas-fonds de Londres jusqu’à son exil politique en Suisse, Richard Attenborough orchestre une fresque biographique monumentale en confiant le rôle-titre à Robert Downey Jr., qui livre une performance mimétique.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3937325c-aa9f-4bc4-8f80-4f077bf33f64.jfif",
-    "seances": [
+      },
       {
-        "heure": "06/12 15:00",
+        "heure": "12/12 18:00",
         "cinema": "Cinematek"
       }
     ],
-    "allocine": {
-      "allocine_id": "4642",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-4642/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-4642/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 1593
-    }
+    "allocine": null
   },
   {
     "titre": "Claude",
@@ -1056,8 +597,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000038378/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.0,
-      "nb_notes_spectateurs": 183
+      "note_moyenne_spectateurs": 2.9,
+      "nb_notes_spectateurs": 229
     }
   },
   {
@@ -1070,34 +611,6 @@
     "synopsis": "Un organisateur de soirées new-yorkais, adepte de la fête, voit son mode de vie trépidant bouleversé par l'arrivée d'un fils de 10 ans dont il ignorait l'existence.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
-      {
-        "heure": "05/12 17:20",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "05/12 19:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "05/12 21:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "05/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "05/12 21:15",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "05/12 21:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 12:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "06/12 15:45",
         "cinema": "Palace"
@@ -1394,7 +907,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000036932/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 1998
+      "nb_notes_spectateurs": 2040
     }
   },
   {
@@ -1405,10 +918,6 @@
     "synopsis": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1fe0bb9e-5799-45df-93ba-869af060ab33.png",
     "seances": [
-      {
-        "heure": "06/12 13:00",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "07/12 16:30",
         "cinema": "Vendôme"
@@ -1565,7 +1074,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000043822/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 259
+      "nb_notes_spectateurs": 266
     }
   },
   {
@@ -1578,14 +1087,6 @@
     "synopsis": "Pierre, un jeune soldat belge, souhaite faire ses preuves sur le champ de bataille durant la Première Guerre mondiale. À l’arrière du front, il rencontre Francis, chargé de trouver un moyen de remonter le moral des troupes.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d91b4dee-6c83-4dce-8e8d-fcd9cbb45ce8.jpg",
     "seances": [
-      {
-        "heure": "05/12 21:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "05/12 21:30",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "06/12 20:25",
         "cinema": "Palace"
@@ -1853,8 +1354,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000017168/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 937
+      "note_moyenne_spectateurs": 3.9,
+      "nb_notes_spectateurs": 969
     }
   },
   {
@@ -1976,8 +1477,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000004190/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.2,
-      "nb_notes_spectateurs": 283
+      "note_moyenne_spectateurs": 3.3,
+      "nb_notes_spectateurs": 302
     }
   },
   {
@@ -2121,22 +1622,6 @@
     "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
-      {
-        "heure": "05/12 16:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "05/12 18:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "05/12 21:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 13:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "06/12 18:30",
         "cinema": "Vendôme"
@@ -2376,8 +1861,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-302095/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.2,
-      "nb_notes_spectateurs": 332
+      "note_moyenne_spectateurs": 4.1,
+      "nb_notes_spectateurs": 416
     }
   },
   {
@@ -2481,10 +1966,6 @@
     "synopsis": "Dans le village isolé de Hope Harbor, en Corée du Sud, le chef de la police Bum-seok et l'agente Sung-ae sont appelés à enquêter sur une créature mystérieuse qui sème la terreur parmi les habitants. Mais les apparences sont trompeuses, et les perceptions peuvent être erronées. Ce qui commence par l'ignorance sème les graines du désastre, et les conflits humains dégénèrent en une tragédie aux proportions cosmiques.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/93a9d80b-ac04-4154-a782-8b4e02a7885c.jpg",
     "seances": [
-      {
-        "heure": "06/12 13:00",
-        "cinema": "Aventure"
-      },
       {
         "heure": "08/12 13:00",
         "cinema": "Aventure"
@@ -2715,184 +2196,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-314882/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.5,
-      "nb_notes_spectateurs": 2587
-    }
-  },
-  {
-    "titre": "Hunger Games: Sunrise on the Reaping",
-    "annee": 2026,
-    "duree_minutes": 159,
-    "realisateurs": [
-      "Francis Lawrence"
-    ],
-    "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymitch Abernathy essaie de ne pas trop penser à ses chances. Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsque qu'il est appelé, tous ses rêves s'effondrent. Il est arraché à sa famille et à son amour, transporté au Capitole avec les trois autres tributs du District 12 : une jeune amie qui est presque une sœur pour lui, un parieur compulsif, et la fille la plus prétentieuse de la ville. Alors que les Jeux commencent, Haymitch comprend qu'il a été piégé pour échouer. Mais il est prêt à se battre... et faire en sorte que ce combat résonne bien au-delà de l'arène.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/855d6cef-7dfb-4a6f-ba3e-acc96e23eec5.jpg",
-    "seances": [
-      {
-        "heure": "05/12 17:20",
-        "cinema": "Le Stockel"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000004528",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000004528/critiques/presse/",
-      "note_moyenne_presse": 3.0,
-      "nb_critiques_presse": 25,
-      "critiques_presse": [
-        {
-          "titre_presse": "Le Journal du Geek",
-          "note": 5.0,
-          "auteur": "Elisa Rahouadj",
-          "citation": "Avec une mise en scène luxuriante, un souffle spectaculaire saisissant, et un casting cinq étoiles, ce volet nous offre une fresque parfaite des Jeux de l'exubérance."
-        },
-        {
-          "titre_presse": "20 Minutes",
-          "note": 4.0,
-          "auteur": "Caroline Vié",
-          "citation": "Ce nouvel opus bien ficelé est porteur d’un message libertaire sympathique."
-        },
-        {
-          "titre_presse": "GQ",
-          "note": 4.0,
-          "auteur": "Cathy Tran",
-          "citation": "Sixième film de la saga et second préquel, \"Hunger Games : Lever de soleil sur la moisson\" marque les esprits par son ambition, son discours politique féroce et un héros aussi touchant que déterminé."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "É. S.",
-          "citation": "Si Hunger Games se renouvelle peu, le contexte, lui, évolue. Des adolescents forcés de lutter pour survivre sous le regard cynique d’adultes en mal de divertissement, le futur imaginé par Suzanne Collins ressemble à notre présent."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 4.0,
-          "auteur": "Gaël Golhen",
-          "citation": "Avant Katniss, il y avait Haymitch. Onze ans après la fin de la saga portée par Jennifer Lawrence, Hunger Games revient avec un deuxième préquel. Une réussite qui montre un univers dystopique hélas assez prémonitoire."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 4.0,
-          "auteur": "Gael Golhen",
-          "citation": "Dans le rôle principal, Joseph Zada est une révélation. Charme de voyou, rage rentrée : il ne copie pas Woody Harrelson, il le fabrique."
-        },
-        {
-          "titre_presse": "Voici",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Un teen-blockbuster largement au-dessus de la moyenne."
-        },
-        {
-          "titre_presse": "Dernières Nouvelles d'Alsace",
-          "note": 3.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "Il faut chercher du côté des personnages secondaires l’attraction de cet épisode : Elle Fanning en Effie Trinket, Jesse Plemons en Plutarch, et surtout Glenn Close en Drusilla grotesque et extravagante sont épatants. Chacun de leur apparition apporte du caractère et de la folie, subvertissant le programme."
-        },
-        {
-          "titre_presse": "Ecran Large",
-          "note": 3.0,
-          "auteur": "Antoine Desrues",
-          "citation": "\"Hunger Games\" surprend toujours par sa constance qualitative et sa pertinence politique, quitte à sacrifier le poids émotionnel des jeux (un peu décevants ici) au profit de leur mise en place."
-        },
-        {
-          "titre_presse": "Franceinfo Culture",
-          "note": 3.0,
-          "auteur": "Louisa Darrigrand",
-          "citation": "Malgré un décor innovant, l'histoire de \"Hunger Games : lever de soleil sur la moisson\" souffre de quelques redites. L'émulation collective qui transpirait des premiers films et en faisait des succès, peine à se faire sentir."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 3.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "Une jeunesse sacrifiée qui tente de sauver sa peau dans un monde terriblement injuste, cynique et révoltant - c’est d’actualité, leur résistance et rébellion contre une société qui les manipule comme des pions et les anéantit…"
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 3.0,
-          "auteur": "Stéphanie Belpêche",
-          "citation": "Après une longue introduction, le jeu de massacre est enfin lancé et parvient à se renouveler, en dépit d’une mise en scène un peu aseptisée."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 3.0,
-          "auteur": "Bo. B.",
-          "citation": "Reste les bonnes surprises, et ce Hunger Games n’est pas dénué de qualités. A commencer par quelques scènes d’action très réussies et une manière malicieuse de déjouer certaines attentes. Dommage que Francis Lawrence se sente obligé d’appuyer autant ses effets mélodramatiques."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 3.0,
-          "auteur": "Renaud Baronian",
-          "citation": "Première partie réussie, casting magnifique, mais deuxième heure trop violente et effets numériques abusifs : le nouveau volet de la saga dystopique en salles mercredi 18 novembre ne convainc pas totalement."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 3.0,
-          "auteur": "Adrien Gombeaud",
-          "citation": "Second préquel des aventures de Katniss Everdeen, le nouvel épisode des « Hunger Games » a tout d'un au revoir. Tandis que la formule montre des signes d'essoufflement à l'écran, le symbole de la rébellion irrigue plus que jamais les mouvements sociaux au-delà des salles obscures."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 3.0,
-          "auteur": "Ameline Grout",
-          "citation": "Doté de quelques interprètes convaincants et abordant de front la question de la propagande, ce prequel appauvrit un peu la mythologie de la saga."
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 3.0,
-          "auteur": "Simon Besnard",
-          "citation": "En reléguant les affrontements sanglants hors champ, le film rappelle opportunément que le véritable combat ne s’est jamais joué entre les individus, mais bien contre le système oppressif qui les aliène."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 3.0,
-          "auteur": "Jérémy Piette",
-          "citation": "Dernière cuvée de la lucrative saga, le film de Francis Lawrence dissèque, avec une esthétique renouvelée, les rouages pervers du voyeurisme de classe."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 3.0,
-          "auteur": "Chloé Delos-Eray",
-          "citation": "Dans des décors spectaculaires, deux fois plus d’ados sont envoyés se battre à mort dans l’arène. Hollywood fait ce qu’il sait faire avec ce blockbuster efficace, parfois trop superficiel."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 3.0,
-          "auteur": "Victoire Marin",
-          "citation": "Toujours sympathique même si sans véritable surprise, la saga Hunger Games continue avec un sixième volet dans la lignée des opus précédents."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 2.0,
-          "auteur": "Philippe Guedj",
-          "citation": "Nous frôlons l’indigestion, mais pour les fans le cahier des charges est assurément rempli. Le succès massif devrait être au rendez-vous."
-        },
-        {
-          "titre_presse": "Télé 7 Jours",
-          "note": 2.0,
-          "auteur": "Julien Barcilon",
-          "citation": "Seuls les fans des livres y trouveront peut-être matière à se réjouir."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 1.0,
-          "auteur": "Nicolas Schaller",
-          "citation": "Ce sixième volet de la saga dystopique pour ados, prequel du premier, est la reproduction du même en beaucoup moins bien et sans Jennifer Lawrence (ou presque). Tarantino a raison : mieux vaut revoir « Battle Royale »."
-        },
-        {
-          "titre_presse": "Nice-Matin",
-          "note": 1.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Le sixième long métrage consacré à la célèbre saga déçoit dans son approche, son manque de rythme et fait dans la redite."
-        },
-        {
-          "titre_presse": "Sud Ouest",
-          "note": 1.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Entre la direction artistique kitschissime, les effets spéciaux ratés, une partie « Hunger Games » bâclée de quarante minutes, où ce héros malgré lui ne tue personne et déjoue des pièges qui surgissent quand ça arrange le scénario, les incessants bavardages, le jeu d’acteurs approximatif et le peu d’action, les faux pas sont nombreux."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000004528/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.8,
-      "nb_notes_spectateurs": 2504
+      "nb_notes_spectateurs": 2605
     }
   },
   {
@@ -2915,32 +2219,6 @@
       "nb_critiques_presse": 0,
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000054490/critiques/spectateurs/",
-      "note_moyenne_spectateurs": null,
-      "nb_notes_spectateurs": null
-    }
-  },
-  {
-    "titre": "Judex I",
-    "annee": 1916,
-    "duree_minutes": 133,
-    "realisateurs": [
-      "Louis Feuillade"
-    ],
-    "synopsis": "Justicier au grand cœur, vamp et gavroche, comique et ingénue : le serial populaire à la Feuillade, au fil d'épisodes à surprises, où le quotidien basculait souvent dans la magie de l'insolite.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/979111ba-39eb-473d-aba9-7baf3cd0dc54.jpg",
-    "seances": [
-      {
-        "heure": "05/12 18:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "127296",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-127296/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-127296/critiques/spectateurs/",
       "note_moyenne_spectateurs": null,
       "nb_notes_spectateurs": null
     }
@@ -3063,70 +2341,33 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-145368/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.0,
-      "nb_notes_spectateurs": 19626
+      "nb_notes_spectateurs": 19628
     }
   },
   {
-    "titre": "L'incroyable Noël de Shaun le mouton",
-    "annee": 2023,
-    "duree_minutes": 52,
+    "titre": "Krush Groove",
+    "annee": 1985,
+    "duree_minutes": 97,
     "realisateurs": [
-      "Steve Cox"
+      "Michael Schultz"
     ],
-    "synopsis": "Un programme de 2 courts métrages :\nJoyeux Noël, Timmy ! (22 min)\nShaun le mouton, L’échappée de Noël (30 min)\n\nCette année, Noël devrait être parfait ! Sauf qu’avec Shaun et son troupeau d’amis rien ne se passe jamais comme prévu… Les joyeux préparatifs se transforment rapidement en une mission quasi impossible : entre les guirlandes tyroliennes, les paquets cadeaux surprises et les enfants pas vraiment sages, ça ne va pas être une mince affaire de réunir tout le monde autour du sapin. Prêts pour une course poursuite en traineau ? À vos marques, prêts, moutonnez !",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/82d4f379-602d-4cb5-b988-8b52d76cfba0.jpg",
+    "synopsis": "Russell Walker est un jeune manager d’artistes rap qui connaît la réussite ; il s’occupe, pour le label Krush Groove, de formations telles que Run-DMC et The Fat Boys. Lorsque Run-D.M.C. décroche un tube et que Russell a besoin de fonds supplémentaires pour presser davantage d’exemplaires, il emprunte de l’argent à un escroc de rue— une décision qu’il ne tarde pas à regretter.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d0ef5886-ebc7-4c09-a571-a52efd5dcf01.jpg",
     "seances": [
       {
-        "heure": "06/12 10:30",
-        "cinema": "Galeries"
+        "heure": "12/12 21:00",
+        "cinema": "Nova"
       }
     ],
     "allocine": {
-      "allocine_id": "308778",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-308778/critiques/presse/",
-      "note_moyenne_presse": 3.8,
-      "nb_critiques_presse": 6,
-      "critiques_presse": [
-        {
-          "titre_presse": "Le Parisien",
-          "note": 5.0,
-          "auteur": "Renaud Baronian",
-          "citation": "En réunissant deux anciens courts-métrages du studio d’animation britannique Aardman, ce programme pour les plus jeunes offre, en avance et dès ce mercredi en salles, le plus drôle des films de Noël."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 4.0,
-          "auteur": "Xavier Leherpeur",
-          "citation": "Une recette unique composée de folies scénaristiques et de cascades visuelles jusqu’à l’ultime image de ce cartoon revigorant d’humour absurde. En complément de programme, « Joyeux Noël Timmy », où le neveu de Shaun a commandé au bonhomme rouge un tricycle. Mais sa lettre n’est pas partie… Catastrophe !"
-        },
-        {
-          "titre_presse": "Télé Loisirs",
-          "note": 4.0,
-          "auteur": "Camille Brun",
-          "citation": "Très drôle, le film égratigne le monde égoïste des influenceurs."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 4.0,
-          "auteur": "Cécile Mury",
-          "citation": "Dans ce calendrier de l’avent coloré, rien ne manque au tableau de saison : neige, sapins, cadeaux, guirlandes, quiproquos et péripéties drôles et douces, pour enchanter les petits spectateurs."
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 3.0,
-          "auteur": "Stéphanie Belpêche",
-          "citation": "Amusant, tendre et inventif."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 3.0,
-          "auteur": "Valentine Verhague",
-          "citation": "À l’occasion de Noël, le studio Aardman sort de son chapeau de nouvelles aventures pour Shaun et sa famille. Bien qu’inégal, ce programme bénéficie, dans sa deuxième partie, d’une belle inventivité visuelle, au service d’un récit rocambolesque et ludique."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-308778/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.3,
-      "nb_notes_spectateurs": 76
+      "allocine_id": "62736",
+      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-62736/critiques/presse/",
+      "note_moyenne_presse": null,
+      "nb_critiques_presse": 0,
+      "critiques_presse": [],
+      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-62736/critiques/spectateurs/",
+      "note_moyenne_spectateurs": null,
+      "nb_notes_spectateurs": null
     }
   },
   {
@@ -3139,10 +2380,6 @@
     "synopsis": "Un groupe de lycéens français, en voyage scolaire, sont à Naples dans le but de visiter les ruines de Pompéi, mais ils éprouvent, l'un après l'autre, le désir et la colère en découvrant des corps pétrifiés par le Vésuve en 79.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d777e6cc-389f-4ed5-8aea-207c79e82a24.jpeg",
     "seances": [
-      {
-        "heure": "05/12 20:40",
-        "cinema": "Palace"
-      },
       {
         "heure": "06/12 18:15",
         "cinema": "Palace"
@@ -3401,7 +2638,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-318225/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 2382
+      "nb_notes_spectateurs": 2404
     }
   },
   {
@@ -3452,7 +2689,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-3709/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.8,
-      "nb_notes_spectateurs": 4070
+      "nb_notes_spectateurs": 4073
     }
   },
   {
@@ -3465,14 +2702,6 @@
     "synopsis": "Le Corset raconte l’enfance de Christophe, 11 ans, qui grandit dans une ferme de Beauce ; enfance marquée par les difficultés agricoles et l’autorité d’un père taiseux. Sujet à de constantes chutes à cause de sa scoliose, il est contraint de porter un corset orthopédique, véritable carcan qui entrave son corps autant que son quotidien. Entre incompréhension familiale et solitude, le jeune garçon développe un imaginaire puissant : s’il ne peut plus pencher, c’est le monde autour de lui qu’il fait basculer. À travers la musique, la découverte de l’orgue et sa rencontre avec Clara, Christophe apprivoise peu à peu sa différence et trouve un nouvel élan.  \n\nPorté par une animation traditionnelle à l’aquarelle et à l’encre de Chine, le film mêle poésie, réalisme et émotion dans un récit intime et universel, ponctué de pointes d’humour délicates et inattendues. Le film est un classique instantané qui épate par l’intelligence de sa narration, la finesse de ses personnages et son visuel d’une beauté rare.   ",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
     "seances": [
-      {
-        "heure": "05/12 16:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 14:30",
-        "cinema": "Galeries"
-      },
       {
         "heure": "06/12 16:00",
         "cinema": "Palace"
@@ -3490,42 +2719,6 @@
     "synopsis": "1943. De nazi’s bezetten België en gebruiken de nationale krant Le Soir als propagandamiddel. Terwijl het verboden is om Wapenstilstand op 11 november te herdenken, krijgt een groep verzetsstrijders een gewaagd idee: wat als ze erin zouden slagen een valse editie van Le Soir te drukken om de Belgen een hart onder de riem te steken? Hetzelfde papier, dezelfde titel, hetzelfde formaat, maar gevuld met artikelen die de bezetter belachelijk maken. Dit is het waanzinnige avontuur en het waargebeurde verhaal van een vals nummer van een echte krant…\n\n",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d98872e4-57d7-4b9d-9b4c-e346975f024c.jpg",
     "seances": [
-      {
-        "heure": "05/12 16:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "05/12 18:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "05/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "05/12 18:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "05/12 20:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "05/12 20:35",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "06/12 13:10",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 13:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 14:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "06/12 16:00",
         "cinema": "Vendôme"
@@ -3647,193 +2840,6 @@
     }
   },
   {
-    "titre": "Le Mystère Lucy Lost",
-    "annee": 2024,
-    "duree_minutes": 90,
-    "realisateurs": [
-      "Olivier Clert"
-    ],
-    "synopsis": "Lucy se sent comme étrangère parmi les siens. Ses dons extraordinaires et son étrange chevelure blanche suscitent la méfiance et l’hostilité des gens du village. Aidée de Milly, petite fille qu'elle seule peut voir, Lucy embarque dans une grande aventure pour percer le secret de ses mystérieux pouvoirs. Adapté du roman « Listen to the Moon » de l’auteur à succès britannique Michael Morpurgo.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/07c9af04-e663-4178-8c9a-351c619cf949.jpg",
-    "seances": [
-      {
-        "heure": "06/12 10:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 13:00",
-        "cinema": "Vendôme"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000012316",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000012316/critiques/presse/",
-      "note_moyenne_presse": 3.9,
-      "nb_critiques_presse": 26,
-      "critiques_presse": [
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 5.0,
-          "auteur": "Arthur Champilou",
-          "citation": "Parce que chacune de ses images célèbre l’intelligence, l’imaginaire et la sensibilité des enfants, témoins silencieux et impuissants des violences du monde, Le Mystère Lucy Lost est de ces films d’animation devenus aujourd’hui exceptionnellement rares. Un petit miracle."
-        },
-        {
-          "titre_presse": "20 Minutes",
-          "note": 4.0,
-          "auteur": "Caroline Vié",
-          "citation": "Le rencontre de deux fillettes sur une île isolée est un véritable poème filmé, ode à la différence pour petits et grands."
-        },
-        {
-          "titre_presse": "Abus de Ciné",
-          "note": 4.0,
-          "auteur": "Olivier Bachelard",
-          "citation": "Olivier Clert magnifie les paysages ventés de ces îles anglaises, dont les prairies paraissent mouvantes et les sables se traversent à cheval sur un filet d’eau, et imprime la rétine par le bleu d’un ciel pas toujours dégagé."
-        },
-        {
-          "titre_presse": "CinemaTeaser",
-          "note": 4.0,
-          "auteur": "Perrine Quennesson",
-          "citation": "Un petit goût rétro donné à un récit à hauteur d’enfant qui ne manquera pas de bouleverser les plus grands."
-        },
-        {
-          "titre_presse": "Dernières Nouvelles d'Alsace",
-          "note": 4.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "Une animation merveilleuse produite par le studio français Xilam, digne des œuvres du maître japonais Hayao Miyazaki."
-        },
-        {
-          "titre_presse": "Femme Actuelle",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Une dose de douceur qui fera du bien à tout le monde."
-        },
-        {
-          "titre_presse": "Franceinfo Culture",
-          "note": 4.0,
-          "auteur": "Falila Gbadamassi",
-          "citation": "Olivier Clert signe une œuvre qui se joue des rebondissements pour embarquer le spectateur dans la psyché d'une petite fille qui compose avec ses traumatismes."
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Il n’est jamais trop tôt pour apprendre aux enfants les vertus de la tolérance. Le mystère Lucy Lost, le premier long métrage d’Olivier Clert, évoque l’ostracisation de Lucy, une préadolescente aux cheveux blancs sur fond de Première Guerre mondiale dans l’archipel des îles Scilly, au sud de la Grande-Bretagne."
-        },
-        {
-          "titre_presse": "La Croix",
-          "note": 4.0,
-          "auteur": "Stéphane Dreyfus",
-          "citation": "Ce conte animé à l’élégante facture classique, qui emprunte beaucoup à la poésie graphique des studios Ghibli, touche au cœur en dépit de quelques acrobaties narratives. Une œuvre à voir en famille pour débattre des sujets – à l’actualité brûlante – qu’il aborde : l’intolérance et la xénophobie."
-        },
-        {
-          "titre_presse": "La Tribune Dimanche",
-          "note": 4.0,
-          "auteur": "Aurélien Cabrol",
-          "citation": "La bienheureuse influence de l’animation japonaise tendance Miyazaki ne saurait masquer la singularité du film d’Olivier Clert, qui déploie un univers graphique ample et parfaitement maîtrisé."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 4.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "Une animation merveilleuse produite par le studio français Xilam, digne des œuvres du maître japonais Hayao Miyazaki."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "Olivier Delcroix",
-          "citation": "Ovationné au dernier festival d’animation d’Annecy, le premier long-métrage d’Olivier Clert rend un bel hommage au touchant roman de l’auteur britannique."
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 4.0,
-          "auteur": "Stéphanie Belpêche",
-          "citation": "Ce long métrage du studio parisien Xilam, au scénario complexe, est marqué par l’influence formelle d’Hayao Miyazaki, pour réfléchir sur le regard des autres et l’acceptation de la différence, dans un univers poétique, singulier et onirique."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 4.0,
-          "auteur": "Élise Lépine",
-          "citation": "Vous allez pleurer devant Lucy Lost. Et quel que soit votre âge, vous allez grandir. Ne vous privez surtout pas."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 4.0,
-          "auteur": "Chloé Caye",
-          "citation": "Un film réconfortant pour les enfants… et les anciens enfants."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 4.0,
-          "auteur": "Violette Messager",
-          "citation": "Un premier long métrage d’animation élégant, qui propose une aventure aussi profonde que puissante."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 4.0,
-          "auteur": "Thierry Chèze",
-          "citation": "Une merveille de film d'animation."
-        },
-        {
-          "titre_presse": "Positif",
-          "note": 4.0,
-          "auteur": "Eithne O’Neill",
-          "citation": "Adapté d’un best-seller jeunesse de Michael Morpurgo, \"Le Mystère Lucy Lost\" mêle fantastique et fait historique. Le récit très actuel sur une crise identitaire s’adresse à tous, à partir de 10 ans. Ce film d’animation au chromatisme somptueux est une ode à la tolérance."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 4.0,
-          "auteur": "Thierry Chèze",
-          "citation": "En adaptant le livre jeunesse de Michael Morpurgo (l’auteur de Cheval de guerre), Olivier Clert signe un premier long métrage entre récit intime et épopée romanesque."
-        },
-        {
-          "titre_presse": "So Film",
-          "note": 4.0,
-          "auteur": "Victor Laye",
-          "citation": "Un plaidoyer touchant contre la xénophobie."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 4.0,
-          "auteur": "Samuel Douhaire",
-          "citation": "Cette merveille d’animation, d’une richesse visuelle rare, séduira enfants et parents."
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 3.0,
-          "auteur": "Mathilde Grasset",
-          "citation": "Comme au carrefour des courants d’air, le film ne se laisse pour autant jamais tenter par un chaos facile, œuvre au contraire à une clarté constante, à la hauteur de son ambition fédératrice."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 3.0,
-          "auteur": "Xavier Leherpeur",
-          "citation": "Première Guerre mondiale. La découverte sur les côtes anglaises d’une jeune fille inanimée suscite la défiance des habitants. A New York, une fillette embarque sur le « Lusitania ». Ces deux récits s’entrelacent dans un canevas féerique qu’une animation lyrique vient exalter."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 3.0,
-          "auteur": "Pauline Croquet",
-          "citation": "Récit d’émancipation, porteur d’espoir, le film conserve du roman certaines images fortes comme les longues chevauchées à cru de Lucy, magnifiquement retranscrites à l’écran, grâce au travail réalisé sur les décors – effets de contraste, lumière changeante selon l’heure et la météo."
-        },
-        {
-          "titre_presse": "Nice-Matin",
-          "note": 3.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Avec son cachet visuel envoûtant et sa capacité à aborder des thématiques fortes comme la mémoire, la Première Guerre mondiale, mais aussi les préjugés et la peur qui poussent les gens à se replier sur eux-mêmes et à rejeter ce qui leur est étranger, Le Mystère Lucy Lost vise juste et saura toucher un large public. Les plus petits pourront toutefois trouver la narration un peu trop complexe."
-        },
-        {
-          "titre_presse": "Sud Ouest",
-          "note": 3.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Là où l’on aurait pu craindre que ce parti pris débouche sur un mélange de styles bancal, il n’en est rien et le résultat est cohérent d’un bout à l’autre."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000012316/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.5,
-      "nb_notes_spectateurs": 406
-    }
-  },
-  {
     "titre": "Le Noël d'Ernest et Céléstine",
     "annee": 0,
     "duree_minutes": 71,
@@ -3843,10 +2849,6 @@
     "synopsis": "À l’approche des fêtes et au cœur de l’hiver, Ernest et Célestine nous entraînent dans une série d’aventures tendres, drôles et poétiques. Entre paysages enneigés, préparatifs de Noël, rencontres inattendues et moments de partage, les deux inséparables amis découvrent que la magie de cette saison se cache souvent dans les petites choses du quotidien. Au fil de six histoires pleines de douceur, ils célèbrent l’amitié, la solidarité et l’émerveillement.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
-      {
-        "heure": "05/12 15:15",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "06/12 15:15",
         "cinema": "Vendôme"
@@ -3903,7 +2905,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000041096/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.2,
-      "nb_notes_spectateurs": 8
+      "nb_notes_spectateurs": 11
     }
   },
   {
@@ -3928,8 +2930,8 @@
       "nb_critiques_presse": 0,
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000054484/critiques/spectateurs/",
-      "note_moyenne_spectateurs": null,
-      "nb_notes_spectateurs": null
+      "note_moyenne_spectateurs": 2.9,
+      "nb_notes_spectateurs": 3
     }
   },
   {
@@ -4079,26 +3081,6 @@
     "synopsis": "Couronné d’un Grand Prix au dernier Festival de Cannes, Minotaur entremêle le récit d’un adultère bourgeois à celui de la décadence des oligarques à l’aube de la guerre en Ukraine. Le dissident russe Zviaguintsev signe un film glaçant, à la mise en scène millimétrée, et dresse un constat terrible sur notre époque.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
-      {
-        "heure": "05/12 15:50",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "05/12 18:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "05/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 11:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 14:00",
-        "cinema": "Cineflagey"
-      },
       {
         "heure": "06/12 16:35",
         "cinema": "Vendôme"
@@ -4369,7 +3351,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000022205/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 1659
+      "nb_notes_spectateurs": 1666
     }
   },
   {
@@ -4383,14 +3365,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2e6dc032-1848-491e-bb91-bb0e473e27fc.jpg",
     "seances": [
-      {
-        "heure": "05/12 16:40",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "06/12 12:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "06/12 19:00",
         "cinema": "Galeries"
@@ -4533,7 +3507,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000051082/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.4,
-      "nb_notes_spectateurs": 361
+      "nb_notes_spectateurs": 362
     }
   },
   {
@@ -4577,291 +3551,6 @@
     }
   },
   {
-    "titre": "Notre Salut",
-    "annee": 2026,
-    "duree_minutes": 155,
-    "realisateurs": [
-      "Emmanuel Marre"
-    ],
-    "synopsis": "Après le génial Rien à foutre, Emmanuel Marre adapte l’histoire de son arrière grand-père,  fonctionnaire dans la France de Vichy brillamment interprété par Swann Arlaud, persuadé que ses méthodes managériales sont à même de redresser le pays. Un film politique puissant, au dispositif de mise en scène inédit, pour penser la montée pernicieuse du fascisme.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1797ce23-4fb0-4be2-adab-bf62e36a72d7.jpg",
-    "seances": [
-      {
-        "heure": "06/12 10:30",
-        "cinema": "Palace"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000007388",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000007388/critiques/presse/",
-      "note_moyenne_presse": 4.5,
-      "nb_critiques_presse": 43,
-      "critiques_presse": [
-        {
-          "titre_presse": "Bande à part",
-          "note": 5.0,
-          "auteur": "Pierre Charpilloz",
-          "citation": "Une grande œuvre de mise en scène, qui, en faisant ressentir et comprendre ce qu’a été la collaboration, propulse l’Histoire dans le présent."
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 5.0,
-          "auteur": "Charlotte Garson",
-          "citation": "Notre salut propose une troisième voie, moins académique que celle de Giannoli et moins radicale que celle de Glazer. Elle consiste à tirer le fil d’un détail bien choisi jusqu’à ce qu’il forme une pelote énorme, étouffante [...]."
-        },
-        {
-          "titre_presse": "CinemaTeaser",
-          "note": 5.0,
-          "auteur": "Emmanuelle Spadacenta",
-          "citation": "La collaboration, l’absence de colonne vertébrale et le travail comme aliénation : un film phénoménal."
-        },
-        {
-          "titre_presse": "Culturopoing.com",
-          "note": 5.0,
-          "auteur": "Pierig Leray",
-          "citation": "Avec \"Notre Salut\", cette France collaborationniste si peu imagée au cinéma prend la forme d’un faux-documentaire intime, anachronique, une nouvelle forme de dialectique qui plonge ce film d’époque dans une contemporanéité qui foudroie."
-        },
-        {
-          "titre_presse": "Dernières Nouvelles d'Alsace",
-          "note": 5.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "L'anachronisme est l'une des grandes audaces de Notre Salut : BO avec tubes pop des années 60 et 80 ; dialogues actuels ; forme de faux documentaire contemporain avec des personnages pris en flagrant délit de normalité réactionnaire."
-        },
-        {
-          "titre_presse": "Femme Actuelle",
-          "note": 5.0,
-          "auteur": "La Rédaction",
-          "citation": "Au centre du jeu, Swann Arlaud excelle à rendre son personnage opaque. Bravo !"
-        },
-        {
-          "titre_presse": "Franceinfo Culture",
-          "note": 5.0,
-          "auteur": "Laurence Houot",
-          "citation": "En montrant comment, subrepticement, pas après pas, jour après jour, une majorité finit par adhérer à des thèses racistes pour collaborer ensuite d'autant plus facilement au régime criminel qui les met en œuvre, ce film magistral - autant sur un plan historiographique que cinématographique - nous invite à méditer sur le passé, sur l'Histoire, mais aussi (et surtout) sur notre présent."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 5.0,
-          "auteur": "Guillaume Loison",
-          "citation": "Swann Arlaud excelle dans ce grand film sur le pétainisme qui tend un miroir à notre époque."
-        },
-        {
-          "titre_presse": "La Tribune Dimanche",
-          "note": 5.0,
-          "auteur": "Aurélien Cabrol",
-          "citation": "Mêlant la grande histoire à celle toute petite, en comparaison, d’un homme sans qualité et de son couple en déshérence, Emmanuel Marre [le réalisateur] parvient à donner à son film la couleur de la vraisemblance totale, tout en nous alertant sur un passé aux résonances parfois très actuelles."
-        },
-        {
-          "titre_presse": "La Voix du Nord",
-          "note": 5.0,
-          "auteur": "Christophe Caron",
-          "citation": "Un grand geste de cinéma."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 5.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "Henri Marre, c'est l'anti-monstre fasciste, mais la stupéfiante banalité du Mal, telle que décrite par la philosophe Hannah Arendt."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 5.0,
-          "auteur": "Ma. Mt.",
-          "citation": "Hors de toute tentation muséale, voilà en effet un film qui renégocie pour son compte le rapport du cinéma à l’histoire, réinvente une façon plus directe, plus frontale, de filmer celle-ci : ne pas l’enjoliver, mais s’y confronter. Chef-d’œuvre."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 5.0,
-          "auteur": "Renaud Baronian",
-          "citation": "Cette histoire vraie d’un collabo « ordinaire », campé par Swann Arlaud qui livre une prestation ahurissante, colle des frissons et donne à réfléchir sur notre époque actuelle."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 5.0,
-          "auteur": "A.G.",
-          "citation": "Une reconstitution historique magistrale qui déroute, dérange et enthousiasme."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 5.0,
-          "auteur": "Thomas Fouet",
-          "citation": "Emmanuel Marre signe le grand œuvre tant attendu sur la Collaboration."
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 5.0,
-          "auteur": "Ludovic Béot",
-          "citation": "La force radicale et irrévérencieuse du film est de ne nous accorder aucune sortie de secours. Par touches anachroniques finement composées, Marre déréalise à dessein pour qu’on ne se croie jamais à l’abri."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 5.0,
-          "auteur": "Camille Nevers",
-          "citation": "Un film beau et fou sur la compromission, à méditer au prisme de l’emprise actuelle de l’extrême droite."
-        },
-        {
-          "titre_presse": "Marie Claire",
-          "note": 5.0,
-          "auteur": "Emily Barnett",
-          "citation": "Ce film-fleuve ausculte extraordinairement les ressorts de la collaboration."
-        },
-        {
-          "titre_presse": "Nice-Matin",
-          "note": 5.0,
-          "auteur": "Mathieu Faure",
-          "citation": "Notre Salut est un film intelligent, nécessaire, fascinant et sans doute cathartique (...)."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 5.0,
-          "auteur": "Pascale Vergereau",
-          "citation": "Un très grand film sur Vichy."
-        },
-        {
-          "titre_presse": "So Film",
-          "note": 5.0,
-          "auteur": "Benjamin Cataliotti",
-          "citation": "Henri Marre n’est, de fait, jamais aussi sournois que quand il exécute les pires besognes, avec l’air gêné de celui qui craint toujours d’avoir un temps de retard alors qu’il se trouve en réalité au cœur du système. Ce qu’éclaire à la perfection ce film immense, qui n’aurait mérité rien de moins qu’une Palme."
-        },
-        {
-          "titre_presse": "Transfuge",
-          "note": 5.0,
-          "auteur": "Serge Kaganski",
-          "citation": "Le voilà donc, le grand film français sur la collaboration. Il y avait déjà l’excellent \"Lacombe Lucien\" de Louis Malle, \"La Question humaine\" de Nicolas Klotz, \"Les Rayons et les ombres\" de Xavier Giannoli, mais \"Notre salut\" d’Emmanuel Marre est un objet d’une force et d’une intelligence supérieures, quelque chose comme l’équivalent de ce que Jonathan Littell avait offert à la littérature avec \"Les Bienveillantes\"."
-        },
-        {
-          "titre_presse": "Télé 7 Jours",
-          "note": 5.0,
-          "auteur": "F. Léger",
-          "citation": "Un grand film."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 5.0,
-          "auteur": "Marie Sauvion",
-          "citation": "En s’inspirant de l’histoire de son arrière-grand-père, fonctionnaire zélé sous Pétain, le cinéaste réussit un biopic politique impressionnant de bout en bout."
-        },
-        {
-          "titre_presse": "Voici",
-          "note": 5.0,
-          "auteur": "La Rédaction",
-          "citation": "Un très grand film, porté par le toujours fascinant Swann Arlaud."
-        },
-        {
-          "titre_presse": "20 Minutes",
-          "note": 4.0,
-          "auteur": "Caroline Vié",
-          "citation": "Notre Salut se révèle un film original et exigeant. On peut être réfractaire aux partis pris esthétiques de son auteur mas il faudrait faire preuve d’une grande mauvaise foi pour ne pas saluer son ambition comme sa sincérité."
-        },
-        {
-          "titre_presse": "Abus de Ciné",
-          "note": 4.0,
-          "auteur": "Christophe Brangé",
-          "citation": "Certes, 2h39 demandent de la patience, et quelques longueurs peuvent se faire ressentir ici ou là, mais son Prix du scénario à Cannes n'a rien d'usurpé : \"Notre Salut\" est l'un des films français les plus osés de l'année."
-        },
-        {
-          "titre_presse": "Critikat.com",
-          "note": 4.0,
-          "auteur": "Adrien Mitterrand-Munch",
-          "citation": "Par la singularité de son dispositif, qui restitue un point de vue inscrit dans son époque tout en le décontextualisant, Notre salut constitue une passionnante réponse aux perspectives ouvertes par l’historiographie récente sur la France de Pétain."
-        },
-        {
-          "titre_presse": "Ecran Large",
-          "note": 4.0,
-          "auteur": "Antoine Desrues",
-          "citation": "Johann Chapoutot avait titré son livre sur le rapport entre le management moderne et le nazisme \"Libres d’obéir\", et c’est exactement ce qu’Emmanuel Marre filme avec précision, dans une approche coup de poing de la résignation politique qui nous regarde dans les yeux."
-        },
-        {
-          "titre_presse": "Elle",
-          "note": 4.0,
-          "auteur": "Marguerite Baux",
-          "citation": "Swann Arlaud est magistral."
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 4.0,
-          "auteur": "Sophie Joubert",
-          "citation": "Dans le rôle d’Henri Marre, fonctionnaire insaisissable, Swann Arlaud est impressionnant."
-        },
-        {
-          "titre_presse": "La Croix",
-          "note": 4.0,
-          "auteur": "Stéphane Dreyfus",
-          "citation": "Dans Notre salut, le cinéaste français Emmanuel Marre livre le portrait plein de nuances de son arrière-grand-père, collaborateur du régime de Vichy, en multipliant les rapprochements avec le temps présent."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "Etienne Sorin",
-          "citation": "Le tableau saisissant de la débâcle d’un homme et d’un régime."
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 4.0,
-          "auteur": "Baptiste Thion",
-          "citation": "Non dénué d'ironie, (...) \"Notre salut\" rebat les cartes de la fiction historique. Et c'est brillant."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 4.0,
-          "auteur": "Florence Colombani",
-          "citation": "Où commence l’inacceptable ? Nous sommes face à la question avec ce portrait effarant d’un homme auquel le fascisme offre l’occasion d’échapper à son perpétuel sentiment d’humiliation, et qui devient partie prenante de l’abjection la plus pure."
-        },
-        {
-          "titre_presse": "Paris Match",
-          "note": 4.0,
-          "auteur": "Yannick Vely",
-          "citation": "POUR - C’est dans le second film que se niche le cœur de « Notre Salut ». L’histoire d’amour entre Henri et Paulette (...). La petite histoire prend alors le pas sur la grande Histoire et le film devient magnifique, le salaud devenant une grande figure tragique. C’est fort."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 4.0,
-          "auteur": "François Léger",
-          "citation": "L'un des sommets ciné de l'année."
-        },
-        {
-          "titre_presse": "Sud Ouest",
-          "note": 4.0,
-          "auteur": "Julien Rousset",
-          "citation": "Le film d’Emmanuel Marre sur le régime de Vichy impressionne, sur le fond autant que par sa forme, libre et percutante."
-        },
-        {
-          "titre_presse": "Télé 2 semaines",
-          "note": 4.0,
-          "auteur": "F.-X.T.",
-          "citation": "Un portrait glaçant de la France sous Pétain."
-        },
-        {
-          "titre_presse": "Télé Loisirs",
-          "note": 4.0,
-          "auteur": "F.-X.T.",
-          "citation": "[Le] film est porté par une réalisation audacieuse, et Swann Arlaud, dans le rôle principal, livre une prestation d'une grande richesse."
-        },
-        {
-          "titre_presse": "Version Femina",
-          "note": 3.0,
-          "auteur": "Hadrien Machart",
-          "citation": "Un film dont la singu­larité du ton et de la forme en fait un objet cinématographique à découvrir."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 3.0,
-          "auteur": "Gérard Crespo",
-          "citation": "Un film historique partagé entre l’approche documentaire et un style distancié, qui propose d’éclairer la collaboration en France. Une réussite globale, avec un sublime Swann Arlaud."
-        },
-        {
-          "titre_presse": "Paris Match",
-          "note": 2.0,
-          "auteur": "Fabrice Leclerc",
-          "citation": "CONTRE - Par son propos et son écriture, tout était déjà là, finement amené, en total décalage. Alors pourquoi à tout prix en rajouter encore ? Pourquoi orner son film coup de poing d’oripeaux faciles, de figures de styles visuelles qu’il répète à l’envi (...), ses personnages slapsticks (...), ses acteurs forcés au décalage constant."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000007388/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 3570
-    }
-  },
-  {
     "titre": "Paper Tiger",
     "annee": 2026,
     "duree_minutes": 115,
@@ -4871,30 +3560,6 @@
     "synopsis": "James Gray retourne à ses premières amours avec ce thriller tendu mâtiné de tragédie familiale situé dans le milieu de la pègre russe new yorkaise. En filmant la descente aux enfers de deux frères embarqués malgré eux dans un bras de fer avec le crime, le cinéaste déploie des trésors de mise en scène pour figurer la contamination du quotidien par un mal invisible. \n",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dca65ba0-edd2-4ef2-b16b-8ed1d8fed667.jpg",
     "seances": [
-      {
-        "heure": "05/12 18:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "05/12 18:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "05/12 19:05",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "05/12 20:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "05/12 21:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "06/12 11:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "06/12 15:50",
         "cinema": "Aventure"
@@ -5239,7 +3904,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000014559/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 1341
+      "nb_notes_spectateurs": 1514
     }
   },
   {
@@ -5412,23 +4077,6 @@
       "note_moyenne_spectateurs": 3.8,
       "nb_notes_spectateurs": 162
     }
-  },
-  {
-    "titre": "Sense and Sensibility (2026)",
-    "annee": 2026,
-    "duree_minutes": 131,
-    "realisateurs": [
-      "Georgia Oakley"
-    ],
-    "synopsis": "Focus Features et Working Title présentent une nouvelle adaptation irrésistible du célèbre Raison et Sentiments de Jane Austen : une histoire charmante, pleine d’esprit et profondément touchante sur l’amour et la sororité, avec Daisy Edgar-Jones et Esmé Creed-Miles.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/427baaee-57d3-4a05-a1ab-486a8aba062f.jpg",
-    "seances": [
-      {
-        "heure": "06/12 10:30",
-        "cinema": "Aventure"
-      }
-    ],
-    "allocine": null
   },
   {
     "titre": "Sex Is Comedy",
@@ -5633,18 +4281,6 @@
     "synopsis": "Directrice d’un établissement pour personnes âgées, Marie-Lou s’efforce d’instaurer une philosophie de prise en charge innovante, fondée sur l’écoute et le respect de la dignité des résidents, malgré les résistances d’une partie de son personnel. Sa rencontre avec Mari, une metteuse en scène japonaise confrontée à un cancer, va profondément infléchir son parcours. En nouant une amitié profonde et solidaire, les deux femmes unissent leurs forces dans un combat commun : rendre possible ce qui semblait impossible.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
     "seances": [
-      {
-        "heure": "05/12 20:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 14:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 14:50",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "06/12 17:15",
         "cinema": "Galeries"
@@ -5971,18 +4607,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
       {
-        "heure": "05/12 16:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "05/12 17:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "05/12 19:45",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "06/12 19:45",
         "cinema": "Aventure"
       },
@@ -6287,166 +4911,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-25444/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 4790
-    }
-  },
-  {
-    "titre": "Tokyo Sonata",
-    "annee": 2002,
-    "duree_minutes": 119,
-    "realisateurs": [
-      "Kiyoshi Kurosawa"
-    ],
-    "synopsis": "Une famille japonaise ordinaire se désintègre lentement après que le père ait perdu son travail dans une grande société. La chronique de l’éclatement d’une famille sous la pression sociale. Un commentaire incisif sur le Japon moderne, l’instabilité économique, et le poids des attentes culturelles. Un regard humaniste de Kurosawa, dont la sobriété de la mise en scène laisse toute la finesse des personnages se dévoiler dans ce film profondément émouvant.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0d6b5314-fdfa-4c56-a910-bff63a36043a.jpg",
-    "seances": [
-      {
-        "heure": "05/12 21:30",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "135019",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-135019/critiques/presse/",
-      "note_moyenne_presse": 4.2,
-      "nb_critiques_presse": 22,
-      "critiques_presse": [
-        {
-          "titre_presse": "Brazil",
-          "note": 5.0,
-          "auteur": "Franck Unimon",
-          "citation": "(...) Il y a une réelle maestria d'équilibriste dans la tenue de ce film. Pour pouvoir d'abord produire la vision - réaliste - d'un chaos à venir. Puis pour parvenir in extremis à nous insuffler du rêve par la grâce dans le désordre (...)."
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 5.0,
-          "auteur": "Jean-Philippe Tessé",
-          "citation": "(...) Tokyo Sonata éblouit parce que Kurosawa y atteint des sommets d'expressivité avec une subtilité et une grâce qui n'ont pas d'équivalent dans son oeuvre. (...)"
-        },
-        {
-          "titre_presse": "Chronic'art.com",
-          "note": 5.0,
-          "auteur": "Jean-Sébastien Chauvin",
-          "citation": "(...) La reconnaissance de la beauté et du sentiment de sacré que dégagent certains êtres et événements de la vie, apportent enfin aux personnages une lueur, même vacillante, et le sentiment que les choses peuvent retrouver un instant l'âme qu'on se refuse à leur admettre. (...)"
-        },
-        {
-          "titre_presse": "Dvdrama",
-          "note": 5.0,
-          "auteur": "Romain Le Vern",
-          "citation": "Avec Tokyo Sonata, Kiyoshi Kurosawa oublie les trompe-l'oeil fantastiques pour réaliser une tragédie absurde et désespérée reposant sur des bases éprouvées (...) C'est aussi son meilleur film."
-        },
-        {
-          "titre_presse": "Filmsactu",
-          "note": 5.0,
-          "auteur": "Elodie Leroy",
-          "citation": "Si les récents films de Kiyoshi Kurosawa témoignaient d'une inspiration en déclin, Tokyo Sonata apporte un nouveau souffle à sa carrière grâce à un changement radical de registre. (...)  Sans conteste le plus beau film du réalisateur."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 5.0,
-          "auteur": "Jean-François Rauger",
-          "citation": "L'élégance de la mise en scène, une direction d'acteur qui ne néglige pas une forme d'humour à combustion lente, participe de la construction de cette réalité si subtilement spectrale."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 5.0,
-          "auteur": "Florence Colombani",
-          "citation": "Voir le site du Point"
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 5.0,
-          "auteur": "Serge Kaganski",
-          "citation": "(...) une force émotionnelle aussi nue que contagieuse. La marque des plus grands."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 5.0,
-          "auteur": "Philippe Azoury",
-          "citation": "(...) Tokyo Sonata est son plus beau film. Celui où il est le plus maître de son geste, celui où il ose avec un naturel déconcertant des variations insensées (...) C'est surtout son film le plus intime (...)."
-        },
-        {
-          "titre_presse": "20 Minutes",
-          "note": 4.0,
-          "auteur": "Sakurako Uozumi",
-          "citation": "(...) un cadre modèle (...) que le cinéaste va pousser au bord de l'implosion, par petites touches mêlant moins un réalisme social à la Ken Loach que l'humour et la cruauté, voire le fantastique qui fait habituellement le sel du cinéma de Kiyoshi Kurosawa. (...)"
-        },
-        {
-          "titre_presse": "L'Express",
-          "note": 4.0,
-          "auteur": "Julien Welter",
-          "citation": "Voir le site www.lexpress.fr"
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 4.0,
-          "auteur": "Dominique Widemann",
-          "citation": "Kiyoshi Kurosawa, maître de l'horreur, signe un magnifique mélodrame."
-        },
-        {
-          "titre_presse": "La Croix",
-          "note": 4.0,
-          "auteur": "Arnaud Schwartz",
-          "citation": "Cette oeuvre belle et profonde est l'une des plus belles surprises japonaises qu'il nous ait été donné de voir ces dernières années (...)"
-        },
-        {
-          "titre_presse": "Le Figaroscope",
-          "note": 4.0,
-          "auteur": "La rédaction",
-          "citation": "La désintégration d'une famille dans le Japon d'aujourd'hui, en crise. Un portrait à la fois réaliste et bouleversant."
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 4.0,
-          "auteur": "Stéphanie Belpêche",
-          "citation": "(...) Ce drame du quotidien revêt une importance toute particulière, dévoilant avec pudeur la façon dont les victimes de la crise sont prêtes à tous les sacrifices pour préserver les apparences. (...)"
-        },
-        {
-          "titre_presse": "Metro",
-          "note": 4.0,
-          "auteur": "Jennifer Lesieur",
-          "citation": "Sur une tonalité mélancolique, Kurosawa déroule les aspirations profondes d'une famille presque ordinaire pour offrir une magnifique allégorie du Japon moderne."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 4.0,
-          "auteur": "La rédaction",
-          "citation": "Un mélodrame bouillant de richesse et prenant de vigueur."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 4.0,
-          "auteur": "Gérard Delorme",
-          "citation": "Kiyoshi Kurosawa (...) revient résolument au réalisme avec ce film, probablement son meilleur (...) La conclusion (...) finit par bouleverser, autant par sa signification (...) que par la sensibilité de son exécution."
-        },
-        {
-          "titre_presse": "TéléCinéObs",
-          "note": 4.0,
-          "auteur": "Francois Forestier",
-          "citation": "(...) C`est parfaitement maîtrisé : l`émotion vient petit à petit, jusqu`au crescendo final. \"Tokyo Sonata\" est une magnifique sonatine d`automne."
-        },
-        {
-          "titre_presse": "Elle",
-          "note": 3.0,
-          "auteur": "Philippe Trétiack",
-          "citation": "(...) Fascinant."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 3.0,
-          "auteur": "Louis Guichard",
-          "citation": "(...) La première heure est un sans-faute (...). Allégorie convaincante (...) Tokyo Sonata est pourtant rattrapé par les bouffées délirantes qui plombaient les derniers opus de Kiyoshi Kurosawa (...)"
-        },
-        {
-          "titre_presse": "Studio Ciné Live",
-          "note": 2.0,
-          "auteur": "Thomas Baurez",
-          "citation": "Voir le site Studio Ciné Live"
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-135019/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 741
+      "nb_notes_spectateurs": 4791
     }
   },
   {
@@ -6500,49 +4965,6 @@
     }
   },
   {
-    "titre": "Un \"Soir\" de joie",
-    "annee": 1955,
-    "duree_minutes": 112,
-    "realisateurs": [
-      "Gaston Schoukens"
-    ],
-    "synopsis": "Autour de l'histoire vraie du « Faux Soir », une reconstitution frondeuse de l'occupation, avec résistants et humour anti-cafard, par quelques-uns des meilleurs comédiens belges d'alors. ",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dfa4ba1a-f170-4723-862b-904cc603020a.jpg",
-    "seances": [
-      {
-        "heure": "05/12 16:50",
-        "cinema": "Cineflagey"
-      }
-    ],
-    "allocine": null
-  },
-  {
-    "titre": "What Price Hollywood",
-    "annee": 1932,
-    "duree_minutes": 87,
-    "realisateurs": [
-      "George Cukor"
-    ],
-    "synopsis": "Un précurseur de Une étoile est née, brillamment mis en scène par Cukor, alliant impitoyabilité et mordant. Une serveuse devient une actrice vedette, tandis que son mentor, un réalisateur, sombre dans une profonde dépression.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d72f25d7-b962-4b21-8665-fb3df3c69997.jpg",
-    "seances": [
-      {
-        "heure": "05/12 20:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "117956",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-117956/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-117956/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.1,
-      "nb_notes_spectateurs": 20
-    }
-  },
-  {
     "titre": "When I Get Out - Ko pridem ven",
     "annee": 2025,
     "duree_minutes": 106,
@@ -6576,46 +4998,6 @@
     "synopsis": "Après Banshees of Inisherin, Martin McDonagh enfonce le clou avec cette comédie noire où l’on retrouve son goût des duos mal assortis, ici incarné par les irrésistibles Sam Rockwell et John Malkovich. Quelques jours avant le coup d’État de 1973 au Chili, deux agents de la CIA se retirent sur l’île de Pâques pour méditer sur la moralité de leurs actions.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
-      {
-        "heure": "05/12 16:10",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "05/12 16:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "05/12 16:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "05/12 18:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "05/12 18:50",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "05/12 19:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "05/12 21:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "05/12 21:25",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 12:50",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "06/12 13:30",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "06/12 16:00",
         "cinema": "Vendôme"
@@ -6902,7 +5284,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-298024/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 2579
+      "nb_notes_spectateurs": 2615
     }
   },
   {

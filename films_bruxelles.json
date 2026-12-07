@@ -1,14 +1,72 @@
 [
   {
-    "titre": "Au nom de la loi",
-    "annee": null,
-    "duree_minutes": null,
-    "realisateurs": null,
-    "synopsis": null,
-    "affiche_url": null,
+    "titre": "Anora",
+    "annee": 2024,
+    "duree_minutes": 139,
+    "realisateurs": [
+      "Sean Baker"
+    ],
+    "synopsis": "Anora, une jeune travailleuse du sexe de Brooklyn, rencontre et épouse impulsivement le fils d'un oligarque. Lorsque la nouvelle parvient en Russie, son conte de fées est menacé : les parents partent pour New York afin de faire annuler le mariage.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/28864dd0-0149-4d47-9526-81490bce6a5a.jpg",
     "seances": [
       {
-        "heure": "06/12 20:00",
+        "heure": "10/12 18:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "10/12 18:30",
+        "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "Armageddon Time",
+    "annee": 2022,
+    "duree_minutes": 114,
+    "realisateurs": [
+      "James Gray"
+    ],
+    "synopsis": "Une histoire profondément personnelle de passage à l'âge adulte sur la force de la famille et la poursuite générationnelle du rêve américain.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c76be7bc-99e9-4b8a-bc2e-596556f163eb.jpg",
+    "seances": [
+      {
+        "heure": "13/12 18:30",
+        "cinema": "Cineflagey"
+      }
+    ]
+  },
+  {
+    "titre": "Astérix : Le Royaume de Nubie",
+    "annee": 2026,
+    "duree_minutes": 86,
+    "realisateurs": [
+      "Alexandre Heboyan"
+    ],
+    "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6e4bf2c-d3ac-44b7-9601-5f847c59ce70.jpg",
+    "seances": [
+      {
+        "heure": "12/12 16:00",
+        "cinema": "Le Stockel"
+      }
+    ]
+  },
+  {
+    "titre": "Au nom de la loi",
+    "annee": 1932,
+    "duree_minutes": 84,
+    "realisateurs": [
+      "Maurice Tourneur"
+    ],
+    "synopsis": "Le corps de l'inspecteur Clamart flotte sur la Seine, une balle dans la nuque. Il était sur le point de boucler une enquête importante. Ses collègues remontent la piste...",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3e06d028-99be-4de3-a27f-9d435fe6c66a.png",
+    "seances": [
+      {
+        "heure": "09/12 18:30",
+        "cinema": "Cinematek"
+      },
+      {
+        "heure": "13/12 20:00",
         "cinema": "Cinematek"
       }
     ]
@@ -56,19 +114,52 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6dc9d4d7-0331-41a9-a7aa-a23f55cfabb4.jpg",
     "seances": [
       {
-        "heure": "06/12 21:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "07/12 16:40",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "08/12 14:15",
         "cinema": "Le Stockel"
       },
       {
         "heure": "08/12 21:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "10/12 13:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "11/12 15:00",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "12/12 13:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 21:20",
+        "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "Billie, à la croisée des mondes",
+    "annee": 2026,
+    "duree_minutes": 109,
+    "realisateurs": [
+      "Jason Hand",
+      "Fawn Veerasunthorn"
+    ],
+    "synopsis": "Dans \"Billie, à la croisée des mondes\" Billie, une adolescente impulsive et anticonformiste, découvre qu’elle possède de mystérieux pouvoirs magiques. Lorsque ceux-ci se libèrent de façon inattendue, elle est entraînée dans une aventure spectaculaire qui l’emmène de sa banlieue jusqu’à Hexe, un vaste monde peuplé de sorcières. Billie est alors contrainte de faire équipe avec sa mère prudente, Alice. En perçant des secrets de famille longtemps enfouis, elles découvrent des révélations qui pourraient changer à jamais le monde des sorcières.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2678dcee-9ae6-4952-9aad-fd56e50dbdb2.jpg",
+    "seances": [
+      {
+        "heure": "12/12 10:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "12/12 13:45",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "13/12 13:00",
         "cinema": "Aventure"
       }
     ]
@@ -82,24 +173,52 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0c2ebd59-87f1-4967-a244-339637e4c78b.jpg",
     "seances": [
       {
-        "heure": "06/12 18:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "06/12 20:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "07/12 14:45",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "08/12 14:45",
         "cinema": "Aventure"
       },
       {
         "heure": "08/12 18:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "09/12 17:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "11/12 17:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "12/12 18:00",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "12/12 19:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 17:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "14/12 14:20",
+        "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "Carrie",
+    "annee": 1976,
+    "duree_minutes": 98,
+    "realisateurs": [
+      "Brian De Palma"
+    ],
+    "synopsis": "Carrie est une adolescente torturée, mal dans sa peau et totalement ignorante de l’étendue de son pouvoir de télékinésie. Mais lorsque les brimades de sa mère, véritable bigote psychotique, et de ses camarades de classe sadiques dépassent les bornes, Carrie va laisser éclater la plus terrible des vengeances. Grâce à ses pouvoirs, cette adolescente autrefois timide va déchaîner les enfers autour d’elle dans un tourbillon de feu et de sang.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ab82131-39f0-4e9e-81f0-4d2fbbfe4ee3.jpg",
+    "seances": [
+      {
+        "heure": "11/12 21:00",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -112,27 +231,29 @@
     "affiche_url": null,
     "seances": [
       {
-        "heure": "06/12 18:30",
-        "cinema": "Cinematek"
-      },
-      {
         "heure": "12/12 18:00",
         "cinema": "Cinematek"
       }
     ]
   },
   {
-    "titre": "Claude",
-    "annee": 2026,
-    "duree_minutes": 90,
-    "realisateurs": [
-      "Clément Michel"
-    ],
-    "synopsis": "Claude, 76 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a59a6b64-b5d9-43f4-a822-13534178c9af.jpg",
+    "titre": "Changer l'eau des fleurs",
+    "annee": 0,
+    "duree_minutes": 0,
+    "realisateurs": [],
+    "synopsis": "",
+    "affiche_url": null,
     "seances": [
       {
-        "heure": "06/12 18:25",
+        "heure": "09/12 20:25",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "12/12 20:25",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "13/12 18:00",
         "cinema": "Le Stockel"
       }
     ]
@@ -147,38 +268,6 @@
     "synopsis": "Un organisateur de soirées new-yorkais, adepte de la fête, voit son mode de vie trépidant bouleversé par l'arrivée d'un fils de 10 ans dont il ignorait l'existence.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
-      {
-        "heure": "06/12 15:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 18:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 20:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 20:45",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "06/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "07/12 12:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "07/12 13:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "07/12 16:10",
-        "cinema": "Galeries"
-      },
       {
         "heure": "07/12 18:40",
         "cinema": "Vendôme"
@@ -210,6 +299,14 @@
       {
         "heure": "08/12 21:15",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "10/12 21:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "12/12 21:20",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -222,12 +319,24 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1fe0bb9e-5799-45df-93ba-869af060ab33.png",
     "seances": [
       {
-        "heure": "07/12 16:30",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "08/12 16:00",
         "cinema": "Vendôme"
+      }
+    ]
+  },
+  {
+    "titre": "Consolata Consolate",
+    "annee": 2026,
+    "duree_minutes": 60,
+    "realisateurs": [
+      "Gaspard Audouin"
+    ],
+    "synopsis": "Ce film est le parcours de Consolate, artiste-performeuse en quête d'une reconnexion avec un passé douloureux : les massacres de 1993 au Burundi et une adoption forcée en Belgique. \n\nPar son travail au théâtre et un retour aux sources, Consolate recolle peu à peu les fragments d'une vie volée.",
+    "affiche_url": null,
+    "seances": [
+      {
+        "heure": "09/12 18:50",
+        "cinema": "Cineflagey"
       }
     ]
   },
@@ -241,18 +350,6 @@
     "synopsis": "Pierre, un jeune soldat belge, souhaite faire ses preuves sur le champ de bataille durant la Première Guerre mondiale. À l’arrière du front, il rencontre Francis, chargé de trouver un moyen de remonter le moral des troupes.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d91b4dee-6c83-4dce-8e8d-fcd9cbb45ce8.jpg",
     "seances": [
-      {
-        "heure": "06/12 20:25",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 21:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "07/12 13:45",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "07/12 21:05",
         "cinema": "Palace"
@@ -284,30 +381,6 @@
     ]
   },
   {
-    "titre": "Donnie Darko",
-    "annee": 2002,
-    "duree_minutes": 114,
-    "realisateurs": [
-      "Richard Kelly"
-    ],
-    "synopsis": "Après avoir échappé de peu à un étrange accident, un adolescent en difficulté est en proie aux visions d'un gros lapin qui le manipule pour commettre une série de crimes.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/772c52e0-a96a-43e4-8128-f60931141693.jpg",
-    "seances": [
-      {
-        "heure": "06/12 20:30",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "06/12 21:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "07/12 16:30",
-        "cinema": "Aventure"
-      }
-    ]
-  },
-  {
     "titre": "Du Fioul dans les artères",
     "annee": 2026,
     "duree_minutes": 90,
@@ -317,26 +390,6 @@
     "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
-      {
-        "heure": "06/12 18:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 18:40",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "06/12 18:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "07/12 16:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "07/12 16:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "07/12 18:00",
         "cinema": "Vendôme"
@@ -360,6 +413,14 @@
       {
         "heure": "08/12 18:30",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "10/12 21:15",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "13/12 16:15",
+        "cinema": "Cineflagey"
       }
     ]
   },
@@ -378,6 +439,112 @@
     ]
   },
   {
+    "titre": "East of Eden",
+    "annee": 1955,
+    "duree_minutes": 115,
+    "realisateurs": [
+      "Elia Kazan"
+    ],
+    "synopsis": "Dans la Californie des années 1910, deux frères luttent pour conserver les faveurs de leur père, affectueux mais strict et attaché à la Bible, alors qu'un vieux secret concernant leur mère, absente depuis longtemps, refait surface.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a2e5ba48-1862-4657-8813-ae86393abf64.jpg",
+    "seances": [
+      {
+        "heure": "10/12 15:00",
+        "cinema": "Cinematek"
+      },
+      {
+        "heure": "13/12 21:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Fjord",
+    "annee": 2026,
+    "duree_minutes": 146,
+    "realisateurs": [],
+    "synopsis": "La famille de Gheorghius, roumano-norvégienne, profondément religieuse et conservatrice, s'installe dans un village au bout d'un fjord en Norvège. Bien que le couple élève ses cinq enfants selon les principes et les valeurs de la Bible, il tisse des liens étroits avec ses nouveaux voisins. Mais lorsqu’un jour Elia, l’aînée des enfants Gheorghiu, se présente à l’école couverte de bleus, l’alerte est donnée et la communauté villageoise se retourne complètement contre le mode d’éducation traditionnel des parents…",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
+    "seances": [
+      {
+        "heure": "09/12 16:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "09/12 20:30",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "09/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "10/12 13:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "10/12 20:15",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "10/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "11/12 16:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "11/12 18:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "12/12 13:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "12/12 18:25",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "12/12 18:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 15:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 18:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 20:40",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "14/12 16:10",
+        "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "Ghetto Children",
+    "annee": 2024,
+    "duree_minutes": 103,
+    "realisateurs": [
+      "Zac Manuel "
+    ],
+    "synopsis": "Dans les années 1990 et au début des années 2000, La Nouvelle-Orléans était l’épicentre du rap du Sud, grâce à des artistes influents tels que Juvenile, B.G. et Soulja Slim. Si Juvenile mène toujours une carrière florissante, les deux autres ont connu des destins tragiques : Soulja Slim a été assassiné en 2003, alors même que sa carrière prenait son envol, tandis que B.G. a été condamné à 14 ans de prison fédérale en 2012. Leurs fils — Young Juve, T.Y. et Lil' Soulja Slim — se sont rencontrés à l’adolescence et, inspirés par l’héritage qu’ils ont en commun, ont formé le groupe Ghetto Children, baptisé ainsi en référence à un morceau de Juvenile. Ce documentaire dresse un portrait intime du passage de l’enfance à l’âge adulte chez ces jeunes hommes noirs, façonnés par l’héritage de leurs pères. Le film explore la manière dont ils cherchent à se forger leur propre identité dans l’industrie musicale, tout en composant avec le poids des attentes générationnelles, les familles qu’ils fondent et la culture qui les entoure.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3ccf12ce-d67f-45da-93c0-f9889b82b9b6.png",
+    "seances": [
+      {
+        "heure": "10/12 19:00",
+        "cinema": "Nova"
+      }
+    ]
+  },
+  {
     "titre": "Giulio Regeni: Tutto il male del mondo",
     "annee": null,
     "duree_minutes": null,
@@ -392,6 +559,54 @@
     ]
   },
   {
+    "titre": "Great Expectations",
+    "annee": 1946,
+    "duree_minutes": 116,
+    "realisateurs": [
+      "David Lean"
+    ],
+    "synopsis": "Dans cette adaptation de Dickens, l’orphelin Pip apprend, par l’intermédiaire de l’avocat M. Jaggers, qu’un mystérieux bienfaiteur souhaite faire de lui un gentleman. Retrouvant celle qui l’a pris sous son aile durant son enfance, Miss Havisham, ainsi que son premier amour — la belle mais émotionnellement distante Estella —, il découvre que la vieille demoiselle a sombré dans la folie après avoir été abandonnée devant l’autel dans sa jeunesse ; elle a, en retour, façonné sa protégée pour en faire une briseuse de cœurs dénuée de tout sentiment.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10ab99ab-e109-45ad-aa32-b921f0646d9c.jpg",
+    "seances": [
+      {
+        "heure": "13/12 15:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Guilty by Suspicion",
+    "annee": 1991,
+    "duree_minutes": 105,
+    "realisateurs": [
+      "Irwin Winkler"
+    ],
+    "synopsis": "Hollywood 1951. Le metteur en scène David Merrill se retrouve inscrit sur la fameuse Liste Noire, qui désignait les gens soupçonnés d'être membres du Parti Communiste. Il refuse alors de baser sa défense sur d'éventuelles dénonciations.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/4621ade7-fde5-4530-afc0-22e765c81410.jpg",
+    "seances": [
+      {
+        "heure": "09/12 20:30",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Hell in the Pacific",
+    "annee": 1968,
+    "duree_minutes": 103,
+    "realisateurs": [
+      "John Boorman"
+    ],
+    "synopsis": "Pendant la Seconde Guerre mondiale, un pilote américain et un capitaine de la marine japonaise sont abandonnés sur une petite île inhabitée de l'océan Pacifique. Là, ils doivent cesser leur hostilité et coopérer s'ils veulent survivre, mais y parviendront-ils ?",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dc6f9051-3f2b-48e1-89cc-b91f77994bb4.jpeg",
+    "seances": [
+      {
+        "heure": "10/12 20:15",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
     "titre": "Heysel 85",
     "annee": 2026,
     "duree_minutes": 92,
@@ -399,10 +614,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/189e4060-6b87-4c4a-80db-64f4f72f5520.jpg",
     "seances": [
-      {
-        "heure": "06/12 15:15",
-        "cinema": "Galeries"
-      },
       {
         "heure": "08/12 11:45",
         "cinema": "Palace"
@@ -440,6 +651,22 @@
     ]
   },
   {
+    "titre": "Hunger Games: Sunrise on the Reaping",
+    "annee": 2026,
+    "duree_minutes": 159,
+    "realisateurs": [
+      "Francis Lawrence"
+    ],
+    "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymitch Abernathy essaie de ne pas trop penser à ses chances. Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsque qu'il est appelé, tous ses rêves s'effondrent. Il est arraché à sa famille et à son amour, transporté au Capitole avec les trois autres tributs du District 12 : une jeune amie qui est presque une sœur pour lui, un parieur compulsif, et la fille la plus prétentieuse de la ville. Alors que les Jeux commencent, Haymitch comprend qu'il a été piégé pour échouer. Mais il est prêt à se battre... et faire en sorte que ce combat résonne bien au-delà de l'arène.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/855d6cef-7dfb-4a6f-ba3e-acc96e23eec5.jpg",
+    "seances": [
+      {
+        "heure": "11/12 17:30",
+        "cinema": "Le Stockel"
+      }
+    ]
+  },
+  {
     "titre": "Il y a les maquis",
     "annee": null,
     "duree_minutes": null,
@@ -454,6 +681,22 @@
     ]
   },
   {
+    "titre": "Judex",
+    "annee": 1963,
+    "duree_minutes": 97,
+    "realisateurs": [
+      "Georges Franju"
+    ],
+    "synopsis": "Un mystérieux homme masqué, Judex, enlève un banquier sans scrupules, puis retourne contre lui ses propres connaissances. Il s’avère que le père de Judex est lié à cette vengeance exercée à l’encontre du banquier.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/061bf53f-6dae-41cc-b1db-42d99a1c6e56.jpg",
+    "seances": [
+      {
+        "heure": "11/12 18:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
     "titre": "Knit Night #17 : Matilda",
     "annee": null,
     "duree_minutes": null,
@@ -464,6 +707,22 @@
       {
         "heure": "08/12 19:00",
         "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "Kri Kri ama la tintura + Maudite soit la guerre",
+    "annee": 1913,
+    "duree_minutes": 53,
+    "realisateurs": [
+      "Alfred Machin"
+    ],
+    "synopsis": " Un mélo pacifiste (et prémonitoire), dont le dernier tiers est en couleurs. Un des incunables du cinéma belge, reconstitué par CINEMATEK. Précédé d’un court film comique des débuts du cinéma italien. ",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/56485c54-d2a8-4c67-82c9-f93641ff0847.png",
+    "seances": [
+      {
+        "heure": "12/12 19:00",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -491,16 +750,8 @@
       "Marine Atlan"
     ],
     "synopsis": "Un groupe de lycéens français, en voyage scolaire, sont à Naples dans le but de visiter les ruines de Pompéi, mais ils éprouvent, l'un après l'autre, le désir et la colère en découvrant des corps pétrifiés par le Vésuve en 79.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d777e6cc-389f-4ed5-8aea-207c79e82a24.jpeg",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b784e532-f313-4e4b-ba00-a4dd7fea2c42.jpg",
     "seances": [
-      {
-        "heure": "06/12 18:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "07/12 15:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "07/12 18:00",
         "cinema": "Palace"
@@ -512,6 +763,10 @@
       {
         "heure": "08/12 20:30",
         "cinema": "Palace"
+      },
+      {
+        "heure": "12/12 15:45",
+        "cinema": "Cineflagey"
       }
     ]
   },
@@ -522,28 +777,32 @@
     "realisateurs": [
       "François Truffaut"
     ],
-    "synopsis": "Narcissique, le cinéma se contemple en action : Truffaut filme un tournage fictif dont il serait le réalisateur. Un regard ému sur la vie professionnelle et privée des acteurs et techniciens, et succès international (Oscar du meilleur film étranger).",
+    "synopsis": "Un cinéaste déterminé peine à mener à terme son dernier projet, tout en devant faire face à une multitude de crises — personnelles comme professionnelles — qui touchent les membres de son équipe et ses comédiens.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/57a75389-567d-468e-8b8e-aa7f712d8484.jfif",
     "seances": [
       {
-        "heure": "06/12 18:00",
+        "heure": "10/12 21:15",
         "cinema": "Cinematek"
       }
     ]
   },
   {
-    "titre": "Le Corset (Iron Boy)",
+    "titre": "Le Chat Chapoté",
     "annee": 2026,
-    "duree_minutes": 89,
+    "duree_minutes": 107,
     "realisateurs": [
-      "Louis Clichy"
+      "Alessandro Carloni"
     ],
-    "synopsis": "Le Corset raconte l’enfance de Christophe, 11 ans, qui grandit dans une ferme de Beauce ; enfance marquée par les difficultés agricoles et l’autorité d’un père taiseux. Sujet à de constantes chutes à cause de sa scoliose, il est contraint de porter un corset orthopédique, véritable carcan qui entrave son corps autant que son quotidien. Entre incompréhension familiale et solitude, le jeune garçon développe un imaginaire puissant : s’il ne peut plus pencher, c’est le monde autour de lui qu’il fait basculer. À travers la musique, la découverte de l’orgue et sa rencontre avec Clara, Christophe apprivoise peu à peu sa différence et trouve un nouvel élan.  \n\nPorté par une animation traditionnelle à l’aquarelle et à l’encre de Chine, le film mêle poésie, réalisme et émotion dans un récit intime et universel, ponctué de pointes d’humour délicates et inattendues. Le film est un classique instantané qui épate par l’intelligence de sa narration, la finesse de ses personnages et son visuel d’une beauté rare.   ",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
+    "synopsis": "Découvrez le Chat Chapeauté comme vous ne l'avez jamais vu ! Dans la plus belle tradition du Dr Seuss, LE CHAT CHAPEAUTÉ débarque sur grand écran pour son tout premier long métrage d'animation. Une aventure inédite et spectaculaire, mais aussi malicieuse, féerique et… un rien chaotique ! Fidèle à lui-même, le Chat réjouit les enfants grâce à son humour irrésistible et à son tempérament joyeusement frondeur, en les entraînant – et nous avec ! – dans un périple fantastique au cœur d'un univers inconnu. Dans le film, notre héros s'embarque pour sa mission la plus délicate de sa carrière pour le compte de l'I.I.I.I (Institut Instituant l'Imagination et l'Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s'adapter à leur nouvelle vie depuis qu'ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu'il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/15f47ba7-54a9-4d11-9dd1-2cca8d121b90.jpg",
     "seances": [
       {
-        "heure": "06/12 16:00",
-        "cinema": "Palace"
+        "heure": "09/12 15:30",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "13/12 13:15",
+        "cinema": "Le Stockel"
       }
     ]
   },
@@ -555,52 +814,8 @@
       "Michaël R. Roskam"
     ],
     "synopsis": "1943. De nazi’s bezetten België en gebruiken de nationale krant Le Soir als propagandamiddel. Terwijl het verboden is om Wapenstilstand op 11 november te herdenken, krijgt een groep verzetsstrijders een gewaagd idee: wat als ze erin zouden slagen een valse editie van Le Soir te drukken om de Belgen een hart onder de riem te steken? Hetzelfde papier, dezelfde titel, hetzelfde formaat, maar gevuld met artikelen die de bezetter belachelijk maken. Dit is het waanzinnige avontuur en het waargebeurde verhaal van een vals nummer van een echte krant…\n\n",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d98872e4-57d7-4b9d-9b4c-e346975f024c.jpg",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
-      {
-        "heure": "06/12 16:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 16:20",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "06/12 16:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "06/12 18:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 18:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 19:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "07/12 13:10",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "07/12 14:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "07/12 15:15",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "07/12 15:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "07/12 16:00",
-        "cinema": "Galeries"
-      },
       {
         "heure": "07/12 18:30",
         "cinema": "Palace"
@@ -664,6 +879,74 @@
       {
         "heure": "08/12 21:15",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "09/12 15:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "09/12 18:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "10/12 15:00",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "10/12 16:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "10/12 18:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "11/12 15:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "11/12 18:45",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "11/12 20:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "11/12 20:45",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "12/12 15:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "12/12 18:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 10:30",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "13/12 13:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 14:00",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "13/12 16:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 18:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "14/12 15:50",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -678,24 +961,24 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
       {
-        "heure": "06/12 15:15",
-        "cinema": "Vendôme"
+        "heure": "09/12 14:00",
+        "cinema": "Le Stockel"
       }
     ]
   },
   {
-    "titre": "Le Pape en France, au coeur d'un voyage historique",
-    "annee": 2026,
-    "duree_minutes": 75,
+    "titre": "Les Ames Bossales",
+    "annee": 2024,
+    "duree_minutes": 80,
     "realisateurs": [
-      "Xavier de Lauzanne"
+      "François Perlier"
     ],
-    "synopsis": "Le pape Léon XIV est venu pour la première fois en France : quatre jours exceptionnels au cœur d’un pays en pleine crise de repères. De Paris à Lourdes et Metz, le film fait revivre de l’intérieur les rencontres qui ont marqué ce voyage : dirigeants, jeunes, malades, croyants ou non, confrontés aux grandes fractures de notre époque. À travers ces rencontres se dessine une France qui cherche à retrouver la paix et l’espérance.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9982abcb-8fa1-43e8-b6e1-8428801ed1c4.jpg",
+    "synopsis": "Le long-métrage documentaire Les Âmes Bossales est né d’une rencontre entre le réalisateur François Perlier et le comédien et chroniqueur radio haïtien Foukifoura met en scène la culture et la lutte populaires en Haïti. Tourbillon sonore et visuel, ce film est une expérience intense qui révèle la richesse et la beauté de l'« âme » rebelle d’un peuple qui lutte pour conserver sa dignité face à la violence quotidienne et au néocolonialisme. Les « Bossales » étaient les esclaves africains vainqueurs de la guerre d’indépendance d’Haïti. Ce terme devenu péjoratif, synonyme de « sauvage » ou « brutal », est aujourd’hui revendiqué par celles et ceux qui s’insurgent contre les inégalités, la corruption ou le néo-colonialisme, à l’image des protagonistes du film. Charlotte, défenseure des droits humains ; Foukifoura, chroniqueur satirique ; Édris, vidéaste de l’insurrection ; Michou, ouvrière luttant pour survivre ; Ramoncite, énigmatique prêtre vaudou. ",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/431a2b16-e42a-40ec-9e90-94dd42433189.jpg",
     "seances": [
       {
-        "heure": "06/12 16:40",
-        "cinema": "Le Stockel"
+        "heure": "10/12 19:15",
+        "cinema": "Cineflagey"
       }
     ]
   },
@@ -730,6 +1013,74 @@
     ]
   },
   {
+    "titre": "Lights Reading + Histoire de détective",
+    "annee": 0,
+    "duree_minutes": 69,
+    "realisateurs": [
+      "Lis Rhodes",
+      "Charles Dekeukeleire"
+    ],
+    "synopsis": "Un argument classique de fiction - une femme fait suivre son mari - utilisé pour mieux désarticuler le récit au profit du seul cinéma. Le détective va employer un appareil de prise de vues comme instrument d’investigation. La caméra devient ainsi le personnage principal et sa subjectivité, le sujet essentiel de ce film surréaliste. Cartons dessinés par le peintre Victor Servranckx. Précédé de Light Reading de la cinéaste britannique Lis Rhodes, autre histoire de détective – un film noir (et blanc) expérimental et féministe – dont l’enquête porte sur la grammaire du regard et du langage. ",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/520394ed-322e-4fcc-aac3-102c41c3f151.png",
+    "seances": [
+      {
+        "heure": "09/12 20:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Little Odessa",
+    "annee": null,
+    "duree_minutes": null,
+    "realisateurs": null,
+    "synopsis": null,
+    "affiche_url": null,
+    "seances": [
+      {
+        "heure": "11/12 16:50",
+        "cinema": "Cineflagey"
+      }
+    ]
+  },
+  {
+    "titre": "Little Stabs at Happiness + Blonde Cobra + Flaming Creatures",
+    "annee": 0,
+    "duree_minutes": 90,
+    "realisateurs": [
+      "Ken Jacobs",
+      "Jack Smith"
+    ],
+    "synopsis": "En réaction à « l’Amérique des années 1950 viciée et étouffante », d’un commun accord, Jacobs commence à filmer les frasques extravagantes et dionysiaques de son ami Jack Smith. Glorieusement primitives, leurs premières collaborations vont donner naissance au terme underground film. Dans Blonde Cobra, œuvre radicale, les images sont accompagnées d’une bande sonore qui mêle dialogues extravagants et manipulation de la radio en direct. Flaming Creatures, un carnaval qui porte la transgression au pinacle, vaudra à Jonas Mekas, Ken et Flo Jacobs d’être arrêtés pour l’avoir projeté. ",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/bfb32dd7-cb4a-4981-bcc2-1a9d51145a93.png",
+    "seances": [
+      {
+        "heure": "10/12 19:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Mariage au goût d'orange",
+    "annee": 2026,
+    "duree_minutes": 115,
+    "realisateurs": [
+      "Christophe Honoré"
+    ],
+    "synopsis": "Mars 1978, dans les faubourgs de Nantes. C’est aujourd’hui qu’on marie Jacques, le petit dernier de la fratrie Puig. Banni de la famille, le père n’assiste pas aux noces. Les frères et sœurs sont en revanche tous et toutes là, heureux·ses de se retrouver. Entre Jacques et Martine, c’est un mariage d’amour. Mais l’amour peut-il sauver des blessures de l’enfance ?",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c04c6292-ee59-422a-819b-d13042562735.jpg",
+    "seances": [
+      {
+        "heure": "10/12 17:45",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "13/12 20:45",
+        "cinema": "Le Stockel"
+      }
+    ]
+  },
+  {
     "titre": "Messer im Kopf",
     "annee": 1978,
     "duree_minutes": 113,
@@ -742,6 +1093,26 @@
       {
         "heure": "07/12 20:00",
         "cinema": "Cinematek"
+      },
+      {
+        "heure": "10/12 18:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Metropolis",
+    "annee": 1927,
+    "duree_minutes": 149,
+    "realisateurs": [
+      "Fritz Lang"
+    ],
+    "synopsis": "Metropolis, le chef-d'œuvre muet de Fritz Lang, ouvre un portail vers un monde futur aussi bouleversant qu'envoûtant en 1927. Le fondement dystopique de tous vos films de science-fiction préférés ! Ambitieux, visionnaire et étonnamment pertinent : les androïdes, l'automatisation et l'I.A.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/05236a17-179d-496e-bc10-b00927bf870f.jpg",
+    "seances": [
+      {
+        "heure": "09/12 16:00",
+        "cinema": "Cineflagey"
       }
     ]
   },
@@ -755,18 +1126,6 @@
     "synopsis": "Couronné d’un Grand Prix au dernier Festival de Cannes, Minotaur entremêle le récit d’un adultère bourgeois à celui de la décadence des oligarques à l’aube de la guerre en Ukraine. Le dissident russe Zviaguintsev signe un film glaçant, à la mise en scène millimétrée, et dresse un constat terrible sur notre époque.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
-      {
-        "heure": "06/12 16:35",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 19:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "07/12 13:30",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "07/12 18:15",
         "cinema": "Palace"
@@ -790,6 +1149,22 @@
     ]
   },
   {
+    "titre": "Mädchen in Uniform (1931)",
+    "annee": 1931,
+    "duree_minutes": 87,
+    "realisateurs": [
+      "Leontine Sagan"
+    ],
+    "synopsis": "Une jeune fille sensible est envoyée dans un internat pour filles et développe un attachement amoureux envers l’une de ses enseignantes.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b4359b03-1ed8-417b-9451-af6a9ca42604.jpg",
+    "seances": [
+      {
+        "heure": "13/12 19:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
     "titre": "Naza",
     "annee": 2026,
     "duree_minutes": 80,
@@ -801,14 +1176,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2e6dc032-1848-491e-bb91-bb0e473e27fc.jpg",
     "seances": [
       {
-        "heure": "06/12 19:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "07/12 12:00",
-        "cinema": "Galeries"
-      },
-      {
         "heure": "08/12 11:30",
         "cinema": "Palace"
       }
@@ -816,20 +1183,14 @@
   },
   {
     "titre": "No Good Men",
-    "annee": 0,
-    "duree_minutes": 0,
-    "realisateurs": [],
-    "synopsis": "",
-    "affiche_url": null,
+    "annee": 2026,
+    "duree_minutes": 103,
+    "realisateurs": [
+      "Shahrbanoo Sadat"
+    ],
+    "synopsis": "Kaboul, 2021, veille du retour au pouvoir des Talibans. Seule femme cameraman au sein de la principale chaîne de télévision, Naru se désole du comportement des hommes dans son pays. Du jour au lendemain, elle se retrouve à accompagner Qodrat, journaliste star de la rédaction. Tandis qu’ils sillonnent la capitale qui vit ses derniers moments de liberté, Naru commence à remettre en question ses certitudes : et s'il existait finalement un homme bien ?",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/83a2ce11-4e63-49e8-8dbe-7e9b2787c897.jpg",
     "seances": [
-      {
-        "heure": "06/12 21:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "07/12 13:15",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "07/12 21:20",
         "cinema": "Vendôme"
@@ -854,34 +1215,6 @@
     "synopsis": "James Gray retourne à ses premières amours avec ce thriller tendu mâtiné de tragédie familiale situé dans le milieu de la pègre russe new yorkaise. En filmant la descente aux enfers de deux frères embarqués malgré eux dans un bras de fer avec le crime, le cinéaste déploie des trésors de mise en scène pour figurer la contamination du quotidien par un mal invisible. \n",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dca65ba0-edd2-4ef2-b16b-8ed1d8fed667.jpg",
     "seances": [
-      {
-        "heure": "06/12 15:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "06/12 16:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 18:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 20:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 21:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "07/12 15:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "07/12 15:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "07/12 19:00",
         "cinema": "Aventure"
@@ -929,35 +1262,25 @@
       {
         "heure": "08/12 21:00",
         "cinema": "Galeries"
-      }
-    ]
-  },
-  {
-    "titre": "Rencontre Sidney + Solo",
-    "annee": 0,
-    "duree_minutes": 0,
-    "realisateurs": [],
-    "synopsis": "Le dimanche où la France a appris à tourner sur la tête ! C’est le 14 janvier 1984 que des millions de Français.e.s allument TF1 et tombent sur un programme inédit : des platines pour le scratch, des danseur.euse.s qui tournent au sol, des graffeur.euse.s, du rap venu tout droit du Bronx et plein de gamins de tout horizon. C’est une gifle, tout l’univers graphique du hip-hop est entré en collision dans les salons ! Une culture polymorphe qui va prendre une dimension générationnelle. C’est un jeune animateur originaire de la Guadeloupe qui présente, un certain Sidney, de son vrai nom Patrick Duteil. Il est musicien, rappeur, dj et présentait déjà une émission de hip-hop sur Radio7 depuis 1981. Il est alors accompagné de ses acolytes, les Paris City Breakers dont Solo fait partie ! Un casting de folie à l’écran : Herbie Hancock, Sugarhill Gang, The Rock Steady Crew, Art of Noise, Madonna, le graffeur Futura 2000. Moment éphémère de 43 semaines de rêves bruts et sans scénario accessible pour tout le monde !",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/baa96d7e-0d09-4a4f-972f-8631c2e28b58.png",
-    "seances": [
+      },
       {
-        "heure": "06/12 18:00",
-        "cinema": "Nova"
-      }
-    ]
-  },
-  {
-    "titre": "Res Nullius",
-    "annee": 2026,
-    "duree_minutes": 67,
-    "realisateurs": [
-      "Thomas Jean"
-    ],
-    "synopsis": "Res Nullius explore la cohabitation entre humains et faune sauvage au cœur de Bruxelles et interroge notre manière d’habiter la ville. En suivant la trace d’un sanglier aperçu dans un parc, le film révèle une réalité souvent invisible, la ville est un écosystème vivant, traversé par des enjeux de biodiversité, d’aménagement du territoire et de justice sociale. À travers les regards d’acteurs de terrain, il propose une réflexion engagée et politique sur le développement urbain et son impact sur le Vivant.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d38e0cb9-0872-4e14-a49a-917752ed054b.jpeg",
-    "seances": [
+        "heure": "09/12 13:10",
+        "cinema": "Aventure"
+      },
       {
-        "heure": "07/12 17:40",
+        "heure": "11/12 15:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "11/12 21:15",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "12/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 10:40",
         "cinema": "Aventure"
       }
     ]
@@ -988,6 +1311,26 @@
     "seances": [
       {
         "heure": "08/12 18:00",
+        "cinema": "Cinematek"
+      },
+      {
+        "heure": "12/12 20:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Silent Movie",
+    "annee": 1976,
+    "duree_minutes": 86,
+    "realisateurs": [
+      "Mel Brooks"
+    ],
+    "synopsis": "Mel Funn, Marty Eggs et Dom Bell, cinéastes en herbe, se présentent dans un studio en difficulté financière avec un projet de film muet. Afin de rendre le film plus attractif commercialement, ils tentent de convaincre plusieurs grandes vedettes d'y participer, tandis que les créanciers du studio cherchent à faire échouer leur entreprise.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3f8bf050-3dc0-4a4e-a21f-7e6e36925ab5.jpg",
+    "seances": [
+      {
+        "heure": "11/12 20:00",
         "cinema": "Cinematek"
       }
     ]
@@ -1023,6 +1366,22 @@
     ]
   },
   {
+    "titre": "Slam",
+    "annee": 1998,
+    "duree_minutes": 100,
+    "realisateurs": [
+      "Marc Levin"
+    ],
+    "synopsis": "Raymond Joshua, un jeune poète noir adepte de la poésie de performance, est arrêté et incarcéré à Washington, D.C., pour une affaire mineure liée à la marijuana. Bien que les murs de la prison ne le protègent guère des dangers, c’est pourtant entre ces murs qu’il forge son identité, sa force et sa voix ; il y fait la rencontre d’un chef de gang et d’une enseignante en écriture, Lauren Bell. Cette dernière encourage Raymond à puiser dans la puissance de l’expression créative pour s’affranchir des épreuves et du destin tragique qui frappent tant d’hommes noirs, victimes, comme lui, du système judiciaire.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e520c5ca-7dea-495d-b056-47187dbad7c3.jpg",
+    "seances": [
+      {
+        "heure": "10/12 21:00",
+        "cinema": "Nova"
+      }
+    ]
+  },
+  {
     "titre": "Soljaris",
     "annee": 1972,
     "duree_minutes": 166,
@@ -1033,7 +1392,7 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9e521084-831d-496f-a1d3-a592199e87a5.jpg",
     "seances": [
       {
-        "heure": "06/12 20:15",
+        "heure": "12/12 21:00",
         "cinema": "Cinematek"
       }
     ]
@@ -1049,28 +1408,49 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
     "seances": [
       {
-        "heure": "06/12 17:15",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "07/12 11:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "07/12 12:15",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "07/12 14:30",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "08/12 14:00",
         "cinema": "Vendôme"
       },
       {
         "heure": "08/12 17:00",
         "cinema": "Le Stockel"
+      },
+      {
+        "heure": "14/12 16:30",
+        "cinema": "Le Stockel"
+      }
+    ]
+  },
+  {
+    "titre": "Stardust Memories",
+    "annee": 1980,
+    "duree_minutes": 87,
+    "realisateurs": [
+      "Woody Allen"
+    ],
+    "synopsis": "Alors qu’il assiste à une rétrospective de son œuvre, un cinéaste se remémore sa vie et ses amours : les sources d’inspiration de ses films.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/7b0c7ea0-f983-4297-ab29-3fa7161da602.jpg",
+    "seances": [
+      {
+        "heure": "13/12 17:15",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Stolen Moments : Red, Hot and Cool + WRECKIN SHOP Live from Brooklyn",
+    "annee": 1994,
+    "duree_minutes": 81,
+    "realisateurs": [
+      "Earle Sebastian",
+      "Diane Martel"
+    ],
+    "synopsis": "À la croisée des genres, ce film accompagne le projet musical de la Red Hot Organization, qui réunit en 1994 des figures du jazz et de la scène hip-hop pour sensibiliser aux ravages du sida dans les communautés noires. Réalisé par Earle Sebastian, le film fait dialoguer plusieurs générations d’artistes. On y retrouve notamment Lester Bowie, Herbie Hancock, Ron Carter, Abiodun Oyewole (des Last Poets) mais aussi Guru, MC Solaar, Me’Shell Ndegeocello et bien d’autres. Loin de la simple captation de concert, le film mêle performances, archives et témoignages comme un portrait fragmenté de l’Amérique noire des années 1990. Le jazz et le hip-hop se rencontrent pour parler de musique, de culture, mais aussi de santé et de discriminations.\n\n + WRECKIN SHOP Live from Brooklyn\nRéalisé pour la chaîne PBS,ce film raconte le hip-hop par la danse à travers la scène 90’ new-yorkaise. Alors que le breaking est largement médiatisé depuis les années 80, de nouvelles façons de danser le hip-hop apparaissent. Diane Martel s’intéresse à une nouvelle génération qui développe un langage corporel inédit, que l’on appellera New Style ou New York Style. On y retrouve notamment des membres de la Mop Top Crew ainsi que des danseurs des Misfits. Chorégraphe et proche du monde du clip vidéo, elle impose ici une réalisation très éloignée du documentaire pédagogique classique : noir et blanc assumé, montage nerveux, caméra près des corps et interviews spontanées afin de restituer la liberté de cette scène en pleine mutation.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9495aa47-10ea-45d9-a7b8-2222a1d3fc42.png",
+    "seances": [
+      {
+        "heure": "12/12 19:00",
+        "cinema": "Nova"
       }
     ]
   },
@@ -1085,14 +1465,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6ea964e2-d42e-41df-94ea-9a7ac219c54e.png",
     "seances": [
       {
-        "heure": "06/12 21:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "07/12 12:05",
-        "cinema": "Palace"
-      },
-      {
         "heure": "08/12 21:30",
         "cinema": "Palace"
       }
@@ -1100,15 +1472,37 @@
   },
   {
     "titre": "The Bigamist",
-    "annee": null,
-    "duree_minutes": null,
-    "realisateurs": null,
-    "synopsis": null,
-    "affiche_url": null,
+    "annee": 1953,
+    "duree_minutes": 83,
+    "realisateurs": [
+      "Ida Lupino"
+    ],
+    "synopsis": "Harry Graham, un homme d’affaires de San Francisco, et son épouse et partenaire commerciale, Eve, sont en train d’adopter un enfant. Lorsque le détective privé M. Jordan découvre que Graham a une autre épouse, Phyllis, ainsi qu’un jeune enfant à Los Angeles, celui-ci passe aux aveux.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/700f40fc-2d64-4699-a1a3-5b08b51d8a20.jpg",
     "seances": [
       {
         "heure": "08/12 20:00",
         "cinema": "Cinematek"
+      },
+      {
+        "heure": "13/12 18:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "The Last Poets : made in Amerikkka",
+    "annee": 2011,
+    "duree_minutes": 52,
+    "realisateurs": [
+      "Claude Santiago"
+    ],
+    "synopsis": "Claude Santiago profite de la venue des Last Poets au festival Banlieues Bleues en 2008 pour filmer répétitions et interviews, et capter le concert. L’occasion de revenir sur le parcours de ce collectif qui dès la fin des années 60, dans le New York de la Great Black Music et du mouvement Free jazz, propose de la poésie de rue accompagnée par des percussions. L’impact sera immense, porté par le pouvoir de cette parole scandée, de ce positionnement politique brûlant et une diversité revendiquée. La pré-histoire du groupe étant mouvementée, le film donne l’occasion aux membres des deux factions du début, avec ici David Nelson et Felipe Luciano d’un côté, Abiodun Oyewole, Umar Bin Hassan et Jalal Mansur Nuriddin de l’autre, de livrer, à bâtons rompus, leurs versions intimes et finalement fraternelles de leur parcours hors norme. Une introduction idoine à la performance de Shariff Simmons que nous aurons l’immense honneur d’accueillir ce soir !",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/7ef393fc-417d-44ec-b084-c776f0d3d0b6.jpg",
+    "seances": [
+      {
+        "heure": "11/12 19:00",
+        "cinema": "Nova"
       }
     ]
   },
@@ -1123,23 +1517,27 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
       {
-        "heure": "06/12 19:45",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "06/12 21:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "07/12 15:00",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "08/12 17:20",
         "cinema": "Aventure"
       },
       {
         "heure": "08/12 19:45",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "09/12 19:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "11/12 19:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "12/12 17:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 19:40",
         "cinema": "Aventure"
       }
     ]
@@ -1165,7 +1563,7 @@
     "realisateurs": [
       "László Benedek"
     ],
-    "synopsis": "Menée par un ténébreux rebelle, une bande de motards envahit une petite ville tranquille de Californie, y semant le désordre avant d’être rejointe par un gang rival. Un jalon capital de la culture populaire, filmé à la croisée du film noir et du western moderne. Porté par le face-à-face électrique entre Marlon Brando et Lee Marvin, ce classique qui bouscula les règles de la censure, dresse le portrait fascinant d’une jeunesse en rupture et imposa définitivement le mythe du rebelle en blouson de cuir.",
+    "synopsis": "Les « Black Rebels », un gang de motards, débarquent dans un bar d’une petite ville. Johnny s’est pris d’intérêt pour la fille du patron, mais comme celle-ci ne manifeste aucun intérêt pour lui, le gang se met à terroriser la ville.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/639eb428-750f-441d-b4a4-0908391bc4fc.jpg",
     "seances": [
       {
@@ -1185,8 +1583,24 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6f9c1a43-5f65-4b18-be65-6b0c0b617416.jpg",
     "seances": [
       {
-        "heure": "06/12 16:30",
+        "heure": "12/12 21:10",
         "cinema": "Cineflagey"
+      }
+    ]
+  },
+  {
+    "titre": "This is the life",
+    "annee": 2008,
+    "duree_minutes": 97,
+    "realisateurs": [
+      "Ava DuVernay"
+    ],
+    "synopsis": "En 1989, un collectif de jeunes artistes hip-hop s’est réuni dans un café proposant des produits diététiques, situé à South Central, à Los Angeles. Leur objectif ? Rejeter la culture des gangs et élargir les frontières musicales du hip-hop. Le documentaire de DuVernay retrace l’héritage historique du « Good Life Cafe » : ses soirées « micro ouvert » devenues une véritable institution à Los Angeles, la diversité des jeunes MC talentueux qui y ont fait leurs débuts, le mouvement hip-hop alternatif qu’ils ont façonné, ainsi que leur influence, à l’échelle mondiale, sur cette discipline artistique.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5f285bb7-3390-4122-b911-c2b50a7647b9.jpg",
+    "seances": [
+      {
+        "heure": "13/12 21:00",
+        "cinema": "Nova"
       }
     ]
   },
@@ -1221,6 +1635,22 @@
     ]
   },
   {
+    "titre": "Un \"Soir\" de joie",
+    "annee": 1955,
+    "duree_minutes": 112,
+    "realisateurs": [
+      "Gaston Schoukens"
+    ],
+    "synopsis": "Autour de l'histoire vraie du « Faux Soir », une reconstitution frondeuse de l'occupation, avec résistants et humour anti-cafard, par quelques-uns des meilleurs comédiens belges d'alors. ",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dfa4ba1a-f170-4723-862b-904cc603020a.jpg",
+    "seances": [
+      {
+        "heure": "10/12 17:00",
+        "cinema": "Cineflagey"
+      }
+    ]
+  },
+  {
     "titre": "When I Get Out - Ko pridem ven",
     "annee": 2025,
     "duree_minutes": 106,
@@ -1244,42 +1674,6 @@
     "synopsis": "Après Banshees of Inisherin, Martin McDonagh enfonce le clou avec cette comédie noire où l’on retrouve son goût des duos mal assortis, ici incarné par les irrésistibles Sam Rockwell et John Malkovich. Quelques jours avant le coup d’État de 1973 au Chili, deux agents de la CIA se retirent sur l’île de Pâques pour méditer sur la moralité de leurs actions.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
-      {
-        "heure": "06/12 16:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 16:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "06/12 16:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "06/12 18:50",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "06/12 19:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "06/12 21:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "07/12 11:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "07/12 13:45",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "07/12 16:00",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "07/12 18:45",
         "cinema": "Palace"
@@ -1315,22 +1709,66 @@
       {
         "heure": "08/12 21:15",
         "cinema": "Palace"
+      },
+      {
+        "heure": "11/12 13:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "12/12 21:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 21:10",
+        "cinema": "Aventure"
       }
     ]
   },
   {
-    "titre": "Wild Style",
-    "annee": 1982,
-    "duree_minutes": 82,
+    "titre": "Wildwood",
+    "annee": 2026,
+    "duree_minutes": 0,
     "realisateurs": [
-      "Charlie Ahearn"
+      "Travis Knight"
     ],
-    "synopsis": "Lee Quinones, graffeur new-yorkais légendaire, incarne Zoro, le graffeur le plus en vue et le plus insaisissable de la ville. L'intrigue du film se concentre sur la tension entre la passion de Zoro pour son art et sa vie personnelle, notamment ses relations conflictuelles avec Rose, une autre artiste.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/f3764001-c605-4872-871f-1cf44107deaf.jpg",
+    "synopsis": "Lorsque Mac, nourrisson et petit frère de Prue McKeel, est enlevé et emmené dans la forêt par une horde de corbeaux, elle et son camarade de classe Curtis doivent affronter leurs peurs et faire tout ce qu’ils peuvent pour le ramener chez lui avant qu’il ne soit trop tard.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
       {
-        "heure": "06/12 21:00",
-        "cinema": "Nova"
+        "heure": "09/12 17:40",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "09/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "10/12 16:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "11/12 21:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "12/12 11:00",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "12/12 16:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "13/12 15:25",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "13/12 21:10",
+        "cinema": "Aventure"
       }
     ]
   },

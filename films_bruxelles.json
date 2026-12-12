@@ -10,10 +10,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e6c7d843-f865-40cc-a8a9-b48b57f4b1df.jpg",
     "seances": [
       {
-        "heure": "12/12 18:30",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "13/12 15:30",
         "cinema": "Galeries"
       },
@@ -32,6 +28,22 @@
       {
         "heure": "15/12 21:30",
         "cinema": "Vendôme"
+      }
+    ]
+  },
+  {
+    "titre": "2046",
+    "annee": 2004,
+    "duree_minutes": 129,
+    "realisateurs": [
+      "Wong Kar-wai"
+    ],
+    "synopsis": "Hong Kong. Dans sa petite chambre d’hôtel, Chow Mo Wan, écrivain en mal d’inspiration, tente de finir un livre de science- fiction situé en 2046. A travers l’écriture, Chow se souvient des femmes qui ont traversé son existence solitaire. Passionnées, cérébrales ou romantiques, elles ont chacune laissé une trace indélébile dans sa mémoire et nourri son imaginaire. L’une d’entre elles revient constamment hanter son souvenir : Su Li Zhen, la seule qu’il ait sans doute aimée. Elle occupait une chambre voisine de la sienne - la 2046...",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/8192b178-42a2-4b2a-be29-826220baf917.jpg",
+    "seances": [
+      {
+        "heure": "19/12 21:15",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -95,6 +107,10 @@
       {
         "heure": "14/12 20:00",
         "cinema": "Cinematek"
+      },
+      {
+        "heure": "19/12 18:00",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -139,14 +155,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6e4bf2c-d3ac-44b7-9601-5f847c59ce70.jpg",
     "seances": [
       {
-        "heure": "12/12 14:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 16:00",
-        "cinema": "Le Stockel"
-      },
-      {
         "heure": "13/12 10:00",
         "cinema": "Aventure"
       },
@@ -183,10 +191,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6dc9d4d7-0331-41a9-a7aa-a23f55cfabb4.jpg",
     "seances": [
       {
-        "heure": "12/12 13:00",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "13/12 21:20",
         "cinema": "Aventure"
       }
@@ -203,22 +207,6 @@
     "synopsis": "Dans \"Billie, à la croisée des mondes\" Billie, une adolescente impulsive et anticonformiste, découvre qu’elle possède de mystérieux pouvoirs magiques. Lorsque ceux-ci se libèrent de façon inattendue, elle est entraînée dans une aventure spectaculaire qui l’emmène de sa banlieue jusqu’à Hexe, un vaste monde peuplé de sorcières. Billie est alors contrainte de faire équipe avec sa mère prudente, Alice. En perçant des secrets de famille longtemps enfouis, elles découvrent des révélations qui pourraient changer à jamais le monde des sorcières.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2678dcee-9ae6-4952-9aad-fd56e50dbdb2.jpg",
     "seances": [
-      {
-        "heure": "12/12 10:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "12/12 10:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "12/12 13:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 13:45",
-        "cinema": "Le Stockel"
-      },
       {
         "heure": "13/12 13:00",
         "cinema": "Aventure"
@@ -251,14 +239,6 @@
     "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Mais le clan Roussel n’est pas exactement comme les autres: France, l’impressionnante maîtresse de maison, est la directrice d’un prestigieux festival de photographie. Autour d’elle gravitent un amant tout aussi brillant et cultivé, un père professeur de philosophie, un fils journaliste, une sœur professeur aux beaux-arts et un neveu en prépa littéraire. Stan découvre alors la tradition familiale: à chaque anniversaire de France, on lance une partie de Trivial Pursuit. Il sait qu’il n’a aucune chance face à ces érudits biberonnés à la culture, mais il n’a pas le choix: toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner? Après tout ce n’est qu’un jeu de société…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0c2ebd59-87f1-4967-a244-339637e4c78b.jpg",
     "seances": [
-      {
-        "heure": "12/12 18:00",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "12/12 19:30",
-        "cinema": "Aventure"
-      },
       {
         "heure": "13/12 17:50",
         "cinema": "Aventure"
@@ -294,15 +274,17 @@
     ]
   },
   {
-    "titre": "Cat Blues + Bébé d'Anvers + Carnaval Nouvelle Orléans",
-    "annee": null,
-    "duree_minutes": null,
-    "realisateurs": null,
-    "synopsis": null,
-    "affiche_url": null,
+    "titre": "Carrie",
+    "annee": 1976,
+    "duree_minutes": 98,
+    "realisateurs": [
+      "Brian De Palma"
+    ],
+    "synopsis": "Carrie est une adolescente torturée, mal dans sa peau et totalement ignorante de l’étendue de son pouvoir de télékinésie. Mais lorsque les brimades de sa mère, véritable bigote psychotique, et de ses camarades de classe sadiques dépassent les bornes, Carrie va laisser éclater la plus terrible des vengeances. Grâce à ses pouvoirs, cette adolescente autrefois timide va déchaîner les enfers autour d’elle dans un tourbillon de feu et de sang.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ab82131-39f0-4e9e-81f0-4d2fbbfe4ee3.jpg",
     "seances": [
       {
-        "heure": "12/12 18:00",
+        "heure": "19/12 19:15",
         "cinema": "Cinematek"
       }
     ]
@@ -315,18 +297,6 @@
     "synopsis": "",
     "affiche_url": null,
     "seances": [
-      {
-        "heure": "12/12 10:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "12/12 15:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "12/12 20:25",
-        "cinema": "Le Stockel"
-      },
       {
         "heure": "13/12 15:20",
         "cinema": "Aventure"
@@ -379,22 +349,6 @@
     "synopsis": "Un organisateur de soirées new-yorkais, adepte de la fête, voit son mode de vie trépidant bouleversé par l'arrivée d'un fils de 10 ans dont il ignorait l'existence.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
-      {
-        "heure": "12/12 19:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 20:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 21:10",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "12/12 21:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "13/12 18:40",
         "cinema": "Vendôme"
@@ -450,10 +404,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1fe0bb9e-5799-45df-93ba-869af060ab33.png",
     "seances": [
       {
-        "heure": "12/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "14/12 13:20",
         "cinema": "Vendôme"
       },
@@ -473,14 +423,6 @@
     "synopsis": "Pierre, un jeune soldat belge, souhaite faire ses preuves sur le champ de bataille durant la Première Guerre mondiale. À l’arrière du front, il rencontre Francis, chargé de trouver un moyen de remonter le moral des troupes.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d91b4dee-6c83-4dce-8e8d-fcd9cbb45ce8.jpg",
     "seances": [
-      {
-        "heure": "12/12 10:40",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 16:00",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "13/12 20:40",
         "cinema": "Palace"
@@ -562,22 +504,6 @@
     "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
-      {
-        "heure": "12/12 13:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 15:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 21:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 21:30",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "13/12 13:00",
         "cinema": "Palace"
@@ -670,42 +596,6 @@
     "synopsis": "La famille de Gheorghius, roumano-norvégienne, profondément religieuse et conservatrice, s'installe dans un village au bout d'un fjord en Norvège. Bien que le couple élève ses cinq enfants selon les principes et les valeurs de la Bible, il tisse des liens étroits avec ses nouveaux voisins. Mais lorsqu’un jour Elia, l’aînée des enfants Gheorghiu, se présente à l’école couverte de bleus, l’alerte est donnée et la communauté villageoise se retourne complètement contre le mode d’éducation traditionnel des parents…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
     "seances": [
-      {
-        "heure": "12/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 13:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "12/12 15:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 16:10",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 18:10",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "12/12 18:25",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "12/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 18:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "12/12 20:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "13/12 13:10",
         "cinema": "Vendôme"
@@ -947,38 +837,10 @@
       {
         "heure": "16/12 20:00",
         "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "Kri Kri ama la tintura + Maudite soit la guerre",
-    "annee": 1913,
-    "duree_minutes": 53,
-    "realisateurs": [
-      "Alfred Machin"
-    ],
-    "synopsis": " Un mélo pacifiste (et prémonitoire), dont le dernier tiers est en couleurs. Un des incunables du cinéma belge, reconstitué par CINEMATEK. Précédé d’un court film comique des débuts du cinéma italien. ",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/56485c54-d2a8-4c67-82c9-f93641ff0847.png",
-    "seances": [
+      },
       {
-        "heure": "12/12 19:00",
+        "heure": "19/12 20:15",
         "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "Krush Groove",
-    "annee": 1985,
-    "duree_minutes": 97,
-    "realisateurs": [
-      "Michael Schultz"
-    ],
-    "synopsis": "Russell Walker est un jeune manager d’artistes rap qui connaît la réussite ; il s’occupe, pour le label Krush Groove, de formations telles que Run-DMC et The Fat Boys. Lorsque Run-D.M.C. décroche un tube et que Russell a besoin de fonds supplémentaires pour presser davantage d’exemplaires, il emprunte de l’argent à un escroc de rue— une décision qu’il ne tarde pas à regretter.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d0ef5886-ebc7-4c09-a571-a52efd5dcf01.jpg",
-    "seances": [
-      {
-        "heure": "12/12 21:00",
-        "cinema": "Nova"
       }
     ]
   },
@@ -1008,14 +870,6 @@
     "synopsis": "Un groupe de lycéens français, en voyage scolaire, sont à Naples dans le but de visiter les ruines de Pompéi, mais ils éprouvent, l'un après l'autre, le désir et la colère en découvrant des corps pétrifiés par le Vésuve en 79.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b784e532-f313-4e4b-ba00-a4dd7fea2c42.jpg",
     "seances": [
-      {
-        "heure": "12/12 15:45",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "12/12 20:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "13/12 15:45",
         "cinema": "Palace"
@@ -1111,10 +965,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
     "seances": [
       {
-        "heure": "12/12 16:30",
-        "cinema": "Palace"
-      },
-      {
         "heure": "13/12 12:30",
         "cinema": "Galeries"
       },
@@ -1134,42 +984,6 @@
     "synopsis": "1943. Les Nazis occupent la Belgique et confisquent le quotidien national Le Soir à ses propriétaires pour en faire leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir. Le même papier, le même titre, le même format, mais truffé d'articles ridiculisant l'occupant ? Ceci est la folle aventure et l'histoire vraie du faux numéro d’un vrai journal…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
-      {
-        "heure": "12/12 13:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "12/12 13:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 13:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 15:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "12/12 15:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 18:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 18:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "12/12 18:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 18:50",
-        "cinema": "Galeries"
-      },
       {
         "heure": "13/12 10:30",
         "cinema": "Le Stockel"
@@ -1297,26 +1111,6 @@
     ]
   },
   {
-    "titre": "Le Mystère Lucy Lost",
-    "annee": 2024,
-    "duree_minutes": 90,
-    "realisateurs": [
-      "Olivier Clert"
-    ],
-    "synopsis": "Lucy se sent comme étrangère parmi les siens. Ses dons extraordinaires et son étrange chevelure blanche suscitent la méfiance et l’hostilité des gens du village. Aidée de Milly, petite fille qu'elle seule peut voir, Lucy embarque dans une grande aventure pour percer le secret de ses mystérieux pouvoirs. Adapté du roman « Listen to the Moon » de l’auteur à succès britannique Michael Morpurgo.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/07c9af04-e663-4178-8c9a-351c619cf949.jpg",
-    "seances": [
-      {
-        "heure": "12/12 11:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 13:00",
-        "cinema": "Vendôme"
-      }
-    ]
-  },
-  {
     "titre": "Le Noël d'Ernest et Céléstine",
     "annee": 0,
     "duree_minutes": 71,
@@ -1326,22 +1120,6 @@
     "synopsis": "À l’approche des fêtes et au cœur de l’hiver, Ernest et Célestine nous entraînent dans une série d’aventures tendres, drôles et poétiques. Entre paysages enneigés, préparatifs de Noël, rencontres inattendues et moments de partage, les deux inséparables amis découvrent que la magie de cette saison se cache souvent dans les petites choses du quotidien. Au fil de six histoires pleines de douceur, ils célèbrent l’amitié, la solidarité et l’émerveillement.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
-      {
-        "heure": "12/12 10:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 12:10",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "12/12 12:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "12/12 14:50",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "13/12 10:30",
         "cinema": "Palace"
@@ -1378,10 +1156,6 @@
     "synopsis": "Mars 1978, dans les faubourgs de Nantes. C’est aujourd’hui qu’on marie Jacques, le petit dernier de la fratrie Puig. Banni de la famille, le père n’assiste pas aux noces. Les frères et sœurs sont en revanche tous et toutes là, heureux·ses de se retrouver. Entre Jacques et Martine, c’est un mariage d’amour. Mais l’amour peut-il sauver des blessures de l’enfance ?",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c04c6292-ee59-422a-819b-d13042562735.jpg",
     "seances": [
-      {
-        "heure": "12/12 21:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "13/12 18:15",
         "cinema": "Palace"
@@ -1430,14 +1204,6 @@
     "synopsis": "Couronné d’un Grand Prix au dernier Festival de Cannes, Minotaur entremêle le récit d’un adultère bourgeois à celui de la décadence des oligarques à l’aube de la guerre en Ukraine. Le dissident russe Zviaguintsev signe un film glaçant, à la mise en scène millimétrée, et dresse un constat terrible sur notre époque.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
-      {
-        "heure": "12/12 17:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 18:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "13/12 10:45",
         "cinema": "Palace"
@@ -1576,18 +1342,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dca65ba0-edd2-4ef2-b16b-8ed1d8fed667.jpg",
     "seances": [
       {
-        "heure": "12/12 13:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 16:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "12/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "12/12 21:35",
         "cinema": "Vendôme"
       },
@@ -1688,18 +1442,18 @@
     ]
   },
   {
-    "titre": "Sex Is Comedy",
-    "annee": 2002,
-    "duree_minutes": 94,
+    "titre": "Shana",
+    "annee": 2024,
+    "duree_minutes": 80,
     "realisateurs": [
-      "Catherine Breillat"
+      "Lila Penell"
     ],
-    "synopsis": "Sur le plateau d’un film intime, une réalisatrice s’escrime à diriger une scène de lit cruciale entre deux acteurs qui se détestent. En huis clos, Catherine Breillat dissèque - sous forme d’autobiographie brute - le tournage de son film À ma sœur ! En confiant à Anne Parillaud d’incarner son double à l’écran, la cinéaste bouscule la censure et explore l’artifice du cinéma à travers une tension psychologique et charnelle.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/afad4bd4-f6ff-44fc-b18c-7f2411392750.jpg",
+    "synopsis": "Shana traverse les galères du quotidien avec une énergie débordante et le soutien de sa bande de copines. Lorsque sa grand-mère décède, elle hérite d’une bague censée protéger du mauvais œil. Shana a bien besoin de ce coup de pouce. D’autant qu’avec la sortie de prison de son compagnon toxique, les mésaventures s’accumulent !",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/fa7795b4-9436-483b-a8db-338e3dfd59d6.jpg",
     "seances": [
       {
-        "heure": "12/12 20:00",
-        "cinema": "Cinematek"
+        "heure": "15/12 19:00",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -1736,22 +1490,6 @@
     ]
   },
   {
-    "titre": "Soljaris",
-    "annee": 1972,
-    "duree_minutes": 166,
-    "realisateurs": [
-      "Andrej Tarkovskij"
-    ],
-    "synopsis": "Envoyé sur une station spatiale en orbite autour de l’océan vivant de Solaris, un psychologue découvre l’équipage plongé dans la folie. Il se retrouve bientôt confronté à la matérialisation de ses propres souvenirs coupables sous les traits de sa défunte épouse. Andreï Tarkovski signe une œuvre de science-fiction métaphysique d’une beauté hypnotique. Conçu en réponse à 2001, l’Odyssée de l’espace, ce poème philosophique explore la mémoire, le deuil et les limites de la conscience humaine.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9e521084-831d-496f-a1d3-a592199e87a5.jpg",
-    "seances": [
-      {
-        "heure": "12/12 21:00",
-        "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
     "titre": "Some Like It Hot",
     "annee": 1959,
     "duree_minutes": 121,
@@ -1777,14 +1515,6 @@
     "synopsis": "Directrice d’un établissement pour personnes âgées, Marie-Lou s’efforce d’instaurer une philosophie de prise en charge innovante, fondée sur l’écoute et le respect de la dignité des résidents, malgré les résistances d’une partie de son personnel. Sa rencontre avec Mari, une metteuse en scène japonaise confrontée à un cancer, va profondément infléchir son parcours. En nouant une amitié profonde et solidaire, les deux femmes unissent leurs forces dans un combat commun : rendre possible ce qui semblait impossible.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
     "seances": [
-      {
-        "heure": "12/12 10:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 20:00",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "13/12 13:30",
         "cinema": "Vendôme"
@@ -1812,6 +1542,22 @@
     ]
   },
   {
+    "titre": "Star Wars: Episode IV - A New Hope",
+    "annee": 1977,
+    "duree_minutes": 119,
+    "realisateurs": [
+      "George Lucas"
+    ],
+    "synopsis": "Luke Skywalker travaille dans la ferme de son oncle et de sa tante sur la planète Tatooine. Lorsque ces derniers sont tués par les forces impériales, Luke rejoint un groupe de rebelles qui luttent contre la tyrannie de l’Empereur et du maléfique Dark Vador. Luke, la princesse Leia, Han Solo et les autres rebelles tentent de détruire l’Étoile de la Mort, la nouvelle arme de l’Empereur.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3667e147-c18c-4f47-9a42-66255410c018.jpg",
+    "seances": [
+      {
+        "heure": "19/12 17:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
     "titre": "Stardust Memories",
     "annee": 1980,
     "duree_minutes": 87,
@@ -1828,23 +1574,6 @@
     ]
   },
   {
-    "titre": "Stolen Moments : Red, Hot and Cool + WRECKIN SHOP Live from Brooklyn",
-    "annee": 1994,
-    "duree_minutes": 81,
-    "realisateurs": [
-      "Earle Sebastian",
-      "Diane Martel"
-    ],
-    "synopsis": "À la croisée des genres, ce film accompagne le projet musical de la Red Hot Organization, qui réunit en 1994 des figures du jazz et de la scène hip-hop pour sensibiliser aux ravages du sida dans les communautés noires. Réalisé par Earle Sebastian, le film fait dialoguer plusieurs générations d’artistes. On y retrouve notamment Lester Bowie, Herbie Hancock, Ron Carter, Abiodun Oyewole (des Last Poets) mais aussi Guru, MC Solaar, Me’Shell Ndegeocello et bien d’autres. Loin de la simple captation de concert, le film mêle performances, archives et témoignages comme un portrait fragmenté de l’Amérique noire des années 1990. Le jazz et le hip-hop se rencontrent pour parler de musique, de culture, mais aussi de santé et de discriminations.\n\n + WRECKIN SHOP Live from Brooklyn\nRéalisé pour la chaîne PBS,ce film raconte le hip-hop par la danse à travers la scène 90’ new-yorkaise. Alors que le breaking est largement médiatisé depuis les années 80, de nouvelles façons de danser le hip-hop apparaissent. Diane Martel s’intéresse à une nouvelle génération qui développe un langage corporel inédit, que l’on appellera New Style ou New York Style. On y retrouve notamment des membres de la Mop Top Crew ainsi que des danseurs des Misfits. Chorégraphe et proche du monde du clip vidéo, elle impose ici une réalisation très éloignée du documentaire pédagogique classique : noir et blanc assumé, montage nerveux, caméra près des corps et interviews spontanées afin de restituer la liberté de cette scène en pleine mutation.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9495aa47-10ea-45d9-a7b8-2222a1d3fc42.png",
-    "seances": [
-      {
-        "heure": "12/12 19:00",
-        "cinema": "Nova"
-      }
-    ]
-  },
-  {
     "titre": "Talking to Men Who Have Sex",
     "annee": 2026,
     "duree_minutes": 87,
@@ -1854,10 +1583,6 @@
     "synopsis": "Dans l’intimité de leurs chambres, une réalisatrice écoute des hommes de sa génération lui parler de sexe. À mesure qu’ils se racontent, elle cherche à saisir comment la violence peut s’immiscer dans nos sexualités, souvent sans même qu’on s’en aperçoive.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6ea964e2-d42e-41df-94ea-9a7ac219c54e.png",
     "seances": [
-      {
-        "heure": "12/12 18:40",
-        "cinema": "Palace"
-      },
       {
         "heure": "14/12 11:30",
         "cinema": "Palace"
@@ -1906,10 +1631,6 @@
     "synopsis": "Harry est le dernier pickpocket de New York. Les temps sont durs, mais un jour la chance tourne : il dérobe une mystérieuse clef USB qu’il revend à prix d’or. Mais ce précieux butin appartient à une organisation criminelle impitoyable prête à tout pour le récupérer. Harry n’a que quelques heures pour retrouver la clef, et la restituer.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
-      {
-        "heure": "12/12 17:50",
-        "cinema": "Aventure"
-      },
       {
         "heure": "13/12 19:40",
         "cinema": "Aventure"
@@ -1961,22 +1682,6 @@
     ]
   },
   {
-    "titre": "The Yards",
-    "annee": 2000,
-    "duree_minutes": 115,
-    "realisateurs": [
-      "James Gray"
-    ],
-    "synopsis": "Leo, tout juste sorti de prison, espère obtenir un job de Frank, patron de l’Electric Rail Corporation. En attendant, Willy, homme de main de Frank, utilise Leo pour saboter les concurrents - une saga maffieuse, transcendée par un formidable travail sur la lumière.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6f9c1a43-5f65-4b18-be65-6b0c0b617416.jpg",
-    "seances": [
-      {
-        "heure": "12/12 21:10",
-        "cinema": "Cineflagey"
-      }
-    ]
-  },
-  {
     "titre": "This is the life",
     "annee": 2008,
     "duree_minutes": 97,
@@ -2000,26 +1705,6 @@
     "synopsis": "Après Banshees of Inisherin, Martin McDonagh enfonce le clou avec cette comédie noire où l’on retrouve son goût des duos mal assortis, ici incarné par les irrésistibles Sam Rockwell et John Malkovich. Quelques jours avant le coup d’État de 1973 au Chili, deux agents de la CIA se retirent sur l’île de Pâques pour méditer sur la moralité de leurs actions.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
-      {
-        "heure": "12/12 15:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 16:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 19:10",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "12/12 21:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "12/12 21:30",
-        "cinema": "Galeries"
-      },
       {
         "heure": "12/12 21:35",
         "cinema": "Vendôme"
@@ -2104,22 +1789,6 @@
     "synopsis": "Lorsque Mac, nourrisson et petit frère de Prue McKeel, est enlevé et emmené dans la forêt par une horde de corbeaux, elle et son camarade de classe Curtis doivent affronter leurs peurs et faire tout ce qu’ils peuvent pour le ramener chez lui avant qu’il ne soit trop tard.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
-      {
-        "heure": "12/12 11:00",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "12/12 15:40",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "12/12 16:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "12/12 16:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "13/12 13:00",
         "cinema": "Galeries"

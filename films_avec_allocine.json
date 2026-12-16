@@ -195,7 +195,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000014226/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.5,
-      "nb_notes_spectateurs": 74
+      "nb_notes_spectateurs": 84
     }
   },
   {
@@ -891,7 +891,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-313265/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 859
+      "nb_notes_spectateurs": 882
     }
   },
   {
@@ -906,10 +906,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/f2f91907-b1cc-49da-8810-05724ed50f5b.jpg",
     "seances": [
       {
-        "heure": "16/12 14:15",
-        "cinema": "Le Stockel"
-      },
-      {
         "heure": "18/12 14:15",
         "cinema": "Le Stockel"
       },
@@ -921,12 +917,151 @@
     "allocine": {
       "allocine_id": "269068",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-269068/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
+      "note_moyenne_presse": 2.4,
+      "nb_critiques_presse": 23,
+      "critiques_presse": [
+        {
+          "titre_presse": "Dernières Nouvelles d'Alsace",
+          "note": 4.0,
+          "auteur": "Thibault Liessi",
+          "citation": "Des événements apocalyptiques que les frères Russo, eux aussi de retour après Avengers : Endgame, mettent en scène de manière assez convaincante, réussissant à tenir un casting étendu en limitant les péripéties annexes, ce qui permet à certains acteurs de tirer leur épingle du jeu (Chris Hemsworth ou Vanessa Kirby en tête)."
+        },
+        {
+          "titre_presse": "Diverto",
+          "note": 4.0,
+          "auteur": "Sébastien Delecroix",
+          "citation": "La saga qui a révolutionné le genre superhéroïque est de retour pour un épique déluge d’action."
+        },
+        {
+          "titre_presse": "Le Dauphiné Libéré",
+          "note": 4.0,
+          "auteur": "Thibault Liessi",
+          "citation": "Avengers : Doomsday se révèle convaincant, même si sa fin va prêter le flanc à de nombreux débats."
+        },
+        {
+          "titre_presse": "Le Figaro",
+          "note": 4.0,
+          "auteur": "Olivier Delcroix",
+          "citation": "Anthony et Joe Russo livrent un blockbuster crépusculaire, qui offre un dernier tour de piste aux X-Men, Quatre Fantastique et Avengers face à l’inexpugnable méchant incarné par un impérial Robert Downey Jr."
+        },
+        {
+          "titre_presse": "20 Minutes",
+          "note": 3.0,
+          "auteur": "Caroline Vié",
+          "citation": "Avengers Doomsdays offre une démonstration du pouvoir du fan service tout en révélant les limites. Les fans devraient se délecter devant une œuvre conçue pour leur plaisir et on se réjouit sincèrement pour eux."
+        },
+        {
+          "titre_presse": "La Voix du Nord",
+          "note": 3.0,
+          "auteur": "Christophe Caron",
+          "citation": "À la peine ces dernières années, l’univers cinématographique Marvel tente de se relancer avec un giga-diptyque dont la première partie, « Avengers : Doomsday », oppose une kyrielle de super-héros à Doctor Doom, nouvel antagoniste. Il y a à prendre et à laisser, dans cette mission sauvetage, en attendant la suite."
+        },
+        {
+          "titre_presse": "Le Journal du Geek",
+          "note": 3.0,
+          "auteur": "Julie Hay",
+          "citation": "Prendre des risques, ça ne paie pas toujours. Avengers : Doomsday n’est pas le blockbuster miraculeux qu’on espérait. La fin du monde chez Marvel ressemble surtout à la fin d’un règne des superhéros au cinéma. Robert Downey Jr sauve ce film où règne le chaos."
+        },
+        {
+          "titre_presse": "Le Parisien",
+          "note": 3.0,
+          "auteur": "Renaud Baronian",
+          "citation": "Si le très attendu nouveau Marvel en met plein la vue, il épuise par une surenchère de concepts et de héros présents à l’écran."
+        },
+        {
+          "titre_presse": "Les Inrockuptibles",
+          "note": 3.0,
+          "auteur": "Bruno Deruisseau",
+          "citation": "Le film détourne cette figure de tech mogul qu’incarnait Tony Stark et qui avait été comparée à une personnalité réel comme Elon Musk pour en faire une sortie de Magicien d’Oz, de sorcier fasciste, de variations sur le mythe de Raspoutine."
+        },
+        {
+          "titre_presse": "Ouest France",
+          "note": 3.0,
+          "auteur": "Andrès Godefroy",
+          "citation": "Robert Downey Jr revient en force dans la peau du célèbre Docteur Doom. Entre retrouvailles et surprises, l’intrigue ravira, à coup sûr, les fans de la première heure."
+        },
+        {
+          "titre_presse": "Critikat.com",
+          "note": 2.0,
+          "auteur": "Josué Morel",
+          "citation": "La sortie de Doomsday, qui opère dès sa première séquence une jonction directe avec le début de la vague de films de super-héros dans les années 2000 (X-Men et Spider-Man), permet de mesurer ce que le genre a perdu au fil du développement de « l’univers étendu » Marvel."
+        },
+        {
+          "titre_presse": "Ecran Large",
+          "note": 2.0,
+          "auteur": "Alexandre Janowiak",
+          "citation": "Avengers : Doomsday raconte, presque malgré lui, pourquoi le MCU doit s’auto-détruire pour espérer renaître de ses cendres. Dommage qu’il le fasse si mal."
+        },
+        {
+          "titre_presse": "L'Obs",
+          "note": 2.0,
+          "auteur": "Arnaud Sagnard",
+          "citation": "Très attendu, le nouveau volet de la franchise « Avengers » déçoit. En rassemblant des super-héros peu convaincants face à un nouveau méchant, le film des frères Russo s’épuise en vain perdant au passage toute substance."
+        },
+        {
+          "titre_presse": "Le Monde",
+          "note": 2.0,
+          "auteur": "Jacques Mandelbaum",
+          "citation": "Embouteillage de super-héros dans l’univers Marvel."
+        },
+        {
+          "titre_presse": "Les Echos",
+          "note": 2.0,
+          "auteur": "Chloé Caye",
+          "citation": "Un cocktail d'accumulation de caméos et d'effets spéciaux qui peine à masquer les limites d'une franchise enlisée dans ses propres mécanismes."
+        },
+        {
+          "titre_presse": "Les Fiches du Cinéma",
+          "note": 2.0,
+          "auteur": "Simon Hoareau",
+          "citation": "Annoncé comme un film événement, \"Avengers : Doomsday\" devait tourner la page du multivers Marvel. Mais c’est compter sans les frères Russo qui, à défaut de faire du cinéma, préfèrent instrumentaliser la nostalgie et cultiver une esthétique algorithmique."
+        },
+        {
+          "titre_presse": "Paris Match",
+          "note": 2.0,
+          "auteur": "Christophe Carrière",
+          "citation": "« Exaspérément impressionnant ». Cela peut être pris comme un compliment tant la débauche visuelle dépasse l’entendement, mais également comme un reproche tant la surenchère d’effets spéciaux et de sons fatigue les yeux et casse la tête."
+        },
+        {
+          "titre_presse": "Première",
+          "note": 2.0,
+          "auteur": "La rédaction",
+          "citation": "Sept ans après Endgame, Marvel sacrifie son propre héritage sur l'autel du fan service et du box-office avec le retour de Robert Downey Jr. et Chris Evans."
+        },
+        {
+          "titre_presse": "Télérama",
+          "note": 2.0,
+          "auteur": "Augustin Pietron-Locatelli",
+          "citation": "Bien que spectaculaire et rythmé, le trente-neuvième opus de l’univers Marvel souffre d’une promo monstre qui a éventé ses principales révélations et d’un scénario bourratif."
+        },
+        {
+          "titre_presse": "L'Humanité",
+          "note": 1.0,
+          "auteur": "Cyprien Caddeo",
+          "citation": "Pensé avant tout pour les fans les moins regardants de la franchise, le dernier-né de Marvel laisse entrevoir ce que donnerait, esthétiquement, une industrie du cinéma post-humaine, confiée à une intelligence artificielle."
+        },
+        {
+          "titre_presse": "Le Point",
+          "note": 1.0,
+          "auteur": "Yaël Djender",
+          "citation": "Des retrouvailles artificielles aux effets spéciaux hideux, le nouveau blockbuster des frères Russo pousse tous les travers de cet univers partagé à son paroxysme. On a mal à notre Marvel."
+        },
+        {
+          "titre_presse": "Libération",
+          "note": 1.0,
+          "auteur": "Jérémy Piette",
+          "citation": "Marvel sort un énième opus avec ses super-héros bankable, piloté par les frères Russo, où les mondes et les époques s’entremêlent à outrance. Un crash cosmique."
+        },
+        {
+          "titre_presse": "aVoir-aLire.com",
+          "note": 1.0,
+          "auteur": "Victoire Marin",
+          "citation": "Loin d’être un renouveau pour Marvel, Avengers Doomsday est l’ultime constat d’échec : une preuve de l’impossibilité à se renouveler quand l’appât du gain est l’unique moteur de la création."
+        }
+      ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-269068/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 26
+      "note_moyenne_spectateurs": 3.2,
+      "nb_notes_spectateurs": 329
     }
   },
   {
@@ -952,12 +1087,157 @@
     "allocine": {
       "allocine_id": "269068",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-269068/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
+      "note_moyenne_presse": 2.4,
+      "nb_critiques_presse": 24,
+      "critiques_presse": [
+        {
+          "titre_presse": "Dernières Nouvelles d'Alsace",
+          "note": 4.0,
+          "auteur": "Thibault Liessi",
+          "citation": "Des événements apocalyptiques que les frères Russo, eux aussi de retour après Avengers : Endgame, mettent en scène de manière assez convaincante, réussissant à tenir un casting étendu en limitant les péripéties annexes, ce qui permet à certains acteurs de tirer leur épingle du jeu (Chris Hemsworth ou Vanessa Kirby en tête)."
+        },
+        {
+          "titre_presse": "Diverto",
+          "note": 4.0,
+          "auteur": "Sébastien Delecroix",
+          "citation": "La saga qui a révolutionné le genre superhéroïque est de retour pour un épique déluge d’action."
+        },
+        {
+          "titre_presse": "Le Dauphiné Libéré",
+          "note": 4.0,
+          "auteur": "Thibault Liessi",
+          "citation": "Avengers : Doomsday se révèle convaincant, même si sa fin va prêter le flanc à de nombreux débats."
+        },
+        {
+          "titre_presse": "Le Figaro",
+          "note": 4.0,
+          "auteur": "Olivier Delcroix",
+          "citation": "Anthony et Joe Russo livrent un blockbuster crépusculaire, qui offre un dernier tour de piste aux X-Men, Quatre Fantastique et Avengers face à l’inexpugnable méchant incarné par un impérial Robert Downey Jr."
+        },
+        {
+          "titre_presse": "20 Minutes",
+          "note": 3.0,
+          "auteur": "Caroline Vié",
+          "citation": "Avengers Doomsdays offre une démonstration du pouvoir du fan service tout en révélant les limites. Les fans devraient se délecter devant une œuvre conçue pour leur plaisir et on se réjouit sincèrement pour eux."
+        },
+        {
+          "titre_presse": "La Voix du Nord",
+          "note": 3.0,
+          "auteur": "Christophe Caron",
+          "citation": "À la peine ces dernières années, l’univers cinématographique Marvel tente de se relancer avec un giga-diptyque dont la première partie, « Avengers : Doomsday », oppose une kyrielle de super-héros à Doctor Doom, nouvel antagoniste. Il y a à prendre et à laisser, dans cette mission sauvetage, en attendant la suite."
+        },
+        {
+          "titre_presse": "Le Journal du Geek",
+          "note": 3.0,
+          "auteur": "Julie Hay",
+          "citation": "Prendre des risques, ça ne paie pas toujours. Avengers : Doomsday n’est pas le blockbuster miraculeux qu’on espérait. La fin du monde chez Marvel ressemble surtout à la fin d’un règne des superhéros au cinéma. Robert Downey Jr sauve ce film où règne le chaos."
+        },
+        {
+          "titre_presse": "Le Parisien",
+          "note": 3.0,
+          "auteur": "Renaud Baronian",
+          "citation": "Si le très attendu nouveau Marvel en met plein la vue, il épuise par une surenchère de concepts et de héros présents à l’écran."
+        },
+        {
+          "titre_presse": "Les Inrockuptibles",
+          "note": 3.0,
+          "auteur": "Bruno Deruisseau",
+          "citation": "Le film détourne cette figure de tech mogul qu’incarnait Tony Stark et qui avait été comparée à une personnalité réel comme Elon Musk pour en faire une sortie de Magicien d’Oz, de sorcier fasciste, de variations sur le mythe de Raspoutine."
+        },
+        {
+          "titre_presse": "Ouest France",
+          "note": 3.0,
+          "auteur": "Andrès Godefroy",
+          "citation": "Robert Downey Jr revient en force dans la peau du célèbre Docteur Doom. Entre retrouvailles et surprises, l’intrigue ravira, à coup sûr, les fans de la première heure."
+        },
+        {
+          "titre_presse": "Critikat.com",
+          "note": 2.0,
+          "auteur": "Josué Morel",
+          "citation": "La sortie de Doomsday, qui opère dès sa première séquence une jonction directe avec le début de la vague de films de super-héros dans les années 2000 (X-Men et Spider-Man), permet de mesurer ce que le genre a perdu au fil du développement de « l’univers étendu » Marvel."
+        },
+        {
+          "titre_presse": "Ecran Large",
+          "note": 2.0,
+          "auteur": "Alexandre Janowiak",
+          "citation": "Avengers : Doomsday raconte, presque malgré lui, pourquoi le MCU doit s’auto-détruire pour espérer renaître de ses cendres. Dommage qu’il le fasse si mal."
+        },
+        {
+          "titre_presse": "L'Obs",
+          "note": 2.0,
+          "auteur": "Arnaud Sagnard",
+          "citation": "Très attendu, le nouveau volet de la franchise « Avengers » déçoit. En rassemblant des super-héros peu convaincants face à un nouveau méchant, le film des frères Russo s’épuise en vain perdant au passage toute substance."
+        },
+        {
+          "titre_presse": "Le Monde",
+          "note": 2.0,
+          "auteur": "Jacques Mandelbaum",
+          "citation": "Embouteillage de super-héros dans l’univers Marvel."
+        },
+        {
+          "titre_presse": "Les Echos",
+          "note": 2.0,
+          "auteur": "Chloé Caye",
+          "citation": "Un cocktail d'accumulation de caméos et d'effets spéciaux qui peine à masquer les limites d'une franchise enlisée dans ses propres mécanismes."
+        },
+        {
+          "titre_presse": "Les Fiches du Cinéma",
+          "note": 2.0,
+          "auteur": "Simon Hoareau",
+          "citation": "Annoncé comme un film événement, \"Avengers : Doomsday\" devait tourner la page du multivers Marvel. Mais c’est compter sans les frères Russo qui, à défaut de faire du cinéma, préfèrent instrumentaliser la nostalgie et cultiver une esthétique algorithmique."
+        },
+        {
+          "titre_presse": "Paris Match",
+          "note": 2.0,
+          "auteur": "Christophe Carrière",
+          "citation": "« Exaspérément impressionnant ». Cela peut être pris comme un compliment tant la débauche visuelle dépasse l’entendement, mais également comme un reproche tant la surenchère d’effets spéciaux et de sons fatigue les yeux et casse la tête."
+        },
+        {
+          "titre_presse": "Première",
+          "note": 2.0,
+          "auteur": "La rédaction",
+          "citation": "Sept ans après Endgame, Marvel sacrifie son propre héritage sur l'autel du fan service et du box-office avec le retour de Robert Downey Jr. et Chris Evans."
+        },
+        {
+          "titre_presse": "Télérama",
+          "note": 2.0,
+          "auteur": "Augustin Pietron-Locatelli",
+          "citation": "Bien que spectaculaire et rythmé, le trente-neuvième opus de l’univers Marvel souffre d’une promo monstre qui a éventé ses principales révélations et d’un scénario bourratif."
+        },
+        {
+          "titre_presse": "GQ",
+          "note": 1.0,
+          "auteur": "Adam Sanchez",
+          "citation": "Un blockbuster indigent qui concentre tous les pires aspects du MCU et les étale fièrement au visage du spectateur."
+        },
+        {
+          "titre_presse": "L'Humanité",
+          "note": 1.0,
+          "auteur": "Cyprien Caddeo",
+          "citation": "Pensé avant tout pour les fans les moins regardants de la franchise, le dernier-né de Marvel laisse entrevoir ce que donnerait, esthétiquement, une industrie du cinéma post-humaine, confiée à une intelligence artificielle."
+        },
+        {
+          "titre_presse": "Le Point",
+          "note": 1.0,
+          "auteur": "Yaël Djender",
+          "citation": "Des retrouvailles artificielles aux effets spéciaux hideux, le nouveau blockbuster des frères Russo pousse tous les travers de cet univers partagé à son paroxysme. On a mal à notre Marvel."
+        },
+        {
+          "titre_presse": "Libération",
+          "note": 1.0,
+          "auteur": "Jérémy Piette",
+          "citation": "Marvel sort un énième opus avec ses super-héros bankable, piloté par les frères Russo, où les mondes et les époques s’entremêlent à outrance. Un crash cosmique."
+        },
+        {
+          "titre_presse": "aVoir-aLire.com",
+          "note": 1.0,
+          "auteur": "Victoire Marin",
+          "citation": "Loin d’être un renouveau pour Marvel, Avengers Doomsday est l’ultime constat d’échec : une preuve de l’impossibilité à se renouveler quand l’appât du gain est l’unique moteur de la création."
+        }
+      ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-269068/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 26
+      "note_moyenne_spectateurs": 3.2,
+      "nb_notes_spectateurs": 354
     }
   },
   {
@@ -971,14 +1251,6 @@
     "synopsis": "Dans \"Billie, à la croisée des mondes\" Billie, une adolescente impulsive et anticonformiste, découvre qu’elle possède de mystérieux pouvoirs magiques. Lorsque ceux-ci se libèrent de façon inattendue, elle est entraînée dans une aventure spectaculaire qui l’emmène de sa banlieue jusqu’à Hexe, un vaste monde peuplé de sorcières. Billie est alors contrainte de faire équipe avec sa mère prudente, Alice. En perçant des secrets de famille longtemps enfouis, elles découvrent des révélations qui pourraient changer à jamais le monde des sorcières.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2678dcee-9ae6-4952-9aad-fd56e50dbdb2.jpg",
     "seances": [
-      {
-        "heure": "16/12 13:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "16/12 14:00",
-        "cinema": "Aventure"
-      },
       {
         "heure": "19/12 11:50",
         "cinema": "Le Stockel"
@@ -1163,7 +1435,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-312529/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 680
+      "nb_notes_spectateurs": 688
     }
   },
   {
@@ -1368,7 +1640,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-316136/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 1934
+      "nb_notes_spectateurs": 1953
     }
   },
   {
@@ -1393,14 +1665,32 @@
     "allocine": {
       "allocine_id": "319971",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-319971/critiques/presse/",
-      "note_moyenne_presse": 3.7,
-      "nb_critiques_presse": 15,
+      "note_moyenne_presse": 3.9,
+      "nb_critiques_presse": 26,
       "critiques_presse": [
         {
           "titre_presse": "Les Echos",
           "note": 5.0,
           "auteur": "Adrien Gombeaud",
           "citation": "Sébastien Laudenbach réinvente le mythe de Carmen dans un dessin animé chanté, sensuel et splendide, porté par le timbre brûlant de Camélia Jordana. Enchanteur."
+        },
+        {
+          "titre_presse": "Libération",
+          "note": 5.0,
+          "auteur": "Marius Chapuis",
+          "citation": "Dix ans après ces débuts cannois, Laudenbach revient avec une plus imposante machinerie, \"Carmen, l’oiseau rebelle\", qui néanmoins conserve toute la grâce de ces débuts. La même magie des lumières, la même puissance de traits vivants, qui portent la marque de la main qui les a fait naître."
+        },
+        {
+          "titre_presse": "20 Minutes",
+          "note": 4.0,
+          "auteur": "Caroline Vié",
+          "citation": "Un poème filmé autour d’une héroïne éternelle."
+        },
+        {
+          "titre_presse": "Abus de Ciné",
+          "note": 4.0,
+          "auteur": "Olivier Bachelard",
+          "citation": "Un enchantement visuel pour une palpitante relecture de Carmen à hauteur d’enfants"
         },
         {
           "titre_presse": "Bande à part",
@@ -1413,6 +1703,18 @@
           "note": 4.0,
           "auteur": "Mathilde Grasset",
           "citation": "Ce cœur battant de l’animation française vise avec exigence le centre depuis la marge : comme Le Corset de Louis Clichy qui confrontait lignes droites et dérives, Carmen, l’oiseau rebelle convainc dans ses obliques et ses apartés essentiels."
+        },
+        {
+          "titre_presse": "CinemaTeaser",
+          "note": 4.0,
+          "auteur": "Justin Kwedi",
+          "citation": "Sébastien Laudenbach enchante une fois de plus avec un bijou d’animation revisitant l’opéra \"Carmen\" par un prisme moderne et progressiste."
+        },
+        {
+          "titre_presse": "Dernières Nouvelles d'Alsace",
+          "note": 4.0,
+          "auteur": "Nathalie Chifflet",
+          "citation": "Les compositeurs Amine Bouhafa et Isabelle Laudenbach accordent à Carmen une musique enlevée, aux sonorités espagnoles, trouées d‘échos à la partition de la Carmen de Bizet. Une enthousiasmante entrée en matière, par l’enfance, à l’opéra."
         },
         {
           "titre_presse": "Femme Actuelle",
@@ -1439,10 +1741,34 @@
           "citation": "Une héroïne rebelle et touchante confrontée à des hommes violents et odieux : le film assume d'adopter un point de vue féministe. Laudenbach [le réalisateur], avec malice questionne ainsi le mythe à travers une oeuvre d'animation superbe, traversée par des ombres et des lumières qui lui confèrent une identité visuelle aussi immédiate que séduisante."
         },
         {
-          "titre_presse": "Libération",
+          "titre_presse": "Le Dauphiné Libéré",
           "note": 4.0,
-          "auteur": "Marius Chapuis",
-          "citation": "Dix ans après ces débuts cannois, Laudenbach revient avec une plus imposante machinerie, \"Carmen, l’oiseau rebelle\", qui néanmoins conserve toute la grâce de ces débuts. La même magie des lumières, la même puissance de traits vivants, qui portent la marque de la main qui les a fait naître."
+          "auteur": "Nathalie Chifflet",
+          "citation": "Une flamboyante variation animée de l'opéra."
+        },
+        {
+          "titre_presse": "Le Figaro",
+          "note": 4.0,
+          "auteur": "O. D.",
+          "citation": "Le résultat est un film d’animation adulte, sensuel et frémissant qui permet à Laudenbach d’épanouir son talent sans s’enfermer dans la cage dorée de l’animation."
+        },
+        {
+          "titre_presse": "Le Monde",
+          "note": 4.0,
+          "auteur": "P. Cr.",
+          "citation": "Carmen, l’oiseau rebelle n’est pas plombant ni surplombant, grâce, notamment, à l’optimisme de ses personnages, et à l’esthétique solaire du film. On retrouve la grande liberté du trait qui présidait déjà dans le premier long-métrage de Sébastien Laudenbach, La Jeune Fille sans mains (2016)."
+        },
+        {
+          "titre_presse": "Le Parisien",
+          "note": 4.0,
+          "auteur": "Renaud Baronian",
+          "citation": "Une merveille graphique."
+        },
+        {
+          "titre_presse": "Le Point",
+          "note": 4.0,
+          "auteur": "Florence Colombani",
+          "citation": "L’animation avec ses couleurs vives et sa gouache est sublime, l’élan pour sauver Carmen et la réinvention légèrement pop de la musique aussi."
         },
         {
           "titre_presse": "Positif",
@@ -1455,6 +1781,18 @@
           "note": 4.0,
           "auteur": "Anne Lenoir",
           "citation": "Après La Jeune Fille sans mains et Linda veut du poulet ! (Césarisé en 2024 et co-réalisé avec Chiara Malta), Sébastien Laudenbach s'empare ici d'un monument de la culture populaire. Pas question pour autant de livrer une adaptation littérale de l'opéra de Bizet. Le réalisateur propose au contraire une relecture moderne, malicieuse et résolument féministe (...)."
+        },
+        {
+          "titre_presse": "Télérama",
+          "note": 4.0,
+          "auteur": "Guillemette Odicino",
+          "citation": "Une relecture bigarrée et pleine d’espoir du destin de l’héroïne de Bizet."
+        },
+        {
+          "titre_presse": "L'Obs",
+          "note": 3.0,
+          "auteur": "Nicolas Schaller",
+          "citation": "Un beau spectacle familial (dès 8 ans), hymne un poil volontariste à l’entraide et à la sororité, porté par la voix de Camélia Jordana."
         },
         {
           "titre_presse": "Les Fiches du Cinéma",
@@ -1488,8 +1826,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-319971/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 14
+      "note_moyenne_spectateurs": 3.7,
+      "nb_notes_spectateurs": 21
     }
   },
   {
@@ -1563,10 +1901,6 @@
     "synopsis": "",
     "affiche_url": null,
     "seances": [
-      {
-        "heure": "16/12 16:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "17/12 14:15",
         "cinema": "Le Stockel"
@@ -1928,7 +2262,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000036932/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 2299
+      "nb_notes_spectateurs": 2312
     }
   },
   {
@@ -2146,10 +2480,6 @@
     "synopsis": "Pierre, un jeune soldat belge, souhaite faire ses preuves sur le champ de bataille durant la Première Guerre mondiale. À l’arrière du front, il rencontre Francis, chargé de trouver un moyen de remonter le moral des troupes.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d91b4dee-6c83-4dce-8e8d-fcd9cbb45ce8.jpg",
     "seances": [
-      {
-        "heure": "16/12 13:00",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "17/12 11:30",
         "cinema": "Palace"
@@ -2422,7 +2752,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000017168/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 1137
+      "nb_notes_spectateurs": 1140
     }
   },
   {
@@ -2470,7 +2800,7 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/8c0cc285-7887-4e1a-8e72-b4730357819b.png",
     "seances": [
       {
-        "heure": "17/12 20:00",
+        "heure": "17/12 21:00",
         "cinema": "Cineflagey"
       }
     ],
@@ -2482,7 +2812,7 @@
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-39225/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 30063
+      "nb_notes_spectateurs": 30064
     }
   },
   {
@@ -2605,7 +2935,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-34193/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 23949
+      "nb_notes_spectateurs": 23951
     }
   },
   {
@@ -2618,10 +2948,6 @@
     "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
-      {
-        "heure": "16/12 16:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "16/12 19:00",
         "cinema": "Palace"
@@ -2892,7 +3218,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-302095/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 903
+      "nb_notes_spectateurs": 919
     }
   },
   {
@@ -2905,18 +3231,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d2eaa71b-817b-4028-a27b-e7e09baf7a46.jpg",
     "seances": [
-      {
-        "heure": "16/12 09:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "16/12 13:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "16/12 16:00",
-        "cinema": "Aventure"
-      },
       {
         "heure": "16/12 20:15",
         "cinema": "Le Stockel"
@@ -3085,9 +3399,15 @@
     "allocine": {
       "allocine_id": "324508",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-324508/critiques/presse/",
-      "note_moyenne_presse": 3.8,
-      "nb_critiques_presse": 27,
+      "note_moyenne_presse": 3.9,
+      "nb_critiques_presse": 33,
       "critiques_presse": [
+        {
+          "titre_presse": "Dernières Nouvelles d'Alsace",
+          "note": 5.0,
+          "auteur": "Nathalie Chifflet",
+          "citation": "Les scènes d’action phénoménales n’écrasent jamais le récit, d’une absolue maîtrise narrative : toute démesure, jusques et y compris lors de batailles phénoménales, se mesure toujours aux personnages, complexes, éprouvés par leur folie, leur orgueil, leur conscience ou leurs sentiments."
+        },
         {
           "titre_presse": "La Tribune Dimanche",
           "note": 5.0,
@@ -3099,6 +3419,12 @@
           "note": 5.0,
           "auteur": "Christophe Caron",
           "citation": "On en sort soufflé par une forme de gigantisme esthétique, et bouleversé par le destin légendaire de deux amants maudits."
+        },
+        {
+          "titre_presse": "Le Dauphiné Libéré",
+          "note": 5.0,
+          "auteur": "Nathalie Chifflet",
+          "citation": "Le final brutal et monumental de la trilogie Dune sort en salles ce mercredi. Une sépulcrale tragédie d’amour et de guerre. Dans la lignée des plus grands films de l’histoire du cinéma. Le dernier chef-d’œuvre de Denis Villeneuve."
         },
         {
           "titre_presse": "Le Journal du Dimanche",
@@ -3125,6 +3451,12 @@
           "citation": "Fin de partie pour Paul Atréides. Dans des paysages de désert magnifiques, Denis Villeneuve pose la dernière pierre d'un monument dans l'histoire de la science-fiction. « Dune » s'impose non pas comme une trilogie mais comme un grand film de 8 heures, mélancolique, épique et politique."
         },
         {
+          "titre_presse": "Les Inrockuptibles",
+          "note": 5.0,
+          "auteur": "Jean-Marc Lalanne",
+          "citation": "Avec ce troisième segment de sa saga adaptée de l'œuvre-somme de Frank Herbert, Denis Villeneuve fait preuve d'une inspiration plastique et poétique de chaque instant et offre à ses interprètes de magnifiques partitions."
+        },
+        {
           "titre_presse": "Télé 7 Jours",
           "note": 5.0,
           "auteur": "P. Pinteau",
@@ -3135,6 +3467,12 @@
           "note": 4.0,
           "auteur": "Caroline Vié",
           "citation": "Ce dernier volet offre des images sublimes autour du personnage de Paul Atréides."
+        },
+        {
+          "titre_presse": "Abus de Ciné",
+          "note": 4.0,
+          "auteur": "Guillaume Gas",
+          "citation": "Au bout du compte, le destin de cette magistrale tragédie en trois actes rejoint celui de son propre imperium : richesse et ambivalence au programme de la traversée d’un vaste désert mythologique aux multiples niveaux de lecture, avec comme garantie l’extraction de ses mille beautés et paradoxes, et comme conclusion un accès mérité au rang de nouveau mythe."
         },
         {
           "titre_presse": "Ecran Large",
@@ -3171,6 +3509,12 @@
           "note": 4.0,
           "auteur": "Cédric Coppola",
           "citation": "Le blockbuster dépayse, va au-delà du spectaculaire et n’oublie pas, au sein du conflit, de se recentrer sur l’humain et sur les enjeux forts telle la survie de la planète Arrakis."
+        },
+        {
+          "titre_presse": "Ouest France",
+          "note": 4.0,
+          "auteur": "Philippe Lemoine",
+          "citation": "Un final époustouflant."
         },
         {
           "titre_presse": "Paris Match",
@@ -3215,6 +3559,12 @@
           "citation": "Un opéra puissant, qui imprime de belles images mais manque de chair et d'intensité."
         },
         {
+          "titre_presse": "L'Obs",
+          "note": 3.0,
+          "auteur": "Nicolas Schaller",
+          "citation": "Le meilleur volet de la saga, avec Timothée Chalamet en dieu tyran interplanétaire."
+        },
+        {
           "titre_presse": "La Croix",
           "note": 3.0,
           "auteur": "Corinne Renou-Nativel",
@@ -3252,22 +3602,18 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-324508/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.8,
-      "nb_notes_spectateurs": 40
+      "note_moyenne_spectateurs": 4.2,
+      "nb_notes_spectateurs": 269
     }
   },
   {
     "titre": "Ernest et Célestine en hiver",
-    "annee": null,
-    "duree_minutes": null,
-    "realisateurs": null,
-    "synopsis": null,
-    "affiche_url": null,
+    "annee": 2018,
+    "duree_minutes": 48,
+    "realisateurs": [],
+    "synopsis": "Ernest est un gros ours de Charabie. Il aime jouer de la musique et manger de la confiture. Il a recueilli chez lui Célestine, une petite souris orpheline et ils partagent désormais une maison. Les deux compères ne s’ennuient jamais ! À l’approche des premiers flocons, ils se préparent à l’hibernation d’Ernest : il faut s’occuper de Bibi, leur oie sauvage, qui s’envolera avant les grands froids, se rendre au bal des souris et y fêter le premier jour de l’hiver. Enfin, il ne faut surtout pas oublier de cuisiner de bons gâteaux pour qu’Ernest s’endorme le ventre plein !",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/64c3d11e-4fac-4497-a233-2ed222b59aea.jpg",
     "seances": [
-      {
-        "heure": "16/12 12:40",
-        "cinema": "Aventure"
-      },
       {
         "heure": "20/12 14:40",
         "cinema": "Aventure"
@@ -3412,18 +3758,6 @@
     "synopsis": "La famille de Gheorghius, roumano-norvégienne, profondément religieuse et conservatrice, s'installe dans un village au bout d'un fjord en Norvège. Bien que le couple élève ses cinq enfants selon les principes et les valeurs de la Bible, il tisse des liens étroits avec ses nouveaux voisins. Mais lorsqu’un jour Elia, l’aînée des enfants Gheorghiu, se présente à l’école couverte de bleus, l’alerte est donnée et la communauté villageoise se retourne complètement contre le mode d’éducation traditionnel des parents…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
     "seances": [
-      {
-        "heure": "16/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "16/12 15:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "16/12 15:40",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "16/12 18:00",
         "cinema": "Galeries"
@@ -4127,7 +4461,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-302474/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.2,
-      "nb_notes_spectateurs": 7134
+      "nb_notes_spectateurs": 7135
     }
   },
   {
@@ -4320,7 +4654,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-298873/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 413
+      "nb_notes_spectateurs": 415
     }
   },
   {
@@ -5125,7 +5459,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-318225/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 2565
+      "nb_notes_spectateurs": 2570
     }
   },
   {
@@ -5139,22 +5473,6 @@
     "synopsis": "Espagne, 1932, 1937, 2017. À trois époques différentes, trois hommes vivent leur homosexualité dans une société qui ne leur laisse pas toujours la même liberté. Leurs histoires se répondent à travers le temps, liées par la douleur, le désir et la mémoire. Inspiré d’une œuvre inachevée de Federico García Lorca, le film en prolonge l’univers dans une fresque queer, romanesque et poétique où les époques se confondent et les amours que l’Histoire a voulu effacer continuent de résonner. Un film incontournable de Los Javis, figures majeures du cinéma queer espagnol contemporain.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/11b4ebb7-fa7a-4938-864c-bb0a4e7d2244.jpeg",
     "seances": [
-      {
-        "heure": "16/12 09:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "16/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "16/12 14:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "16/12 16:15",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "16/12 17:30",
         "cinema": "Cineflagey"
@@ -5412,7 +5730,7 @@
       "allocine_id": "1000024810",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000024810/critiques/presse/",
       "note_moyenne_presse": 3.8,
-      "nb_critiques_presse": 30,
+      "nb_critiques_presse": 40,
       "critiques_presse": [
         {
           "titre_presse": "Abus de Ciné",
@@ -5425,6 +5743,12 @@
           "note": 5.0,
           "auteur": "Bernard Achour",
           "citation": "Il arrive qu’un film semble contenir plusieurs vies, plusieurs décennies de désirs et de blessures, et qu’il parvienne pourtant à les faire battre d’un seul cœur. \"La Bola Negra\" est de ceux-là. Pendant près de trois heures qui passent comme un souffle, le cinéma y déploie toutes ses ressources avec une générosité, une liberté et une puissance d’évocation où le comble de la beauté fusionne avec le comble de l’émotion."
+        },
+        {
+          "titre_presse": "Dernières Nouvelles d'Alsace",
+          "note": 5.0,
+          "auteur": "Nathalie Chifflet",
+          "citation": "Par son inventivité formelle, son lyrisme époustouflant, sa construction narrative complexe, son esthétique souvent baroque, sa bande-son recherchée, La Bola Negra s’impose comme un grand film virtuose, plein de fulgurances, jusqu’à cette étonnante scène finale dans la neige, conclusion d’un périple poétique et fantastique, à la mémoire des fantômes gays de l’Espagne."
         },
         {
           "titre_presse": "Franceinfo Culture",
@@ -5445,6 +5769,18 @@
           "citation": "La mise en scène trouve sa puissance dans son savant mélange de lyrisme assumé, parfois appuyé, et de réalisme historique."
         },
         {
+          "titre_presse": "Le Dauphiné Libéré",
+          "note": 5.0,
+          "auteur": "Nathalie Chifflet",
+          "citation": "Un cinéma lyrique, romanesque et ample, par un duo majeur, les Espagnols iconoclastes Javier Calvo et Javier Ambrossi."
+        },
+        {
+          "titre_presse": "Le Figaro",
+          "note": 5.0,
+          "auteur": "Etienne Sorin",
+          "citation": "Un grand mélodrame queer et populaire."
+        },
+        {
           "titre_presse": "Le Parisien",
           "note": 5.0,
           "auteur": "Catherine Balle",
@@ -5457,10 +5793,22 @@
           "citation": "La figure du poète assassiné et le mystérieux destin d’un manuscrit servent de lien entre les époques et les émotions, qui s’entretissent de manière époustouflante dans un film foisonnant, mais parfaitement maîtrisé."
         },
         {
+          "titre_presse": "20 Minutes",
+          "note": 4.0,
+          "auteur": "Caroline Vié",
+          "citation": "Un film flamboyant."
+        },
+        {
           "titre_presse": "CinemaTeaser",
           "note": 4.0,
           "auteur": "Emmanuelle Spadacenta",
           "citation": "Mélodrame sur le martyr gay, presque comédie musicale, LA BOLA NEGRA s’impose en force et en grâce comme un film imparable, performatif certes mais dévastateur."
+        },
+        {
+          "titre_presse": "Diverto",
+          "note": 4.0,
+          "auteur": "La Rédaction",
+          "citation": "Le film est l'adaptation d'un projet littéraire inachevé de Federico Garcia Lorca, assassiné en 1936 avant d'avoir pu le terminer. II n'en reste que quatre pages, ainsi que le témoignage des proches du poète. Pour porter ce projet à l'écran, les réalisateurs se sont aussi inspirés d'une pièce de théâtre sur l'histoire d'amour entre Garcia Lorca et le joueur de football Rafael Rodriguez Rapun."
         },
         {
           "titre_presse": "Ecran Large",
@@ -5493,16 +5841,16 @@
           "citation": "Renversant."
         },
         {
+          "titre_presse": "L'Obs",
+          "note": 4.0,
+          "auteur": "Xavier Leherpeur",
+          "citation": "Une magnifique fresque épique sur l’homosexualité et l’Espagne franquiste."
+        },
+        {
           "titre_presse": "La Croix",
           "note": 4.0,
           "auteur": "Céline Rouden",
           "citation": "Les réalisateurs espagnols Javier Calvo et Javier Ambrossi tissent une fresque romanesque éblouissante autour d'une pièce inachevée de Federico Garcia Lorca et du déni de l'homosexualité dans l'Espagne de Franco."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "Etienne Sorin",
-          "citation": "Un grand mélodrame queer et populaire."
         },
         {
           "titre_presse": "Le Monde",
@@ -5511,10 +5859,28 @@
           "citation": "Le nouveau film du duo de cinéastes espagnols Javier Calvo et Javier Ambrossi est une épopée tragique où s’entrecroisent trois récits."
         },
         {
+          "titre_presse": "Le Point",
+          "note": 4.0,
+          "auteur": "Jean-Luc Wachthausen",
+          "citation": "Du beau, du grand cinéma."
+        },
+        {
+          "titre_presse": "Les Echos",
+          "note": 4.0,
+          "auteur": "Chloé Caye",
+          "citation": "Un film romanesque et stylé, parfois jusqu'à l'excès, dont la générosité ne peut qu'être saluée."
+        },
+        {
           "titre_presse": "Marie Claire",
           "note": 4.0,
           "auteur": "Emily Barnett",
           "citation": "[Un] film (...) dont le bouillonnement est indiscutable, mais qui aurait gagné à être un peu ratiboisé."
+        },
+        {
+          "titre_presse": "Ouest France",
+          "note": 4.0,
+          "auteur": "Pascale Vergereau",
+          "citation": "Un grand film."
         },
         {
           "titre_presse": "Télé Loisirs",
@@ -5589,10 +5955,22 @@
           "citation": "Fresque académique lestée d’effets rivalisant dans la surenchère, \"La Bola Negra\" entend gagner sur tous les tableaux. Tissant un récit inutilement alambiqué autour d’une œuvre perdue de Federico García Lorca, le film frappe surtout par sa prétention."
         },
         {
+          "titre_presse": "Les Inrockuptibles",
+          "note": 2.0,
+          "auteur": "Théo Ribeton",
+          "citation": "Le récit de \"La Bola negra\" se perd quelque peu dans une imagerie à la fois pompière et poussiéreuse, où la tentative de révéler et sublimer une queerness refoulée du franquisme (érotisation des soldats, sexualité omniprésente…) donne au tableau d’ensemble une texture clinquante et fausse."
+        },
+        {
           "titre_presse": "Télérama",
           "note": 2.0,
           "auteur": "Samuel Douhaire",
           "citation": "CONTRE : Dans un film qui dénonce les violences faites aux homosexuels dans l’Espagne d’hier et d’aujourd’hui — une répression dans laquelle l’extrême droite prend encore largement sa part —, une telle érotisation du fascisme est pour le moins maladroite."
+        },
+        {
+          "titre_presse": "Libération",
+          "note": 1.0,
+          "auteur": "Camille Nevers",
+          "citation": "Le film est plus confus que transgressif, dépassé par ses énormes enjeux et s’en tirant par le brouillage moral et esthétique des stéréotypes, homos VS fachos, s’économisant alors le travail de faire le distinguo entre la part maudite et la part du crime."
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000024810/critiques/spectateurs/",
@@ -5658,10 +6036,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
     "seances": [
       {
-        "heure": "16/12 11:30",
-        "cinema": "Palace"
-      },
-      {
         "heure": "19/12 11:00",
         "cinema": "Palace"
       },
@@ -5694,14 +6068,6 @@
     "synopsis": "1943. Les Nazis occupent la Belgique et confisquent le quotidien national Le Soir à ses propriétaires pour en faire leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir. Le même papier, le même titre, le même format, mais truffé d'articles ridiculisant l'occupant ? Ceci est la folle aventure et l'histoire vraie du faux numéro d’un vrai journal…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
-      {
-        "heure": "16/12 13:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "16/12 15:15",
-        "cinema": "Galeries"
-      },
       {
         "heure": "16/12 17:25",
         "cinema": "Le Stockel"
@@ -6052,14 +6418,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
       {
-        "heure": "16/12 13:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "16/12 13:40",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "17/12 11:45",
         "cinema": "Palace"
       },
@@ -6232,202 +6590,6 @@
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-46757/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.8,
       "nb_notes_spectateurs": 18
-    }
-  },
-  {
-    "titre": "Little Amélie (Amélie et la métaphysique des tubes)",
-    "annee": 2025,
-    "duree_minutes": 75,
-    "realisateurs": [
-      "Liane-Cho Han Jin Kuang",
-      "Mailys Vallade"
-    ],
-    "synopsis": "Amélie, une enfant belge vivant au Japon, explore la vie avec son compagnon Nishio-san. Son troisième anniversaire devient un tournant, marquant le début d'événements bouleversants qui façonnent sa compréhension du monde.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/090bb46d-b385-42ad-995f-2a7197aeb1ea.jpg",
-    "seances": [
-      {
-        "heure": "16/12 15:00",
-        "cinema": "Galeries"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "317318",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-317318/critiques/presse/",
-      "note_moyenne_presse": 3.9,
-      "nb_critiques_presse": 28,
-      "critiques_presse": [
-        {
-          "titre_presse": "20 Minutes",
-          "note": 5.0,
-          "auteur": "Caroline Vié",
-          "citation": "Un régal pour les spectateurs de tous les âges."
-        },
-        {
-          "titre_presse": "Franceinfo Culture",
-          "note": 5.0,
-          "auteur": "Zoé Ayad",
-          "citation": "Premier long-métrage de Mailys Vallade et Liane-Cho Han et déjà un chef-d'œuvre du cinéma d'animation."
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 5.0,
-          "auteur": "Eléonore Houée",
-          "citation": "Présenté au Festival de Cannes en séance spéciale, puis à Annecy cette année, « Amélie et la métaphysique des tubes » est un chef-d’œuvre d’animation. Cette adaptation du célèbre ouvrage d’Amélie Nothomb brille par ses tons et ses tonalités virevoltants."
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 5.0,
-          "auteur": "Stéphanie Belpêche",
-          "citation": "Il y a de l’intelligence, de la magie, de l’onirisme, de la douceur à chaque plan de ce récit qui parle de l’identité, de la perte de repères, du choc des cultures, du déracinement, de la mort, du traumatisme de la Seconde Guerre mondiale. Sublime."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 5.0,
-          "auteur": "Léa Colombo",
-          "citation": "Un bijou limpide et merveilleux."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 5.0,
-          "auteur": "Guillemette Odicino",
-          "citation": "Le célèbre roman d’Amélie Nothomb se transforme en pépite pop, drôle et poétique, pour une délicate fusion entre animation française et japonaise."
-        },
-        {
-          "titre_presse": "Abus de Ciné",
-          "note": 4.0,
-          "auteur": "Olivier Bachelard",
-          "citation": "Une belle réflexion sur la perte et la persistance des souvenirs, à hauteur d’enfant."
-        },
-        {
-          "titre_presse": "Elle",
-          "note": 4.0,
-          "auteur": "Catherine Robin",
-          "citation": "Inspirée à l'évidence par les films du studio Ghibli, une gourmandise à mettre devant tous les yeux."
-        },
-        {
-          "titre_presse": "Femme Actuelle",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Un bonbon."
-        },
-        {
-          "titre_presse": "Konbini",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "La narration alterne entre réalisme du quotidien et élans oniriques, reflétant l’imaginaire débordant d’une enfant incroyable. La forme épouse ainsi parfaitement le fond : un récit sur l’éveil à la vie, à la douleur, à l’amour — mais toujours vu à hauteur d’enfant."
-        },
-        {
-          "titre_presse": "La Croix",
-          "note": 4.0,
-          "auteur": "Stéphane Dreyfus",
-          "citation": "Un récit initiatique de toute beauté."
-        },
-        {
-          "titre_presse": "La Tribune Dimanche",
-          "note": 4.0,
-          "auteur": "Aurélien Cabrol",
-          "citation": "Le résultat est saisissant, entre hommage revendiqué à l'esthétique du studio japonais Ghibli et à la figure tutélaire de Miyazaki et des décors naturalistes où dominent de sublimes teintes vertes déclinées presque à l'infini, comme un écho aux yeux verts pomme de l'héroïne."
-        },
-        {
-          "titre_presse": "La Voix du Nord",
-          "note": 4.0,
-          "auteur": "Christophe Caron",
-          "citation": "Baigné de couleurs sublimes semblant irradiées de lumière, à l’évidence influencé par le dessin en rondeur des pépites de Miyazaki, ce film français présenté à Cannes et Annecy nous raconte la manière dont se forgent les souvenirs d’enfance."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "Olivier Delcroix",
-          "citation": "Prix du public au dernier Festival d’Annecy, ce long-métrage aussi délicat que profond adapte avec tact le roman d’Amélie Nothomb."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 4.0,
-          "auteur": "Renaud Baronian",
-          "citation": "Surtout, le film bénéficie d’une charte graphique très colorée hypercréative, d’une beauté à couper le souffle, inspirée par les paysages, l’art et le design japonais. Le tout sous influence assumée d’Hayao Miyazaki et Isao Takahata, les créateurs du Studio Ghibli. Au final, le film a de quoi emballer, tant il est sublime, les enfants comme les adultes."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Drôle et touchant."
-        },
-        {
-          "titre_presse": "Paris Match",
-          "note": 4.0,
-          "auteur": "Christophe Carrière",
-          "citation": "Ne manquez pas ce film d'animation qui donne à voir et à penser aux petits et aux grands."
-        },
-        {
-          "titre_presse": "Positif",
-          "note": 4.0,
-          "auteur": "Bernard Génin",
-          "citation": "Sous ses habits multicolores, le film a retrouvé la discrète cruauté des romans doux-amers d'Amélie Nothomb."
-        },
-        {
-          "titre_presse": "Sud Ouest",
-          "note": 4.0,
-          "auteur": "Julien Rousset",
-          "citation": "Une première œuvre éblouissante, qui explore en douceur les ambivalences de l’enfance, âge à la fois enchanté et peuplé de terreurs non dites. Pas de doute, un futur tube du film d’animation."
-        },
-        {
-          "titre_presse": "Version Femina",
-          "note": 4.0,
-          "auteur": "Hadrien Machart",
-          "citation": "Le ton doux et caustique de l’auteure trouve en cet adorable dessin animé toute la place de s’exprimer. Une belle sortie à prévoir en famille."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 4.0,
-          "auteur": "Arthur Champilou",
-          "citation": "Teinté de réflexions philosophiques et socio-culturelles, le premier long-métrage d’animation de Mailys Vallade et Liane-Cho Han fait mouche grâce à une esthétique assumée et à un très joli pouvoir évocateur."
-        },
-        {
-          "titre_presse": "Critikat.com",
-          "note": 3.0,
-          "auteur": "Pierre-Jean Delvolvé",
-          "citation": "Le projet du film est original : il entend reproduire la perception d’une petite fille de ses deux à ses trois ans, dont le regard est sans cesse stimulé par un monde pas encore bien compris."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 3.0,
-          "auteur": "icolas Schaller",
-          "citation": "Le regard très imagé que porte l’écrivaine sur les trois premières années de sa vie y trouve un charmant écrin jouant du contraste entre la concomitance des joies et des drames, et les tons pastel du dessin, rond et enfantin, dont les arrière-plans statiques prennent vie aux moments opportuns."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 3.0,
-          "auteur": "Bo. B.",
-          "citation": "Le film restitue l’émotion propre au livre de redonner vie à ceux qui ont compté et ne sont plus là. D’honorer ceux qui ont façonné ce que l’on est devenu. Il dit l’importance de la mémoire pour amplifier la richesse de son monde intérieur."
-        },
-        {
-          "titre_presse": "Nice-Matin",
-          "note": 3.0,
-          "auteur": "Cédric Coppola",
-          "citation": "En restant à la hauteur d’enfant, Maïlys Vallade et Liane-Cho Han livrent une variation sensible et n’oublient pas de brosser de jolis portraits d’adultes, dont la nounou Nishio-san, jeune adulte, dont la génération est amenée à rompre avec la précédente pour appeler à la solidarité et à un avenir meilleur. Joli message transmis sans naïveté au cours de cette proposition à l’esthétique pas si éloignée du manga."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 3.0,
-          "auteur": "Thierry Chèze",
-          "citation": "Un écrin parfait pour le récit de la construction de cette personnalité hors norme dans ce Japon des années 60, encore profondément marquée par les fantômes de Nagasaki et Hiroshima comme le laisse superbement entrevoir le personnage de la propriétaire de la maison, méfiante envers les Occidentaux. Un bijou."
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 2.0,
-          "auteur": "Mathilde Grasset",
-          "citation": "La philosophie enfantine bute contre l’animation (à la fois la mise en situation et le graphisme) : l’imaginaire en formation paraît recouvert par un dessin verrouillé, plein et presque figé, qui peine à suggérer le lent processus de constitution d’un monde à soi."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 2.0,
-          "auteur": "Didier Péron",
-          "citation": "Malgré des forces graphiques sidérantes, le premier film d’animation de Mailys Vallade et Liane-Cho Han, une adaptation du roman d’Amélie Nothomb, atténue la noirceur et l’humour de la romancière belge."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-317318/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.2,
-      "nb_notes_spectateurs": 1730
     }
   },
   {
@@ -6804,7 +6966,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000033622/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.2,
-      "nb_notes_spectateurs": 700
+      "nb_notes_spectateurs": 723
     }
   },
   {
@@ -6847,14 +7009,6 @@
     "synopsis": "Couronné d’un Grand Prix au dernier Festival de Cannes, Minotaur entremêle le récit d’un adultère bourgeois à celui de la décadence des oligarques à l’aube de la guerre en Ukraine. Le dissident russe Zviaguintsev signe un film glaçant, à la mise en scène millimétrée, et dresse un constat terrible sur notre époque.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
-      {
-        "heure": "16/12 12:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "16/12 15:05",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "17/12 15:45",
         "cinema": "Vendôme"
@@ -7475,10 +7629,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dca65ba0-edd2-4ef2-b16b-8ed1d8fed667.jpg",
     "seances": [
       {
-        "heure": "16/12 16:00",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "17/12 13:30",
         "cinema": "Vendôme"
       },
@@ -7770,7 +7920,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000014559/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 2244
+      "nb_notes_spectateurs": 2275
     }
   },
   {
@@ -7974,7 +8124,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-73176/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.4,
-      "nb_notes_spectateurs": 44057
+      "nb_notes_spectateurs": 44059
     }
   },
   {
@@ -8170,7 +8320,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-46211/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 82138
+      "nb_notes_spectateurs": 82150
     }
   },
   {
@@ -8965,7 +9115,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000024105/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 1999
+      "nb_notes_spectateurs": 2001
     }
   },
   {
@@ -9041,10 +9191,6 @@
     "synopsis": "Dans l’intimité de leurs chambres, une réalisatrice écoute des hommes de sa génération lui parler de sexe. À mesure qu’ils se racontent, elle cherche à saisir comment la violence peut s’immiscer dans nos sexualités, souvent sans même qu’on s’en aperçoive.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6ea964e2-d42e-41df-94ea-9a7ac219c54e.png",
     "seances": [
-      {
-        "heure": "16/12 12:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "17/12 13:00",
         "cinema": "Palace"
@@ -9159,10 +9305,6 @@
     "synopsis": "Harry est le dernier pickpocket de New York. Les temps sont durs, mais un jour la chance tourne : il dérobe une mystérieuse clef USB qu’il revend à prix d’or. Mais ce précieux butin appartient à une organisation criminelle impitoyable prête à tout pour le récupérer. Harry n’a que quelques heures pour retrouver la clef, et la restituer.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
-      {
-        "heure": "16/12 12:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "18/12 12:20",
         "cinema": "Aventure"
@@ -9348,10 +9490,6 @@
     "synopsis": "Après Banshees of Inisherin, Martin McDonagh enfonce le clou avec cette comédie noire où l’on retrouve son goût des duos mal assortis, ici incarné par les irrésistibles Sam Rockwell et John Malkovich. Quelques jours avant le coup d’État de 1973 au Chili, deux agents de la CIA se retirent sur l’île de Pâques pour méditer sur la moralité de leurs actions.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
-      {
-        "heure": "16/12 14:00",
-        "cinema": "Aventure"
-      },
       {
         "heure": "16/12 19:45",
         "cinema": "Vendôme"
@@ -9650,7 +9788,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-298024/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 2871
+      "nb_notes_spectateurs": 2887
     }
   },
   {
@@ -9663,10 +9801,6 @@
     "synopsis": "Lorsque Mac, nourrisson et petit frère de Prue McKeel, est enlevé et emmené dans la forêt par une horde de corbeaux, elle et son camarade de classe Curtis doivent affronter leurs peurs et faire tout ce qu’ils peuvent pour le ramener chez lui avant qu’il ne soit trop tard.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
-      {
-        "heure": "16/12 16:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "16/12 21:20",
         "cinema": "Aventure"
@@ -9919,31 +10053,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-296439/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.4,
-      "nb_notes_spectateurs": 509
-    }
-  },
-  {
-    "titre": "You Can See Everything",
-    "annee": 2026,
-    "duree_minutes": 174,
-    "realisateurs": [],
-    "synopsis": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/39ddceef-1ccb-4486-ab27-bbe0bb022d2c.jpg",
-    "seances": [
-      {
-        "heure": "16/12 12:45",
-        "cinema": "Galeries"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000051707",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000051707/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000051707/critiques/spectateurs/",
-      "note_moyenne_spectateurs": null,
-      "nb_notes_spectateurs": null
+      "nb_notes_spectateurs": 523
     }
   },
   {
@@ -10180,7 +10290,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-247450/critiques/spectateurs/",
       "note_moyenne_spectateurs": 2.9,
-      "nb_notes_spectateurs": 3136
+      "nb_notes_spectateurs": 3137
     }
   },
   {

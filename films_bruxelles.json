@@ -10,7 +10,35 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e6c7d843-f865-40cc-a8a9-b48b57f4b1df.jpg",
     "seances": [
       {
-        "heure": "15/12 21:30",
+        "heure": "16/12 21:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 17:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 21:35",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 10:15",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "19/12 21:35",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 21:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 15:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "21/12 21:30",
         "cinema": "Vendôme"
       }
     ]
@@ -32,23 +60,6 @@
     ]
   },
   {
-    "titre": "A di là delle nuvole",
-    "annee": 1995,
-    "duree_minutes": 109,
-    "realisateurs": [
-      "Michelangelo Antonioni",
-      "Wim Wenders"
-    ],
-    "synopsis": "Quatre récits, chacun centré sur une femme, proposent un voyage intérieur pour explorer la réalité énigmatique de leur existence, tout en étant reliés par un fil narratif unique.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dbe4c2b8-197b-4237-8bb3-b1f97ac33b62.jpg",
-    "seances": [
-      {
-        "heure": "15/12 21:15",
-        "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
     "titre": "Als twee druppels water",
     "annee": 1963,
     "duree_minutes": 117,
@@ -65,6 +76,22 @@
     ]
   },
   {
+    "titre": "Armageddon Time",
+    "annee": 2022,
+    "duree_minutes": 114,
+    "realisateurs": [
+      "James Gray"
+    ],
+    "synopsis": "Une histoire profondément personnelle de passage à l'âge adulte sur la force de la famille et la poursuite générationnelle du rêve américain.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c76be7bc-99e9-4b8a-bc2e-596556f163eb.jpg",
+    "seances": [
+      {
+        "heure": "22/12 15:45",
+        "cinema": "Cineflagey"
+      }
+    ]
+  },
+  {
     "titre": "Astérix : Le Royaume de Nubie",
     "annee": 2026,
     "duree_minutes": 86,
@@ -77,6 +104,80 @@
       {
         "heure": "19/12 12:50",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "19/12 13:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 11:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 13:30",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "21/12 13:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 11:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 14:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 15:30",
+        "cinema": "Le Stockel"
+      }
+    ]
+  },
+  {
+    "titre": "Avengers : Doomsday",
+    "annee": 2026,
+    "duree_minutes": 150,
+    "realisateurs": [
+      "Anthony Russo",
+      "Joe Russo"
+    ],
+    "synopsis": "Dans \"Avengers: Doomsday\", des héros emblématiques issus de trois univers distincts sont entraînés dans une confrontation inévitable et mortelle, face à une menace existentielle sans précédent, plus redoutable que tout ce qu’ils ont connu jusqu’à présent.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/f2f91907-b1cc-49da-8810-05724ed50f5b.jpg",
+    "seances": [
+      {
+        "heure": "16/12 14:15",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "18/12 14:15",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "20/12 10:30",
+        "cinema": "Le Stockel"
+      }
+    ]
+  },
+  {
+    "titre": "Avengers: Doomsday",
+    "annee": 2026,
+    "duree_minutes": 150,
+    "realisateurs": [
+      "Anthony Russo",
+      "Joe Russo"
+    ],
+    "synopsis": "Dans \"Avengers: Doomsday\", des héros emblématiques issus de trois univers distincts sont entraînés dans une confrontation inévitable et mortelle, face à une menace existentielle sans précédent, plus redoutable que tout ce qu’ils ont connu jusqu’à présent.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a9d3a2e4-9f32-49c7-8f9a-702e138ef0f0.jpg",
+    "seances": [
+      {
+        "heure": "17/12 17:15",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "19/12 20:30",
+        "cinema": "Le Stockel"
       }
     ]
   },
@@ -92,30 +193,48 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2678dcee-9ae6-4952-9aad-fd56e50dbdb2.jpg",
     "seances": [
       {
+        "heure": "16/12 13:45",
+        "cinema": "Vendôme"
+      },
+      {
         "heure": "16/12 14:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "19/12 11:50",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "19/12 13:45",
+        "cinema": "Vendôme"
       },
       {
         "heure": "20/12 12:40",
         "cinema": "Aventure"
       },
       {
+        "heure": "20/12 13:45",
+        "cinema": "Vendôme"
+      },
+      {
         "heure": "21/12 13:30",
         "cinema": "Aventure"
-      }
-    ]
-  },
-  {
-    "titre": "Birds, Orphans and Fools",
-    "annee": null,
-    "duree_minutes": null,
-    "realisateurs": null,
-    "synopsis": null,
-    "affiche_url": null,
-    "seances": [
+      },
       {
-        "heure": "15/12 18:15",
-        "cinema": "Cinema RITCS"
+        "heure": "21/12 13:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "21/12 13:45",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 15:15",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "22/12 13:45",
+        "cinema": "Vendôme"
       }
     ]
   },
@@ -128,24 +247,28 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0c2ebd59-87f1-4967-a244-339637e4c78b.jpg",
     "seances": [
       {
-        "heure": "15/12 17:50",
-        "cinema": "Aventure"
+        "heure": "20/12 18:45",
+        "cinema": "Le Stockel"
       }
     ]
   },
   {
-    "titre": "Carlo Acutis, un saint pour notre temps",
-    "annee": 2026,
-    "duree_minutes": 86,
+    "titre": "Carmen, l'oiseau rebelle",
+    "annee": 2025,
+    "duree_minutes": 90,
     "realisateurs": [
-      "Luca Salmaso"
+      "Sébastien Laudenbach"
     ],
-    "synopsis": "Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre 2025. A travers les témoignages bouleversants de sa famille et de ses amis, ainsi que des vidéos inédites, ce documentaire poignant dresse le portrait intime d’un jeune saint devenu une source d’inspiration pour des millions de personnes à travers le monde.",
-    "affiche_url": null,
+    "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/ef4bac42-5dcb-4351-97ca-22a006d1fa4b.jfif",
     "seances": [
       {
-        "heure": "15/12 14:15",
-        "cinema": "Le Stockel"
+        "heure": "19/12 13:45",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 15:00",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -174,14 +297,6 @@
     "affiche_url": null,
     "seances": [
       {
-        "heure": "15/12 15:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "15/12 21:20",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "16/12 16:10",
         "cinema": "Aventure"
       },
@@ -202,8 +317,16 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "19/12 17:45",
+        "cinema": "Le Stockel"
+      },
+      {
         "heure": "19/12 18:40",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "20/12 15:40",
+        "cinema": "Le Stockel"
       },
       {
         "heure": "20/12 16:00",
@@ -212,21 +335,13 @@
       {
         "heure": "21/12 15:40",
         "cinema": "Aventure"
-      }
-    ]
-  },
-  {
-    "titre": "Claude",
-    "annee": 2026,
-    "duree_minutes": 90,
-    "realisateurs": [
-      "Clément Michel"
-    ],
-    "synopsis": "Claude, 76 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a59a6b64-b5d9-43f4-a822-13534178c9af.jpg",
-    "seances": [
+      },
       {
-        "heure": "15/12 16:10",
+        "heure": "22/12 13:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 17:45",
         "cinema": "Le Stockel"
       }
     ]
@@ -242,30 +357,90 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
       {
-        "heure": "15/12 20:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "15/12 20:55",
+        "heure": "16/12 18:00",
         "cinema": "Palace"
       },
       {
-        "heure": "15/12 21:30",
+        "heure": "16/12 21:20",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "16/12 21:35",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "17/12 16:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "17/12 21:10",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 21:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 11:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 15:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "18/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 21:10",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "19/12 21:10",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 21:10",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 21:10",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 16:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "22/12 18:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 21:10",
+        "cinema": "Vendôme"
       }
     ]
   },
   {
-    "titre": "Congo Boy",
-    "annee": 2026,
-    "duree_minutes": 91,
-    "realisateurs": [],
-    "synopsis": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1fe0bb9e-5799-45df-93ba-869af060ab33.png",
+    "titre": "Cold War",
+    "annee": null,
+    "duree_minutes": null,
+    "realisateurs": null,
+    "synopsis": null,
+    "affiche_url": null,
     "seances": [
       {
-        "heure": "15/12 16:45",
-        "cinema": "Vendôme"
+        "heure": "17/12 19:00",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -280,28 +455,36 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d91b4dee-6c83-4dce-8e8d-fcd9cbb45ce8.jpg",
     "seances": [
       {
-        "heure": "15/12 18:10",
+        "heure": "16/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 11:30",
         "cinema": "Palace"
       },
       {
-        "heure": "15/12 21:15",
+        "heure": "18/12 13:00",
         "cinema": "Vendôme"
-      }
-    ]
-  },
-  {
-    "titre": "Demain je tombe amoureux",
-    "annee": 2026,
-    "duree_minutes": 0,
-    "realisateurs": [
-      "Martin Provost"
-    ],
-    "synopsis": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une élève l’interroge sur ses propres sentiments. Émile est-il toujours amoureux de sa femme ? Incapable de répondre, il découvre, une fois rentré chez lui, que sa femme l’a quitté. Se retrouvant seul tout l’été, le voilà contraint d’appliquer à lui-même ses propres préceptes. Deux rencontres et une retrouvaille vont alors bouleverser sa vie et l’aider à se réinventer.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/879cf8f6-fafe-40b8-a97b-888a8291732b.jpg",
-    "seances": [
+      },
       {
-        "heure": "15/12 18:10",
-        "cinema": "Le Stockel"
+        "heure": "19/12 12:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 16:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 16:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 16:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 16:15",
+        "cinema": "Palace"
       }
     ]
   },
@@ -323,18 +506,49 @@
     ]
   },
   {
-    "titre": "Dreams",
-    "annee": 2026,
-    "duree_minutes": 98,
+    "titre": "Desmetcolor II",
+    "annee": 1920,
+    "duree_minutes": 105,
     "realisateurs": [
-      "Michel Franco"
+      "Alfréd Deésy",
+      "Segundo de Chomón"
     ],
-    "synopsis": "Une puissante mondaine américaine et un danseur de ballet mexicain sans papiers entament une liaison dangereuse. Lorsqu'il traverse clandestinement la frontière entre les États-Unis et le Mexique, elle prend des mesures désespérées pour protéger leur avenir commun.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/64512d67-e400-4ed3-b52a-7b04b409491c.jpg",
+    "synopsis": "La seule copie nitrate subsistante d’*After Death* — un film relevant du cinéma fantastique primitif et une adaptation du *Fantôme de l’Opéra* — a été découverte dans les archives de la CINEMATEK. Compte tenu de la rareté des films muets hongrois parvenus jusqu’à nous, ainsi que de la notoriété du cinéaste et de l’actrice principale, cette œuvre d’une grande importance historique a récemment fait l’objet d’une restauration numérique par les Archives nationales du film de Hongrie. Cette présentation propose la toute première restauration, réalisée sur pellicule 35 mm par Noël Desmet. Elle est précédée de trois courts métrages, restaurés grâce au procédé « Desmetcolor ».",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1a0f5093-79c6-426a-a381-0170354cef57.png",
     "seances": [
       {
-        "heure": "15/12 20:00",
-        "cinema": "Cinema RITCS"
+        "heure": "22/12 18:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Dirty Dancing",
+    "annee": 1987,
+    "duree_minutes": 100,
+    "realisateurs": [],
+    "synopsis": "Eté 63, une ado coincée s’ennuie dans un club de vacances, jusqu’à sa rencontre avec un prof de danse, le très envoûtant Patrick Swayze. Des acteurs débutants, un budget riquiqui, un scénario classique... et contre toute attente un succès mondial et une B.O. culte",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/8c0cc285-7887-4e1a-8e72-b4730357819b.png",
+    "seances": [
+      {
+        "heure": "17/12 20:00",
+        "cinema": "Cineflagey"
+      }
+    ]
+  },
+  {
+    "titre": "Donnie Darko",
+    "annee": 2002,
+    "duree_minutes": 114,
+    "realisateurs": [
+      "Richard Kelly"
+    ],
+    "synopsis": "Après avoir échappé de peu à un étrange accident, un adolescent en difficulté est en proie aux visions d'un gros lapin qui le manipule pour commettre une série de crimes.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/772c52e0-a96a-43e4-8128-f60931141693.jpg",
+    "seances": [
+      {
+        "heure": "22/12 18:00",
+        "cinema": "Cineflagey"
       }
     ]
   },
@@ -349,38 +563,300 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
       {
-        "heure": "15/12 16:05",
+        "heure": "16/12 16:00",
         "cinema": "Palace"
       },
       {
-        "heure": "15/12 18:30",
+        "heure": "16/12 19:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "16/12 21:35",
         "cinema": "Vendôme"
       },
       {
-        "heure": "15/12 18:55",
+        "heure": "17/12 17:00",
         "cinema": "Palace"
+      },
+      {
+        "heure": "17/12 21:35",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 11:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 16:45",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 18:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 21:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 13:35",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 16:45",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "19/12 21:25",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 19:20",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 21:35",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 18:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 21:35",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 18:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 21:35",
+        "cinema": "Vendôme"
       }
     ]
   },
   {
     "titre": "Dune: Part Three",
-    "annee": 0,
-    "duree_minutes": 0,
-    "realisateurs": [],
+    "annee": 2026,
+    "duree_minutes": 150,
+    "realisateurs": [
+      "Denis Villeneuve"
+    ],
     "synopsis": "",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d2eaa71b-817b-4028-a27b-e7e09baf7a46.jpg",
+    "seances": [
+      {
+        "heure": "16/12 09:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "16/12 13:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "16/12 16:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "16/12 20:15",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "16/12 21:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "16/12 21:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "16/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "17/12 11:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "17/12 15:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "17/12 16:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "17/12 18:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "17/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "18/12 13:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "18/12 14:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 15:45",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "18/12 17:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "18/12 18:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "18/12 20:30",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "18/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "19/12 09:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "19/12 11:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 15:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "19/12 17:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "19/12 18:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "20/12 09:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "20/12 11:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 15:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "20/12 18:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 18:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "20/12 20:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "20/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "21/12 10:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 15:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "21/12 17:30",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "21/12 18:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "21/12 21:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "21/12 21:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 15:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 18:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 21:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "22/12 21:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 21:10",
+        "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "Ernest et Célestine en hiver",
+    "annee": null,
+    "duree_minutes": null,
+    "realisateurs": null,
+    "synopsis": null,
     "affiche_url": null,
     "seances": [
       {
-        "heure": "15/12 20:40",
+        "heure": "16/12 12:40",
         "cinema": "Aventure"
       },
       {
-        "heure": "15/12 20:40",
+        "heure": "20/12 14:40",
         "cinema": "Aventure"
       },
       {
-        "heure": "15/12 20:45",
-        "cinema": "Palace"
+        "heure": "21/12 10:30",
+        "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "Fini de rire ! L'humour politique au garde-à-vous ?",
+    "annee": null,
+    "duree_minutes": null,
+    "realisateurs": null,
+    "synopsis": null,
+    "affiche_url": null,
+    "seances": [
+      {
+        "heure": "16/12 20:30",
+        "cinema": "Cineflagey"
       }
     ]
   },
@@ -393,39 +869,23 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
     "seances": [
       {
-        "heure": "15/12 13:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "15/12 13:00",
+        "heure": "16/12 13:00",
         "cinema": "Vendôme"
       },
       {
-        "heure": "15/12 13:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "15/12 15:00",
+        "heure": "16/12 15:15",
         "cinema": "Palace"
       },
       {
-        "heure": "15/12 15:30",
+        "heure": "16/12 15:40",
         "cinema": "Vendôme"
       },
       {
-        "heure": "15/12 18:30",
+        "heure": "16/12 18:00",
         "cinema": "Galeries"
       },
       {
-        "heure": "15/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "15/12 18:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "15/12 21:05",
+        "heure": "16/12 18:05",
         "cinema": "Palace"
       },
       {
@@ -433,40 +893,238 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "16/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
         "heure": "17/12 15:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "17/12 15:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "17/12 15:35",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 18:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "17/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 20:30",
+        "cinema": "Palace"
       },
       {
         "heure": "17/12 21:00",
         "cinema": "Aventure"
       },
       {
+        "heure": "18/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 15:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 15:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 18:15",
+        "cinema": "Cineflagey"
+      },
+      {
         "heure": "18/12 18:20",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "18/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 20:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "18/12 21:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 12:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "19/12 13:00",
+        "cinema": "Vendôme"
       },
       {
         "heure": "19/12 13:20",
         "cinema": "Aventure"
       },
       {
+        "heure": "19/12 14:00",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "19/12 14:35",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 15:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 18:10",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "19/12 18:30",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "19/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 20:25",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 14:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 15:40",
+        "cinema": "Vendôme"
       },
       {
         "heure": "20/12 16:10",
         "cinema": "Aventure"
       },
       {
+        "heure": "20/12 16:50",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "20/12 18:20",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "20/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 20:25",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 14:00",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "21/12 15:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 15:40",
+        "cinema": "Vendôme"
       },
       {
         "heure": "21/12 16:10",
         "cinema": "Aventure"
       },
       {
+        "heure": "21/12 18:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "21/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 20:30",
+        "cinema": "Palace"
+      },
+      {
         "heure": "21/12 21:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 13:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 15:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 15:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 18:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "22/12 18:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 20:30",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "22/12 20:30",
+        "cinema": "Palace"
+      }
+    ]
+  },
+  {
+    "titre": "Flow",
+    "annee": 2025,
+    "duree_minutes": 84,
+    "realisateurs": [
+      "Gints Zilbalodis"
+    ],
+    "synopsis": "Un chat se réveille dans un univers envahi par l’eau où toute vie humaine semble avoir disparu. Il trouve refuge sur un bateau avec un groupe d’autres animaux. Mais s’entendre avec eux s’avère un défi encore plus grand que de surmonter sa peur de l'eau ! Tous devront désormais apprendre à surmonter leurs différences et à s’adapter au nouveau monde qui s’impose à eux.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/66f37d8b-de9e-4f8f-a651-51eab44ecf00.png",
+    "seances": [
+      {
+        "heure": "22/12 13:00",
+        "cinema": "Palace"
+      }
+    ]
+  },
+  {
+    "titre": "Gabin",
+    "annee": null,
+    "duree_minutes": null,
+    "realisateurs": null,
+    "synopsis": null,
+    "affiche_url": null,
+    "seances": [
+      {
+        "heure": "16/12 18:30",
+        "cinema": "Vendôme"
       }
     ]
   },
@@ -519,18 +1177,18 @@
     ]
   },
   {
-    "titre": "Hidden Figures",
-    "annee": 2016,
-    "duree_minutes": 127,
+    "titre": "Hunger Games: Sunrise on the Reaping",
+    "annee": 2026,
+    "duree_minutes": 159,
     "realisateurs": [
-      "Theodor Melfi"
+      "Francis Lawrence"
     ],
-    "synopsis": "Trois brillantes femmes afro-américaines de la NASA — Katherine Johnson (Taraji P. Henson), Dorothy Vaughan (Octavia Spencer) et Mary Jackson (Janelle Monáe) — sont les cerveaux derrière l’une des plus grandes opérations de l’Histoire : la mise en orbite de l’astronaute John Glenn (Glen Powell). Un accomplissement retentissant qui a redonné confiance à la nation, inversé le cours de la conquête spatiale et électrisé le monde entier.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5d44722d-f392-4c32-be1c-31294acbb514.jpg",
+    "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymitch Abernathy essaie de ne pas trop penser à ses chances. Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsque qu'il est appelé, tous ses rêves s'effondrent. Il est arraché à sa famille et à son amour, transporté au Capitole avec les trois autres tributs du District 12 : une jeune amie qui est presque une sœur pour lui, un parieur compulsif, et la fille la plus prétentieuse de la ville. Alors que les Jeux commencent, Haymitch comprend qu'il a été piégé pour échouer. Mais il est prêt à se battre... et faire en sorte que ce combat résonne bien au-delà de l'arène.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/855d6cef-7dfb-4a6f-ba3e-acc96e23eec5.jpg",
     "seances": [
       {
-        "heure": "15/12 18:00",
-        "cinema": "Palace"
+        "heure": "18/12 17:15",
+        "cinema": "Le Stockel"
       }
     ]
   },
@@ -591,6 +1249,26 @@
     ]
   },
   {
+    "titre": "L'incroyable Noël de Shaun le mouton",
+    "annee": 2023,
+    "duree_minutes": 52,
+    "realisateurs": [
+      "Steve Cox"
+    ],
+    "synopsis": "Un programme de 2 courts métrages :\nJoyeux Noël, Timmy ! (22 min)\nShaun le mouton, L’échappée de Noël (30 min)\n\nCette année, Noël devrait être parfait ! Sauf qu’avec Shaun et son troupeau d’amis rien ne se passe jamais comme prévu… Les joyeux préparatifs se transforment rapidement en une mission quasi impossible : entre les guirlandes tyroliennes, les paquets cadeaux surprises et les enfants pas vraiment sages, ça ne va pas être une mince affaire de réunir tout le monde autour du sapin. Prêts pour une course poursuite en traineau ? À vos marques, prêts, moutonnez !",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/82d4f379-602d-4cb5-b988-8b52d76cfba0.jpg",
+    "seances": [
+      {
+        "heure": "21/12 12:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "22/12 11:00",
+        "cinema": "Galeries"
+      }
+    ]
+  },
+  {
     "titre": "La Gradiva",
     "annee": 2026,
     "duree_minutes": 145,
@@ -601,7 +1279,39 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b784e532-f313-4e4b-ba00-a4dd7fea2c42.jpg",
     "seances": [
       {
-        "heure": "15/12 20:35",
+        "heure": "16/12 21:10",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "17/12 14:05",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "17/12 21:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 18:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 17:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 17:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 17:45",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "21/12 21:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 21:15",
         "cinema": "Palace"
       }
     ]
@@ -618,55 +1328,271 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/11b4ebb7-fa7a-4938-864c-bb0a4e7d2244.jpeg",
     "seances": [
       {
+        "heure": "16/12 09:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "16/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "16/12 14:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "16/12 16:15",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "16/12 17:30",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "16/12 18:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "16/12 19:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "16/12 20:30",
+        "cinema": "Palace"
+      },
+      {
         "heure": "16/12 21:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "17/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 13:20",
+        "cinema": "Galeries"
       },
       {
         "heure": "17/12 13:50",
         "cinema": "Aventure"
       },
       {
+        "heure": "17/12 16:15",
+        "cinema": "Vendôme"
+      },
+      {
         "heure": "17/12 18:20",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "17/12 19:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 20:15",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "17/12 20:55",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "17/12 21:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 14:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "18/12 15:00",
+        "cinema": "Palace"
       },
       {
         "heure": "18/12 15:30",
         "cinema": "Aventure"
       },
       {
+        "heure": "18/12 16:15",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 19:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 20:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "18/12 21:00",
+        "cinema": "Cineflagey"
+      },
+      {
         "heure": "18/12 21:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "18/12 21:10",
+        "cinema": "Palace"
       },
       {
         "heure": "19/12 10:00",
         "cinema": "Aventure"
       },
       {
+        "heure": "19/12 12:30",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "19/12 12:50",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "19/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 14:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 16:15",
+        "cinema": "Vendôme"
       },
       {
         "heure": "19/12 18:20",
         "cinema": "Aventure"
       },
       {
+        "heure": "19/12 19:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 20:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "19/12 21:00",
+        "cinema": "Palace"
+      },
+      {
         "heure": "20/12 10:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "20/12 12:40",
+        "cinema": "Galeries"
       },
       {
         "heure": "20/12 12:50",
         "cinema": "Aventure"
       },
       {
+        "heure": "20/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 14:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 16:15",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 19:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 19:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "20/12 20:30",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "20/12 21:00",
+        "cinema": "Palace"
+      },
+      {
         "heure": "20/12 21:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "21/12 10:20",
+        "cinema": "Galeries"
       },
       {
         "heure": "21/12 12:50",
         "cinema": "Aventure"
       },
       {
+        "heure": "21/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 14:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 16:15",
+        "cinema": "Vendôme"
+      },
+      {
         "heure": "21/12 18:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "21/12 19:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 20:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 20:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "22/12 12:20",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "22/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 14:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 15:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 16:15",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 19:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 20:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 20:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "22/12 21:10",
         "cinema": "Aventure"
       }
     ]
@@ -688,6 +1614,62 @@
     ]
   },
   {
+    "titre": "Le Chat Chapoté",
+    "annee": 2026,
+    "duree_minutes": 107,
+    "realisateurs": [
+      "Alessandro Carloni"
+    ],
+    "synopsis": "Découvrez le Chat Chapeauté comme vous ne l'avez jamais vu ! Dans la plus belle tradition du Dr Seuss, LE CHAT CHAPEAUTÉ débarque sur grand écran pour son tout premier long métrage d'animation. Une aventure inédite et spectaculaire, mais aussi malicieuse, féerique et… un rien chaotique ! Fidèle à lui-même, le Chat réjouit les enfants grâce à son humour irrésistible et à son tempérament joyeusement frondeur, en les entraînant – et nous avec ! – dans un périple fantastique au cœur d'un univers inconnu. Dans le film, notre héros s'embarque pour sa mission la plus délicate de sa carrière pour le compte de l'I.I.I.I (Institut Instituant l'Imagination et l'Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s'adapter à leur nouvelle vie depuis qu'ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu'il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/15f47ba7-54a9-4d11-9dd1-2cca8d121b90.jpg",
+    "seances": [
+      {
+        "heure": "20/12 15:20",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "22/12 11:30",
+        "cinema": "Le Stockel"
+      }
+    ]
+  },
+  {
+    "titre": "Le Corset (Iron Boy)",
+    "annee": 2026,
+    "duree_minutes": 89,
+    "realisateurs": [
+      "Louis Clichy"
+    ],
+    "synopsis": "Le Corset raconte l’enfance de Christophe, 11 ans, qui grandit dans une ferme de Beauce ; enfance marquée par les difficultés agricoles et l’autorité d’un père taiseux. Sujet à de constantes chutes à cause de sa scoliose, il est contraint de porter un corset orthopédique, véritable carcan qui entrave son corps autant que son quotidien. Entre incompréhension familiale et solitude, le jeune garçon développe un imaginaire puissant : s’il ne peut plus pencher, c’est le monde autour de lui qu’il fait basculer. À travers la musique, la découverte de l’orgue et sa rencontre avec Clara, Christophe apprivoise peu à peu sa différence et trouve un nouvel élan.  \n\nPorté par une animation traditionnelle à l’aquarelle et à l’encre de Chine, le film mêle poésie, réalisme et émotion dans un récit intime et universel, ponctué de pointes d’humour délicates et inattendues. Le film est un classique instantané qui épate par l’intelligence de sa narration, la finesse de ses personnages et son visuel d’une beauté rare.   ",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
+    "seances": [
+      {
+        "heure": "16/12 11:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 11:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 13:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 11:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 14:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "22/12 13:45",
+        "cinema": "Palace"
+      }
+    ]
+  },
+  {
     "titre": "Le Faux Soir",
     "annee": 2026,
     "duree_minutes": 134,
@@ -698,84 +1680,256 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
       {
-        "heure": "15/12 11:30",
+        "heure": "16/12 13:45",
         "cinema": "Palace"
       },
       {
-        "heure": "15/12 13:10",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "15/12 13:50",
+        "heure": "16/12 15:15",
         "cinema": "Galeries"
       },
       {
-        "heure": "15/12 15:30",
+        "heure": "16/12 17:25",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "16/12 18:15",
         "cinema": "Palace"
-      },
-      {
-        "heure": "15/12 15:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "15/12 15:55",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "15/12 18:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "15/12 18:20",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "15/12 18:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "15/12 20:50",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "15/12 21:05",
-        "cinema": "Vendôme"
       },
       {
         "heure": "16/12 18:30",
         "cinema": "Aventure"
       },
       {
+        "heure": "17/12 15:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "17/12 16:15",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "17/12 18:15",
+        "cinema": "Palace"
+      },
+      {
         "heure": "17/12 18:30",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "17/12 21:10",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "18/12 11:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 18:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "18/12 18:00",
+        "cinema": "Palace"
       },
       {
         "heure": "18/12 18:50",
         "cinema": "Aventure"
       },
       {
+        "heure": "19/12 10:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 15:00",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "19/12 16:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "19/12 18:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 18:35",
+        "cinema": "Cineflagey"
       },
       {
         "heure": "19/12 21:10",
         "cinema": "Aventure"
       },
       {
+        "heure": "20/12 10:45",
+        "cinema": "Palace"
+      },
+      {
         "heure": "20/12 13:50",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "20/12 15:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "20/12 18:15",
+        "cinema": "Palace"
       },
       {
         "heure": "20/12 18:50",
         "cinema": "Aventure"
       },
       {
+        "heure": "20/12 20:45",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "21/12 13:30",
+        "cinema": "Palace"
+      },
+      {
         "heure": "21/12 13:40",
         "cinema": "Aventure"
       },
       {
+        "heure": "21/12 18:10",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "21/12 18:15",
+        "cinema": "Palace"
+      },
+      {
         "heure": "21/12 18:50",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 13:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 13:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "22/12 16:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 18:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 18:50",
+        "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "Le Mystère Lucy Lost",
+    "annee": 2024,
+    "duree_minutes": 90,
+    "realisateurs": [
+      "Olivier Clert"
+    ],
+    "synopsis": "Lucy se sent comme étrangère parmi les siens. Ses dons extraordinaires et son étrange chevelure blanche suscitent la méfiance et l’hostilité des gens du village. Aidée de Milly, petite fille qu'elle seule peut voir, Lucy embarque dans une grande aventure pour percer le secret de ses mystérieux pouvoirs. Adapté du roman « Listen to the Moon » de l’auteur à succès britannique Michael Morpurgo.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/07c9af04-e663-4178-8c9a-351c619cf949.jpg",
+    "seances": [
+      {
+        "heure": "21/12 13:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 13:45",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 14:00",
+        "cinema": "Cineflagey"
+      }
+    ]
+  },
+  {
+    "titre": "Le Noël d'Ernest et Céléstine",
+    "annee": 0,
+    "duree_minutes": 71,
+    "realisateurs": [
+      "Aurélie Rapahel"
+    ],
+    "synopsis": "À l’approche des fêtes et au cœur de l’hiver, Ernest et Célestine nous entraînent dans une série d’aventures tendres, drôles et poétiques. Entre paysages enneigés, préparatifs de Noël, rencontres inattendues et moments de partage, les deux inséparables amis découvrent que la magie de cette saison se cache souvent dans les petites choses du quotidien. Au fil de six histoires pleines de douceur, ils célèbrent l’amitié, la solidarité et l’émerveillement.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
+    "seances": [
+      {
+        "heure": "16/12 13:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "16/12 13:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 11:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 14:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 10:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "19/12 10:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 14:00",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "19/12 15:35",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 10:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 11:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "20/12 14:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 10:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "21/12 10:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 14:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 10:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 12:20",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "22/12 14:00",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "22/12 15:45",
+        "cinema": "Vendôme"
       }
     ]
   },
@@ -790,6 +1944,67 @@
       {
         "heure": "21/12 20:30",
         "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Le lieu se précise ",
+    "annee": null,
+    "duree_minutes": null,
+    "realisateurs": null,
+    "synopsis": null,
+    "affiche_url": null,
+    "seances": [
+      {
+        "heure": "16/12 19:00",
+        "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "Lili",
+    "annee": 1953,
+    "duree_minutes": 81,
+    "realisateurs": [
+      "Charles Walters"
+    ],
+    "synopsis": "Les membres d’une troupe de cirque « adoptent » Lili Daurier lorsqu’elle se retrouve bloquée dans une ville inconnue. Le magicien qui lui vient en aide le premier a déjà des engagements amoureux et la considère comme une fillette. Vers qui peut-elle se tourner sinon vers les marionnettes, leur chantant ses peines en oubliant la présence des marionnettistes ? Une foule se rassemble autour de Lili lorsqu’elle se met à chanter. Le cirque tient son nouveau numéro. Elle a désormais un travail. Obtiendra-t-elle ce que son cœur désire tant ?",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a0e91b19-09f8-416d-a827-e775dde1582b.jpg",
+    "seances": [
+      {
+        "heure": "17/12 18:30",
+        "cinema": "Palace"
+      }
+    ]
+  },
+  {
+    "titre": "Little Amélie (Amélie et la métaphysique des tubes)",
+    "annee": 2025,
+    "duree_minutes": 75,
+    "realisateurs": [
+      "Liane-Cho Han Jin Kuang",
+      "Mailys Vallade"
+    ],
+    "synopsis": "Amélie, une enfant belge vivant au Japon, explore la vie avec son compagnon Nishio-san. Son troisième anniversaire devient un tournant, marquant le début d'événements bouleversants qui façonnent sa compréhension du monde.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/090bb46d-b385-42ad-995f-2a7197aeb1ea.jpg",
+    "seances": [
+      {
+        "heure": "16/12 15:00",
+        "cinema": "Galeries"
+      }
+    ]
+  },
+  {
+    "titre": "Little Odessa",
+    "annee": null,
+    "duree_minutes": null,
+    "realisateurs": null,
+    "synopsis": null,
+    "affiche_url": null,
+    "seances": [
+      {
+        "heure": "21/12 21:15",
+        "cinema": "Cineflagey"
       }
     ]
   },
@@ -820,7 +2035,35 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c04c6292-ee59-422a-819b-d13042562735.jpg",
     "seances": [
       {
-        "heure": "15/12 16:30",
+        "heure": "16/12 21:20",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "17/12 13:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "17/12 19:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 20:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 19:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 21:20",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 18:50",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 18:50",
         "cinema": "Palace"
       }
     ]
@@ -856,11 +2099,51 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
       {
-        "heure": "15/12 13:25",
+        "heure": "16/12 12:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "16/12 15:05",
         "cinema": "Vendôme"
       },
       {
-        "heure": "15/12 18:40",
+        "heure": "17/12 15:45",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 15:45",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 21:15",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 16:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 17:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 17:20",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 11:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 17:20",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 11:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 17:10",
         "cinema": "Vendôme"
       }
     ]
@@ -882,50 +2165,17 @@
     ]
   },
   {
-    "titre": "Naza",
+    "titre": "Métisses, 5 femmes contre un crime d'état",
     "annee": 2026,
-    "duree_minutes": 80,
+    "duree_minutes": 86,
     "realisateurs": [
-      "Yuval Abraham",
-      "Rachel Szor"
+      "Quentin Noirfalisse & Jean-Charles Mbotti Malolo"
     ],
-    "synopsis": "",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2e6dc032-1848-491e-bb91-bb0e473e27fc.jpg",
+    "synopsis": "Léa, Noëlle, Monique, Simone et Marie-José sont nées au Congo, d’une mère noire et d’un père blanc. Alors qu’elles avaient entre 2 et 5 ans, elles ont été enlevées à leur maman par l'État colonial belge, dans le cadre d’une politique systématique de ségrégation raciale. Ce documentaire raconte, en animation, leurs souvenirs d’enfance et leur trauma et relate, en prises de vues réelles, le procès qu’elles ont intenté à la Belgique pour crime contre l’humanité.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/02ebe830-b551-43cf-8737-e358c0c7c906.jpg",
     "seances": [
       {
-        "heure": "15/12 11:40",
-        "cinema": "Palace"
-      }
-    ]
-  },
-  {
-    "titre": "Nine",
-    "annee": 2009,
-    "duree_minutes": 118,
-    "realisateurs": [
-      "Rob Marshall"
-    ],
-    "synopsis": "Guido Contini, un réalisateur arrogant et égocentrique, peine à trouver un sens, un objectif et un scénario pour son nouveau projet cinématographique. À une semaine seulement du début du tournage, il cherche désespérément des réponses et de l’inspiration auprès de son épouse, de sa maîtresse, de sa muse et de sa mère.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e2c4a7b4-4cfb-4332-8964-e6d7ed9b6730.jpg",
-    "seances": [
-      {
-        "heure": "15/12 20:00",
-        "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "No Good Men",
-    "annee": 2026,
-    "duree_minutes": 103,
-    "realisateurs": [
-      "Shahrbanoo Sadat"
-    ],
-    "synopsis": "Kaboul, 2021, veille du retour au pouvoir des Talibans. Seule femme cameraman au sein de la principale chaîne de télévision, Naru se désole du comportement des hommes dans son pays. Du jour au lendemain, elle se retrouve à accompagner Qodrat, journaliste star de la rédaction. Tandis qu’ils sillonnent la capitale qui vit ses derniers moments de liberté, Naru commence à remettre en question ses certitudes : et s'il existait finalement un homme bien ?",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/83a2ce11-4e63-49e8-8dbe-7e9b2787c897.jpg",
-    "seances": [
-      {
-        "heure": "15/12 13:20",
+        "heure": "17/12 18:30",
         "cinema": "Vendôme"
       }
     ]
@@ -941,7 +2191,7 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1797ce23-4fb0-4be2-adab-bf62e36a72d7.jpg",
     "seances": [
       {
-        "heure": "15/12 11:30",
+        "heure": "19/12 13:00",
         "cinema": "Palace"
       }
     ]
@@ -957,19 +2207,31 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dca65ba0-edd2-4ef2-b16b-8ed1d8fed667.jpg",
     "seances": [
       {
-        "heure": "15/12 14:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "15/12 16:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "15/12 16:15",
+        "heure": "16/12 16:00",
         "cinema": "Vendôme"
       },
       {
-        "heure": "15/12 21:35",
+        "heure": "17/12 13:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 18:50",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "20/12 10:15",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "20/12 21:15",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 19:05",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "21/12 21:15",
         "cinema": "Vendôme"
       }
     ]
@@ -1008,6 +2270,22 @@
     ]
   },
   {
+    "titre": "Queen at Sea",
+    "annee": 2026,
+    "duree_minutes": 121,
+    "realisateurs": [
+      "Lance Hammer"
+    ],
+    "synopsis": "Amanda et son beau-père, Martin, sont confrontés à un dilemme moral qui les divise. Atteinte d’une démence avancée, Leslie, la mère d’Amanda, a-t-elle perdu la capacité de prendre des décisions cruciales dans son propre intérêt ? Et si tel est le cas, à qui revient-il – au conjoint, à un enfant, à une institution – de trancher cette question ? Face à ces choix, les personnages révéleront toute leur humanité.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/476788b9-0710-4ddf-bde2-8d6fedf364c8.jpg",
+    "seances": [
+      {
+        "heure": "18/12 20:30",
+        "cinema": "Palace"
+      }
+    ]
+  },
+  {
     "titre": "Ratatouille",
     "annee": 2007,
     "duree_minutes": 111,
@@ -1025,6 +2303,26 @@
       {
         "heure": "20/12 15:15",
         "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Res Nullius",
+    "annee": 2026,
+    "duree_minutes": 67,
+    "realisateurs": [
+      "Thomas Jean"
+    ],
+    "synopsis": "Res Nullius explore la cohabitation entre humains et faune sauvage au cœur de Bruxelles et interroge notre manière d’habiter la ville. En suivant la trace d’un sanglier aperçu dans un parc, le film révèle une réalité souvent invisible, la ville est un écosystème vivant, traversé par des enjeux de biodiversité, d’aménagement du territoire et de justice sociale. À travers les regards d’acteurs de terrain, il propose une réflexion engagée et politique sur le développement urbain et son impact sur le Vivant.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d38e0cb9-0872-4e14-a49a-917752ed054b.jpeg",
+    "seances": [
+      {
+        "heure": "21/12 12:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 12:20",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -1071,7 +2369,7 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/fa7795b4-9436-483b-a8db-338e3dfd59d6.jpg",
     "seances": [
       {
-        "heure": "15/12 19:00",
+        "heure": "22/12 19:00",
         "cinema": "Galeries"
       }
     ]
@@ -1109,17 +2407,17 @@
     ]
   },
   {
-    "titre": "Some Like It Hot",
-    "annee": 1959,
-    "duree_minutes": 121,
+    "titre": "Soljaris",
+    "annee": 1972,
+    "duree_minutes": 166,
     "realisateurs": [
-      "Billy Wilder"
+      "Andrej Tarkovskij"
     ],
-    "synopsis": "Après que deux musiciens masculins ont été témoins d'une attaque de la mafia, ils fuient l'État à bord d'un groupe entièrement féminin déguisé en femme, mais d'autres complications surviennent.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/4653a982-3faa-4d8b-ab5e-f04cf006a7ae.jpg",
+    "synopsis": "Envoyé sur une station spatiale en orbite autour de l’océan vivant de Solaris, un psychologue découvre l’équipage plongé dans la folie. Il se retrouve bientôt confronté à la matérialisation de ses propres souvenirs coupables sous les traits de sa défunte épouse. Andreï Tarkovski signe une œuvre de science-fiction métaphysique d’une beauté hypnotique. Conçu en réponse à 2001, l’Odyssée de l’espace, ce poème philosophique explore la mémoire, le deuil et les limites de la conscience humaine.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9e521084-831d-496f-a1d3-a592199e87a5.jpg",
     "seances": [
       {
-        "heure": "15/12 19:00",
+        "heure": "22/12 21:00",
         "cinema": "Cinematek"
       }
     ]
@@ -1135,7 +2433,31 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
     "seances": [
       {
-        "heure": "15/12 13:00",
+        "heure": "18/12 13:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 13:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "19/12 20:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 13:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 13:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 10:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "22/12 20:00",
         "cinema": "Vendôme"
       }
     ]
@@ -1152,6 +2474,46 @@
     "seances": [
       {
         "heure": "19/12 17:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Talking to Men Who Have Sex",
+    "annee": 2026,
+    "duree_minutes": 87,
+    "realisateurs": [
+      "Marie Mc Court"
+    ],
+    "synopsis": "Dans l’intimité de leurs chambres, une réalisatrice écoute des hommes de sa génération lui parler de sexe. À mesure qu’ils se racontent, elle cherche à saisir comment la violence peut s’immiscer dans nos sexualités, souvent sans même qu’on s’en aperçoive.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6ea964e2-d42e-41df-94ea-9a7ac219c54e.png",
+    "seances": [
+      {
+        "heure": "16/12 12:45",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "17/12 13:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "20/12 12:15",
+        "cinema": "Palace"
+      }
+    ]
+  },
+  {
+    "titre": "The Gay Divorcee",
+    "annee": 1934,
+    "duree_minutes": 104,
+    "realisateurs": [
+      "Mark Sandrich"
+    ],
+    "synopsis": "La première fois que le danseur de claquettes la rencontre, il lui déchire sa robe, mais il sait aussitôt qu’il veut la revoir. Les choses seraient bien plus simples s’il savait que son ami, l’avocat, s’occupe de son divorce.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9c908741-4849-4680-be3d-c02b593f7e98.jpg",
+    "seances": [
+      {
+        "heure": "22/12 20:00",
         "cinema": "Cinematek"
       }
     ]
@@ -1187,14 +2549,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
       {
-        "heure": "15/12 13:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "15/12 19:40",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "16/12 12:20",
         "cinema": "Aventure"
       },
@@ -1204,6 +2558,10 @@
       },
       {
         "heure": "19/12 14:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 12:30",
         "cinema": "Aventure"
       }
     ]
@@ -1235,12 +2593,63 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/639eb428-750f-441d-b4a4-0908391bc4fc.jpg",
     "seances": [
       {
-        "heure": "15/12 18:00",
-        "cinema": "Cinematek"
-      },
-      {
         "heure": "20/12 20:00",
         "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "The Wizard of Oz + Gravity Is Tops",
+    "annee": 1939,
+    "duree_minutes": 112,
+    "realisateurs": [
+      "Victor Fleming",
+      "King Vidor",
+      "Ken Jacobs"
+    ],
+    "synopsis": " Un grand classique du cinéma en famille, avec Judy Garland dans le rôle de la jeune Dorothy qui suit la route des briques jaunes, flanquée de ses compagnons d’infortune, en quête du Tout-Puissant Magicien. Ken Jacobs imagine ce qui se cache au-delà de la surface de cette merveille en Technicolor : « Alors même que nos cœurs fondent, nous devons nous efforcer de comprendre comment et dans quel but ce film a été conçu pour attirer un public issu de la Grande Dépression, au moment où se profilait la Seconde Guerre mondiale. » ",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dba5dd2d-24e9-4772-bfdc-f8425136c2e5.jpg",
+    "seances": [
+      {
+        "heure": "22/12 19:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Tokyo Godfathers",
+    "annee": 2003,
+    "duree_minutes": 93,
+    "realisateurs": [
+      "Satoshi Kon",
+      "Shôgo Furuya"
+    ],
+    "synopsis": "La veille de Noël, trois sans-abri vivant dans les rues de Tokyo découvrent un nouveau-né dans les ordures et partent à la recherche de ses parents.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a74a4ac3-ff8c-4d69-84f4-561287400100.jpg",
+    "seances": [
+      {
+        "heure": "20/12 18:30",
+        "cinema": "Galeries"
+      }
+    ]
+  },
+  {
+    "titre": "Un \"Soir\" de joie",
+    "annee": 1955,
+    "duree_minutes": 112,
+    "realisateurs": [
+      "Gaston Schoukens"
+    ],
+    "synopsis": "Autour de l'histoire vraie du « Faux Soir », une reconstitution frondeuse de l'occupation, avec résistants et humour anti-cafard, par quelques-uns des meilleurs comédiens belges d'alors. ",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dfa4ba1a-f170-4723-862b-904cc603020a.jpg",
+    "seances": [
+      {
+        "heure": "20/12 20:00",
+        "cinema": "Nova"
+      },
+      {
+        "heure": "21/12 16:45",
+        "cinema": "Cineflagey"
       }
     ]
   },
@@ -1253,40 +2662,92 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
       {
-        "heure": "15/12 11:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "15/12 13:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "15/12 16:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "15/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "15/12 20:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "15/12 21:30",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "16/12 14:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "16/12 19:45",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 13:10",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "17/12 21:25",
+        "cinema": "Vendôme"
       },
       {
         "heure": "18/12 14:00",
         "cinema": "Aventure"
       },
       {
+        "heure": "18/12 15:35",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "18/12 16:00",
+        "cinema": "Cineflagey"
+      },
+      {
+        "heure": "18/12 19:00",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "18/12 21:25",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 16:10",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "19/12 21:30",
+        "cinema": "Vendôme"
+      },
+      {
         "heure": "20/12 11:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "20/12 16:10",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 20:15",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 16:10",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 18:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "21/12 20:15",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "21/12 20:30",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "22/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "22/12 21:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 21:30",
+        "cinema": "Vendôme"
       }
     ]
   },
@@ -1301,36 +2762,90 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
       {
-        "heure": "15/12 16:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "15/12 16:30",
-        "cinema": "Galeries"
+        "heure": "16/12 16:30",
+        "cinema": "Palace"
       },
       {
         "heure": "16/12 21:20",
         "cinema": "Aventure"
       },
       {
+        "heure": "17/12 12:30",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "17/12 21:30",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "18/12 11:35",
+        "cinema": "Le Stockel"
       },
       {
         "heure": "18/12 21:20",
         "cinema": "Aventure"
       },
       {
+        "heure": "19/12 15:40",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "19/12 15:45",
+        "cinema": "Palace"
+      },
+      {
         "heure": "19/12 21:20",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "20/12 12:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "20/12 15:45",
+        "cinema": "Palace"
       },
       {
         "heure": "20/12 21:20",
         "cinema": "Aventure"
       },
       {
+        "heure": "21/12 12:30",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "21/12 15:40",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "21/12 15:45",
+        "cinema": "Palace"
+      },
+      {
         "heure": "21/12 21:20",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "22/12 15:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "22/12 15:45",
+        "cinema": "Palace"
+      }
+    ]
+  },
+  {
+    "titre": "You Can See Everything",
+    "annee": 2026,
+    "duree_minutes": 174,
+    "realisateurs": [],
+    "synopsis": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/39ddceef-1ccb-4486-ab27-bbe0bb022d2c.jpg",
+    "seances": [
+      {
+        "heure": "16/12 12:45",
+        "cinema": "Galeries"
       }
     ]
   },

@@ -10,18 +10,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e6c7d843-f865-40cc-a8a9-b48b57f4b1df.jpg",
     "seances": [
       {
-        "heure": "17/12 17:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 21:35",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "19/12 10:15",
-        "cinema": "Galeries"
-      },
-      {
         "heure": "19/12 21:35",
         "cinema": "Vendôme"
       },
@@ -143,10 +131,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/f2f91907-b1cc-49da-8810-05724ed50f5b.jpg",
     "seances": [
       {
-        "heure": "18/12 14:15",
-        "cinema": "Le Stockel"
-      },
-      {
         "heure": "20/12 10:30",
         "cinema": "Le Stockel"
       }
@@ -163,10 +147,6 @@
     "synopsis": "Dans \"Avengers: Doomsday\", des héros emblématiques issus de trois univers distincts sont entraînés dans une confrontation inévitable et mortelle, face à une menace existentielle sans précédent, plus redoutable que tout ce qu’ils ont connu jusqu’à présent.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a9d3a2e4-9f32-49c7-8f9a-702e138ef0f0.jpg",
     "seances": [
-      {
-        "heure": "17/12 17:15",
-        "cinema": "Le Stockel"
-      },
       {
         "heure": "19/12 20:30",
         "cinema": "Le Stockel"
@@ -281,18 +261,6 @@
     "affiche_url": null,
     "seances": [
       {
-        "heure": "17/12 14:15",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "17/12 16:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "18/12 16:10",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "19/12 16:10",
         "cinema": "Aventure"
       },
@@ -337,30 +305,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
       {
-        "heure": "17/12 16:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "17/12 21:10",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "17/12 21:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 11:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 15:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "18/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "19/12 21:10",
         "cinema": "Galeries"
       },
@@ -399,20 +343,6 @@
     ]
   },
   {
-    "titre": "Cold War",
-    "annee": null,
-    "duree_minutes": null,
-    "realisateurs": null,
-    "synopsis": null,
-    "affiche_url": null,
-    "seances": [
-      {
-        "heure": "17/12 19:00",
-        "cinema": "Galeries"
-      }
-    ]
-  },
-  {
     "titre": "Coward",
     "annee": 2026,
     "duree_minutes": 125,
@@ -422,10 +352,6 @@
     "synopsis": "Pierre, un jeune soldat belge, souhaite faire ses preuves sur le champ de bataille durant la Première Guerre mondiale. À l’arrière du front, il rencontre Francis, chargé de trouver un moyen de remonter le moral des troupes.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d91b4dee-6c83-4dce-8e8d-fcd9cbb45ce8.jpg",
     "seances": [
-      {
-        "heure": "18/12 13:00",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "19/12 12:00",
         "cinema": "Palace"
@@ -449,23 +375,6 @@
     ]
   },
   {
-    "titre": "Desmetcolor I",
-    "annee": 1921,
-    "duree_minutes": 68,
-    "realisateurs": [
-      "Ernest Genval",
-      "Oscar Micheaux"
-    ],
-    "synopsis": "Tourné entièrement à Fort Lee, dans le New Jersey, en 1920, 'Symbol of the Unconquered' est une œuvre de jeunesse du pionnier du cinéma afro-américain Oscar Micheaux. Conçu à l’origine avec et pour la communauté afro-américaine, ce film remarquable aborde des thématiques telles que le « passing » (le fait de se faire passer pour blanc) et le racisme. Il sera précédé de deux films de l’époque coloniale, dont l’un est l’œuvre du pionnier belge du cinéma Ernest Genval.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/bcd402c7-83e9-4d15-a9bf-30976f44d7b6.jpg",
-    "seances": [
-      {
-        "heure": "17/12 18:00",
-        "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
     "titre": "Desmetcolor II",
     "annee": 1920,
     "duree_minutes": 105,
@@ -479,20 +388,10 @@
       {
         "heure": "22/12 18:00",
         "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "Dirty Dancing",
-    "annee": 1987,
-    "duree_minutes": 100,
-    "realisateurs": [],
-    "synopsis": "Eté 63, une ado coincée s’ennuie dans un club de vacances, jusqu’à sa rencontre avec un prof de danse, le très envoûtant Patrick Swayze. Des acteurs débutants, un budget riquiqui, un scénario classique... et contre toute attente un succès mondial et une B.O. culte",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/8c0cc285-7887-4e1a-8e72-b4730357819b.png",
-    "seances": [
+      },
       {
-        "heure": "17/12 21:00",
-        "cinema": "Cineflagey"
+        "heure": "25/12 18:00",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -522,30 +421,6 @@
     "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
-      {
-        "heure": "17/12 17:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "17/12 21:35",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 11:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 16:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 18:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 21:30",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "19/12 13:35",
         "cinema": "Vendôme"
@@ -594,58 +469,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d2eaa71b-817b-4028-a27b-e7e09baf7a46.jpg",
     "seances": [
-      {
-        "heure": "17/12 15:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "17/12 16:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "17/12 18:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "17/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "18/12 13:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "18/12 14:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 15:45",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "18/12 17:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "18/12 18:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "18/12 20:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "18/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "19/12 09:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "19/12 11:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "19/12 15:40",
         "cinema": "Aventure"
@@ -766,70 +589,6 @@
     "synopsis": "La famille de Gheorghius, roumano-norvégienne, profondément religieuse et conservatrice, s'installe dans un village au bout d'un fjord en Norvège. Bien que le couple élève ses cinq enfants selon les principes et les valeurs de la Bible, il tisse des liens étroits avec ses nouveaux voisins. Mais lorsqu’un jour Elia, l’aînée des enfants Gheorghiu, se présente à l’école couverte de bleus, l’alerte est donnée et la communauté villageoise se retourne complètement contre le mode d’éducation traditionnel des parents…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
     "seances": [
-      {
-        "heure": "17/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "17/12 15:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "17/12 15:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "17/12 15:35",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "17/12 18:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "17/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "17/12 20:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "17/12 21:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "18/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 15:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 15:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 18:15",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "18/12 18:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "18/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 20:45",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "18/12 21:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "19/12 12:00",
         "cinema": "Galeries"
@@ -985,70 +744,6 @@
     ]
   },
   {
-    "titre": "Ghetto Children",
-    "annee": 2024,
-    "duree_minutes": 103,
-    "realisateurs": [
-      "Zac Manuel "
-    ],
-    "synopsis": "Dans les années 1990 et au début des années 2000, La Nouvelle-Orléans était l’épicentre du rap du Sud, grâce à des artistes influents tels que Juvenile, B.G. et Soulja Slim. Si Juvenile mène toujours une carrière florissante, les deux autres ont connu des destins tragiques : Soulja Slim a été assassiné en 2003, alors même que sa carrière prenait son envol, tandis que B.G. a été condamné à 14 ans de prison fédérale en 2012. Leurs fils — Young Juve, T.Y. et Lil' Soulja Slim — se sont rencontrés à l’adolescence et, inspirés par l’héritage qu’ils ont en commun, ont formé le groupe Ghetto Children, baptisé ainsi en référence à un morceau de Juvenile. Ce documentaire dresse un portrait intime du passage de l’enfance à l’âge adulte chez ces jeunes hommes noirs, façonnés par l’héritage de leurs pères. Le film explore la manière dont ils cherchent à se forger leur propre identité dans l’industrie musicale, tout en composant avec le poids des attentes générationnelles, les familles qu’ils fondent et la culture qui les entoure.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3ccf12ce-d67f-45da-93c0-f9889b82b9b6.png",
-    "seances": [
-      {
-        "heure": "18/12 21:00",
-        "cinema": "Nova"
-      }
-    ]
-  },
-  {
-    "titre": "Guilty by Suspicion",
-    "annee": 1991,
-    "duree_minutes": 105,
-    "realisateurs": [
-      "Irwin Winkler"
-    ],
-    "synopsis": "Hollywood 1951. Le metteur en scène David Merrill se retrouve inscrit sur la fameuse Liste Noire, qui désignait les gens soupçonnés d'être membres du Parti Communiste. Il refuse alors de baser sa défense sur d'éventuelles dénonciations.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/4621ade7-fde5-4530-afc0-22e765c81410.jpg",
-    "seances": [
-      {
-        "heure": "18/12 18:00",
-        "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "Hell in the Pacific",
-    "annee": 1968,
-    "duree_minutes": 103,
-    "realisateurs": [
-      "John Boorman"
-    ],
-    "synopsis": "Pendant la Seconde Guerre mondiale, un pilote américain et un capitaine de la marine japonaise sont abandonnés sur une petite île inhabitée de l'océan Pacifique. Là, ils doivent cesser leur hostilité et coopérer s'ils veulent survivre, mais y parviendront-ils ?",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dc6f9051-3f2b-48e1-89cc-b91f77994bb4.jpeg",
-    "seances": [
-      {
-        "heure": "18/12 20:00",
-        "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "Hunger Games: Sunrise on the Reaping",
-    "annee": 2026,
-    "duree_minutes": 159,
-    "realisateurs": [
-      "Francis Lawrence"
-    ],
-    "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymitch Abernathy essaie de ne pas trop penser à ses chances. Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsque qu'il est appelé, tous ses rêves s'effondrent. Il est arraché à sa famille et à son amour, transporté au Capitole avec les trois autres tributs du District 12 : une jeune amie qui est presque une sœur pour lui, un parieur compulsif, et la fille la plus prétentieuse de la ville. Alors que les Jeux commencent, Haymitch comprend qu'il a été piégé pour échouer. Mais il est prêt à se battre... et faire en sorte que ce combat résonne bien au-delà de l'arène.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/855d6cef-7dfb-4a6f-ba3e-acc96e23eec5.jpg",
-    "seances": [
-      {
-        "heure": "18/12 17:15",
-        "cinema": "Le Stockel"
-      }
-    ]
-  },
-  {
     "titre": "Identificazione di una donna (Identification of a Woman)",
     "annee": 1982,
     "duree_minutes": 128,
@@ -1058,10 +753,6 @@
     "synopsis": "Un réalisateur à la recherche, à travers deux femmes, de la figure centrale de son prochain film. Des variations raffinées d'Antonioni sur le désir, les corps et la séparation.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/f7a52904-216f-4c97-b74c-8f8aec77c71a.jpg",
     "seances": [
-      {
-        "heure": "17/12 15:00",
-        "cinema": "Cinematek"
-      },
       {
         "heure": "20/12 19:00",
         "cinema": "Cinematek"
@@ -1131,18 +822,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b784e532-f313-4e4b-ba00-a4dd7fea2c42.jpg",
     "seances": [
       {
-        "heure": "17/12 14:05",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "17/12 21:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 18:15",
-        "cinema": "Palace"
-      },
-      {
         "heure": "19/12 17:30",
         "cinema": "Palace"
       },
@@ -1175,86 +854,6 @@
     "synopsis": "Espagne, 1932, 1937, 2017. À trois époques différentes, trois hommes vivent leur homosexualité dans une société qui ne leur laisse pas toujours la même liberté. Leurs histoires se répondent à travers le temps, liées par la douleur, le désir et la mémoire. Inspiré d’une œuvre inachevée de Federico García Lorca, le film en prolonge l’univers dans une fresque queer, romanesque et poétique où les époques se confondent et les amours que l’Histoire a voulu effacer continuent de résonner. Un film incontournable de Los Javis, figures majeures du cinéma queer espagnol contemporain.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/11b4ebb7-fa7a-4938-864c-bb0a4e7d2244.jpeg",
     "seances": [
-      {
-        "heure": "17/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "17/12 13:20",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "17/12 13:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "17/12 16:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "17/12 18:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "17/12 19:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "17/12 20:15",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "17/12 20:55",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "17/12 21:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 14:50",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "18/12 15:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 15:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "18/12 16:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 19:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 20:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "18/12 21:00",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "18/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "18/12 21:10",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "19/12 10:00",
-        "cinema": "Aventure"
-      },
       {
         "heure": "19/12 12:30",
         "cinema": "Galeries"
@@ -1414,22 +1013,6 @@
     ]
   },
   {
-    "titre": "Le Boucher",
-    "annee": 1970,
-    "duree_minutes": 93,
-    "realisateurs": [
-      "Claude Chabrol"
-    ],
-    "synopsis": "Un émouvant portrait de tueur mal dégrossi, dans un village près de Cro-Magnon. Pulsions de mort et angoisses primitives, pour l'un des rôles majeurs de Jean Yanne. ",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/be7d0f8f-34de-4342-89d2-1a126a6cda5f.jpg",
-    "seances": [
-      {
-        "heure": "17/12 19:00",
-        "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
     "titre": "Le Chat Chapoté",
     "annee": 2026,
     "duree_minutes": 107,
@@ -1460,10 +1043,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
     "seances": [
       {
-        "heure": "19/12 11:00",
-        "cinema": "Palace"
-      },
-      {
         "heure": "20/12 13:45",
         "cinema": "Palace"
       },
@@ -1491,46 +1070,6 @@
     "synopsis": "1943. Les Nazis occupent la Belgique et confisquent le quotidien national Le Soir à ses propriétaires pour en faire leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir. Le même papier, le même titre, le même format, mais truffé d'articles ridiculisant l'occupant ? Ceci est la folle aventure et l'histoire vraie du faux numéro d’un vrai journal…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
-      {
-        "heure": "17/12 15:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "17/12 16:15",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "17/12 18:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "17/12 18:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "17/12 21:10",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "18/12 11:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 18:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "18/12 18:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 18:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "19/12 10:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "19/12 15:00",
         "cinema": "Galeries"
@@ -1652,18 +1191,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
       {
-        "heure": "18/12 14:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "19/12 10:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "19/12 10:30",
-        "cinema": "Palace"
-      },
-      {
         "heure": "19/12 14:00",
         "cinema": "Le Stockel"
       },
@@ -1724,22 +1251,10 @@
       {
         "heure": "21/12 20:30",
         "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "Lili",
-    "annee": 1953,
-    "duree_minutes": 81,
-    "realisateurs": [
-      "Charles Walters"
-    ],
-    "synopsis": "Les membres d’une troupe de cirque « adoptent » Lili Daurier lorsqu’elle se retrouve bloquée dans une ville inconnue. Le magicien qui lui vient en aide le premier a déjà des engagements amoureux et la considère comme une fillette. Vers qui peut-elle se tourner sinon vers les marionnettes, leur chantant ses peines en oubliant la présence des marionnettistes ? Une foule se rassemble autour de Lili lorsqu’elle se met à chanter. Le cirque tient son nouveau numéro. Elle a désormais un travail. Obtiendra-t-elle ce que son cœur désire tant ?",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a0e91b19-09f8-416d-a827-e775dde1582b.jpg",
-    "seances": [
+      },
       {
-        "heure": "17/12 18:30",
-        "cinema": "Palace"
+        "heure": "25/12 18:00",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -1784,18 +1299,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c04c6292-ee59-422a-819b-d13042562735.jpg",
     "seances": [
       {
-        "heure": "17/12 13:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "17/12 19:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 20:45",
-        "cinema": "Palace"
-      },
-      {
         "heure": "19/12 19:00",
         "cinema": "Palace"
       },
@@ -1824,10 +1327,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2b2cc967-23e8-414b-a3ae-e245d2864b91.jpg",
     "seances": [
       {
-        "heure": "17/12 20:00",
-        "cinema": "Cinematek"
-      },
-      {
         "heure": "21/12 18:00",
         "cinema": "Cinematek"
       }
@@ -1843,18 +1342,6 @@
     "synopsis": "Couronné d’un Grand Prix au dernier Festival de Cannes, Minotaur entremêle le récit d’un adultère bourgeois à celui de la décadence des oligarques à l’aube de la guerre en Ukraine. Le dissident russe Zviaguintsev signe un film glaçant, à la mise en scène millimétrée, et dresse un constat terrible sur notre époque.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
-      {
-        "heure": "17/12 15:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 15:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 21:15",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "19/12 16:15",
         "cinema": "Palace"
@@ -1886,38 +1373,6 @@
     ]
   },
   {
-    "titre": "Missing",
-    "annee": 1982,
-    "duree_minutes": 122,
-    "realisateurs": [
-      "Constantin Costa-Gavras"
-    ],
-    "synopsis": "Ed Horman, un républicain convaincu, se rend dans un pays d’Amérique du Sud à la recherche de son fils disparu, un militant politique. Avec l’aide de sa belle-fille, il tente de se frayer un chemin à travers les méandres de la bureaucratie et des intrigues politiques.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/053e0a18-ddca-4306-891c-1b1fa97c9c64.jpg",
-    "seances": [
-      {
-        "heure": "17/12 21:15",
-        "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "Métisses, 5 femmes contre un crime d'état",
-    "annee": 2026,
-    "duree_minutes": 86,
-    "realisateurs": [
-      "Quentin Noirfalisse & Jean-Charles Mbotti Malolo"
-    ],
-    "synopsis": "Léa, Noëlle, Monique, Simone et Marie-José sont nées au Congo, d’une mère noire et d’un père blanc. Alors qu’elles avaient entre 2 et 5 ans, elles ont été enlevées à leur maman par l'État colonial belge, dans le cadre d’une politique systématique de ségrégation raciale. Ce documentaire raconte, en animation, leurs souvenirs d’enfance et leur trauma et relate, en prises de vues réelles, le procès qu’elles ont intenté à la Belgique pour crime contre l’humanité.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/02ebe830-b551-43cf-8737-e358c0c7c906.jpg",
-    "seances": [
-      {
-        "heure": "17/12 18:30",
-        "cinema": "Vendôme"
-      }
-    ]
-  },
-  {
     "titre": "Notre Salut",
     "annee": 2026,
     "duree_minutes": 155,
@@ -1943,14 +1398,6 @@
     "synopsis": "James Gray retourne à ses premières amours avec ce thriller tendu mâtiné de tragédie familiale situé dans le milieu de la pègre russe new yorkaise. En filmant la descente aux enfers de deux frères embarqués malgré eux dans un bras de fer avec le crime, le cinéaste déploie des trésors de mise en scène pour figurer la contamination du quotidien par un mal invisible. \n",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dca65ba0-edd2-4ef2-b16b-8ed1d8fed667.jpg",
     "seances": [
-      {
-        "heure": "17/12 13:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "17/12 18:50",
-        "cinema": "Cineflagey"
-      },
       {
         "heure": "20/12 10:15",
         "cinema": "Galeries"
@@ -1983,22 +1430,6 @@
       {
         "heure": "20/12 21:30",
         "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "Queen at Sea",
-    "annee": 2026,
-    "duree_minutes": 121,
-    "realisateurs": [
-      "Lance Hammer"
-    ],
-    "synopsis": "Amanda et son beau-père, Martin, sont confrontés à un dilemme moral qui les divise. Atteinte d’une démence avancée, Leslie, la mère d’Amanda, a-t-elle perdu la capacité de prendre des décisions cruciales dans son propre intérêt ? Et si tel est le cas, à qui revient-il – au conjoint, à un enfant, à une institution – de trancher cette question ? Face à ces choix, les personnages révéleront toute leur humanité.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/476788b9-0710-4ddf-bde2-8d6fedf364c8.jpg",
-    "seances": [
-      {
-        "heure": "18/12 20:30",
-        "cinema": "Palace"
       }
     ]
   },
@@ -2056,6 +1487,10 @@
       {
         "heure": "20/12 17:30",
         "cinema": "Cinematek"
+      },
+      {
+        "heure": "24/12 16:00",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -2072,22 +1507,6 @@
       {
         "heure": "22/12 19:00",
         "cinema": "Galeries"
-      }
-    ]
-  },
-  {
-    "titre": "Slam",
-    "annee": 1998,
-    "duree_minutes": 100,
-    "realisateurs": [
-      "Marc Levin"
-    ],
-    "synopsis": "Raymond Joshua, un jeune poète noir adepte de la poésie de performance, est arrêté et incarcéré à Washington, D.C., pour une affaire mineure liée à la marijuana. Bien que les murs de la prison ne le protègent guère des dangers, c’est pourtant entre ces murs qu’il forge son identité, sa force et sa voix ; il y fait la rencontre d’un chef de gang et d’une enseignante en écriture, Lauren Bell. Cette dernière encourage Raymond à puiser dans la puissance de l’expression créative pour s’affranchir des épreuves et du destin tragique qui frappent tant d’hommes noirs, victimes, comme lui, du système judiciaire.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e520c5ca-7dea-495d-b056-47187dbad7c3.jpg",
-    "seances": [
-      {
-        "heure": "18/12 19:00",
-        "cinema": "Nova"
       }
     ]
   },
@@ -2118,16 +1537,16 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
     "seances": [
       {
-        "heure": "18/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "19/12 13:00",
         "cinema": "Palace"
       },
       {
         "heure": "19/12 20:00",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "20/12 13:00",
+        "cinema": "Palace"
       },
       {
         "heure": "20/12 13:30",
@@ -2178,10 +1597,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6ea964e2-d42e-41df-94ea-9a7ac219c54e.png",
     "seances": [
       {
-        "heure": "17/12 13:00",
-        "cinema": "Palace"
-      },
-      {
         "heure": "20/12 12:15",
         "cinema": "Palace"
       }
@@ -2214,11 +1629,11 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/67c046e8-3642-4094-ab54-79ca0e1995a0.jpg",
     "seances": [
       {
-        "heure": "18/12 21:00",
+        "heure": "21/12 19:00",
         "cinema": "Cinematek"
       },
       {
-        "heure": "21/12 19:00",
+        "heure": "24/12 17:15",
         "cinema": "Cinematek"
       }
     ]
@@ -2233,10 +1648,6 @@
     "synopsis": "Harry est le dernier pickpocket de New York. Les temps sont durs, mais un jour la chance tourne : il dérobe une mystérieuse clef USB qu’il revend à prix d’or. Mais ce précieux butin appartient à une organisation criminelle impitoyable prête à tout pour le récupérer. Harry n’a que quelques heures pour retrouver la clef, et la restituer.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
-      {
-        "heure": "18/12 12:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "19/12 14:30",
         "cinema": "Aventure"
@@ -2327,34 +1738,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
       {
-        "heure": "17/12 13:10",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "17/12 21:25",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 14:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "18/12 15:35",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "18/12 16:00",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "18/12 19:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "18/12 21:25",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "19/12 16:10",
         "cinema": "Vendôme"
       },
@@ -2419,18 +1802,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
       {
-        "heure": "17/12 21:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "18/12 11:35",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "18/12 21:20",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "19/12 15:40",
         "cinema": "Galeries"
       },
@@ -2477,38 +1848,6 @@
       {
         "heure": "22/12 15:45",
         "cinema": "Palace"
-      }
-    ]
-  },
-  {
-    "titre": "You Were Never Really Here",
-    "annee": 2017,
-    "duree_minutes": 95,
-    "realisateurs": [
-      "Lynne Ramsay"
-    ],
-    "synopsis": "La fille d’un sénateur disparaît. Joe, un vétéran brutal et torturé, se lance à sa recherche. Confronté à un déferlement de vengeance et de corruption, il est entraîné malgré lui dans une spirale de violence...",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/aa0ae94e-606c-46d3-9fb3-0aebee563ec6.jpg",
-    "seances": [
-      {
-        "heure": "17/12 19:00",
-        "cinema": "Cinema RITCS"
-      }
-    ]
-  },
-  {
-    "titre": "Zéro de conduite",
-    "annee": 1933,
-    "duree_minutes": 43,
-    "realisateurs": [
-      "Jean Vigo"
-    ],
-    "synopsis": "Après les vacances, Caussat et Bruel retournent à l’internat, où leur existence est aussi morne et terne que celle de prisonniers. Mais un complot se trame en vue de fomenter une révolte...",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/178925c9-a562-4e20-95bf-17b5b332b992.jpg",
-    "seances": [
-      {
-        "heure": "18/12 19:00",
-        "cinema": "Cinematek"
       }
     ]
   }

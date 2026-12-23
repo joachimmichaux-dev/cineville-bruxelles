@@ -24,6 +24,26 @@
       {
         "heure": "28/12 21:30",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 21:35",
+        "cinema": "Vendôme"
+      }
+    ]
+  },
+  {
+    "titre": "2046",
+    "annee": 2004,
+    "duree_minutes": 129,
+    "realisateurs": [
+      "Wong Kar-wai"
+    ],
+    "synopsis": "Hong Kong. Dans sa petite chambre d’hôtel, Chow Mo Wan, écrivain en mal d’inspiration, tente de finir un livre de science- fiction situé en 2046. A travers l’écriture, Chow se souvient des femmes qui ont traversé son existence solitaire. Passionnées, cérébrales ou romantiques, elles ont chacune laissé une trace indélébile dans sa mémoire et nourri son imaginaire. L’une d’entre elles revient constamment hanter son souvenir : Su Li Zhen, la seule qu’il ait sans doute aimée. Elle occupait une chambre voisine de la sienne - la 2046...",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/8192b178-42a2-4b2a-be29-826220baf917.jpg",
+    "seances": [
+      {
+        "heure": "29/12 19:00",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -54,28 +74,30 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3f78b0b0-7171-4ce4-a82d-1ddf86053461.jpg",
     "seances": [
       {
-        "heure": "23/12 13:00",
+        "heure": "28/12 13:00",
         "cinema": "Le Stockel"
       },
       {
-        "heure": "28/12 13:00",
+        "heure": "29/12 15:45",
         "cinema": "Le Stockel"
       }
     ]
   },
   {
-    "titre": "Armageddon Time",
-    "annee": 2022,
-    "duree_minutes": 114,
+    "titre": "Antoine Castille",
+    "annee": 0,
+    "duree_minutes": 44,
     "realisateurs": [
-      "James Gray"
+      "Antoine Castille",
+      "Joseph-Maurice Remouchamps",
+      "Maurice Lameire"
     ],
-    "synopsis": "Une histoire profondément personnelle de passage à l'âge adulte sur la force de la famille et la poursuite générationnelle du rêve américain.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c76be7bc-99e9-4b8a-bc2e-596556f163eb.jpg",
+    "synopsis": "Documentant gestes du travail ou fêtes locales avant Henri Storck, et parfois en compagnie de son collègue Joseph-Maurice Remouchamps, Antoine Castille a livré une œuvre d’ethnographie locale remarquable. Castille fut aussi le caméraman du pédagogue Ovide Decroly et du fameux film de Charles de Keukeleire Combat de boxe. Une œuvre à (re)découvrir absolument. ",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b8affe0f-65d3-4afd-b492-cfd9114c5da8.png",
     "seances": [
       {
-        "heure": "22/12 15:45",
-        "cinema": "Cineflagey"
+        "heure": "29/12 20:00",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -89,18 +111,6 @@
     "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6e4bf2c-d3ac-44b7-9601-5f847c59ce70.jpg",
     "seances": [
-      {
-        "heure": "22/12 14:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "22/12 15:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "23/12 11:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "23/12 14:10",
         "cinema": "Aventure"
@@ -132,6 +142,10 @@
       {
         "heure": "29/12 11:15",
         "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 14:10",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -202,14 +216,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2678dcee-9ae6-4952-9aad-fd56e50dbdb2.jpg",
     "seances": [
       {
-        "heure": "22/12 13:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 11:00",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "23/12 13:40",
         "cinema": "Vendôme"
       },
@@ -260,6 +266,14 @@
       {
         "heure": "29/12 10:15",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "29/12 13:30",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "29/12 13:40",
+        "cinema": "Vendôme"
       }
     ]
   },
@@ -346,6 +360,14 @@
       {
         "heure": "29/12 10:30",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "29/12 13:45",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 14:00",
+        "cinema": "Cineflagey"
       }
     ]
   },
@@ -357,10 +379,6 @@
     "synopsis": "",
     "affiche_url": null,
     "seances": [
-      {
-        "heure": "22/12 17:45",
-        "cinema": "Le Stockel"
-      },
       {
         "heure": "23/12 16:10",
         "cinema": "Aventure"
@@ -420,6 +438,18 @@
       {
         "heure": "29/12 13:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "29/12 15:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "29/12 18:35",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "29/12 20:25",
+        "cinema": "Le Stockel"
       }
     ]
   },
@@ -465,22 +495,6 @@
     "synopsis": "Un organisateur de soirées new-yorkais, adepte de la fête, voit son mode de vie trépidant bouleversé par l'arrivée d'un fils de 10 ans dont il ignorait l'existence.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
-      {
-        "heure": "22/12 16:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "22/12 18:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "22/12 21:10",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 12:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "23/12 18:10",
         "cinema": "Galeries"
@@ -548,6 +562,14 @@
       {
         "heure": "29/12 12:45",
         "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 16:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "29/12 18:40",
+        "cinema": "Vendôme"
       }
     ]
   },
@@ -561,14 +583,6 @@
     "synopsis": "Pierre, un jeune soldat belge, souhaite faire ses preuves sur le champ de bataille durant la Première Guerre mondiale. À l’arrière du front, il rencontre Francis, chargé de trouver un moyen de remonter le moral des troupes.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c79e0d56-5081-4797-beda-2b31048a397d.jpg",
     "seances": [
-      {
-        "heure": "22/12 16:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "22/12 16:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "23/12 16:40",
         "cinema": "Palace"
@@ -588,6 +602,10 @@
       {
         "heure": "27/12 16:30",
         "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 21:15",
+        "cinema": "Palace"
       }
     ]
   },
@@ -602,10 +620,6 @@
     "synopsis": "La seule copie nitrate subsistante d’*After Death* — un film relevant du cinéma fantastique primitif et une adaptation du *Fantôme de l’Opéra* — a été découverte dans les archives de la CINEMATEK. Compte tenu de la rareté des films muets hongrois parvenus jusqu’à nous, ainsi que de la notoriété du cinéaste et de l’actrice principale, cette œuvre d’une grande importance historique a récemment fait l’objet d’une restauration numérique par les Archives nationales du film de Hongrie. Cette présentation propose la toute première restauration, réalisée sur pellicule 35 mm par Noël Desmet. Elle est précédée de trois courts métrages, restaurés grâce au procédé « Desmetcolor ».",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1a0f5093-79c6-426a-a381-0170354cef57.png",
     "seances": [
-      {
-        "heure": "22/12 18:00",
-        "cinema": "Cinematek"
-      },
       {
         "heure": "25/12 18:00",
         "cinema": "Cinematek"
@@ -641,22 +655,6 @@
     ]
   },
   {
-    "titre": "Donnie Darko",
-    "annee": 2002,
-    "duree_minutes": 114,
-    "realisateurs": [
-      "Richard Kelly"
-    ],
-    "synopsis": "Après avoir échappé de peu à un étrange accident, un adolescent en difficulté est en proie aux visions d'un gros lapin qui le manipule pour commettre une série de crimes.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/772c52e0-a96a-43e4-8128-f60931141693.jpg",
-    "seances": [
-      {
-        "heure": "22/12 18:00",
-        "cinema": "Cineflagey"
-      }
-    ]
-  },
-  {
     "titre": "Du Fioul dans les artères",
     "annee": 2026,
     "duree_minutes": 90,
@@ -666,14 +664,6 @@
     "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
-      {
-        "heure": "22/12 18:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "22/12 21:35",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "23/12 19:15",
         "cinema": "Cineflagey"
@@ -713,6 +703,10 @@
       {
         "heure": "28/12 21:35",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 18:40",
+        "cinema": "Palace"
       }
     ]
   },
@@ -726,26 +720,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d2eaa71b-817b-4028-a27b-e7e09baf7a46.jpg",
     "seances": [
-      {
-        "heure": "22/12 15:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "22/12 18:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "22/12 21:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "22/12 21:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "22/12 21:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "23/12 15:15",
         "cinema": "Palace"
@@ -857,6 +831,26 @@
       {
         "heure": "28/12 21:15",
         "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 15:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 15:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "29/12 20:55",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 21:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "29/12 21:15",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -884,38 +878,6 @@
     "synopsis": "La famille de Gheorghius, roumano-norvégienne, profondément religieuse et conservatrice, s'installe dans un village au bout d'un fjord en Norvège. Bien que le couple élève ses cinq enfants selon les principes et les valeurs de la Bible, il tisse des liens étroits avec ses nouveaux voisins. Mais lorsqu’un jour Elia, l’aînée des enfants Gheorghiu, se présente à l’école couverte de bleus, l’alerte est donnée et la communauté villageoise se retourne complètement contre le mode d’éducation traditionnel des parents…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
     "seances": [
-      {
-        "heure": "22/12 13:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "22/12 15:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "22/12 15:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "22/12 18:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "22/12 18:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "22/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "22/12 20:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "22/12 20:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "23/12 13:45",
         "cinema": "Palace"
@@ -1063,6 +1025,22 @@
       {
         "heure": "29/12 13:15",
         "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 15:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 18:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "29/12 18:40",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 20:45",
+        "cinema": "Palace"
       }
     ]
   },
@@ -1203,6 +1181,18 @@
       {
         "heure": "28/12 21:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "29/12 15:55",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 16:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "29/12 21:15",
+        "cinema": "Vendôme"
       }
     ]
   },
@@ -1234,6 +1224,10 @@
     "seances": [
       {
         "heure": "24/12 15:00",
+        "cinema": "Le Stockel"
+      },
+      {
+        "heure": "29/12 17:45",
         "cinema": "Le Stockel"
       }
     ]
@@ -1297,14 +1291,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b784e532-f313-4e4b-ba00-a4dd7fea2c42.jpg",
     "seances": [
       {
-        "heure": "22/12 21:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "23/12 11:00",
-        "cinema": "Palace"
-      },
-      {
         "heure": "24/12 14:00",
         "cinema": "Palace"
       },
@@ -1327,6 +1313,10 @@
       {
         "heure": "28/12 11:00",
         "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 18:00",
+        "cinema": "Palace"
       }
     ]
   },
@@ -1341,38 +1331,6 @@
     "synopsis": "Espagne, 1932, 1937, 2017. À trois époques différentes, trois hommes vivent leur homosexualité dans une société qui ne leur laisse pas toujours la même liberté. Leurs histoires se répondent à travers le temps, liées par la douleur, le désir et la mémoire. Inspiré d’une œuvre inachevée de Federico García Lorca, le film en prolonge l’univers dans une fresque queer, romanesque et poétique où les époques se confondent et les amours que l’Histoire a voulu effacer continuent de résonner. Un film incontournable de Los Javis, figures majeures du cinéma queer espagnol contemporain.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/11b4ebb7-fa7a-4938-864c-bb0a4e7d2244.jpeg",
     "seances": [
-      {
-        "heure": "22/12 14:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "22/12 15:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "22/12 16:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "22/12 19:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "22/12 20:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "22/12 20:50",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "22/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "23/12 13:00",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "23/12 14:45",
         "cinema": "Palace"
@@ -1576,6 +1534,34 @@
       {
         "heure": "29/12 13:00",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 14:55",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 16:15",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 18:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "29/12 19:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 20:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 20:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "29/12 21:10",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -1606,8 +1592,16 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
     "seances": [
       {
-        "heure": "22/12 13:45",
-        "cinema": "Palace"
+        "heure": "23/12 13:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "24/12 11:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "28/12 11:45",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -1621,30 +1615,6 @@
     "synopsis": "1943. Les Nazis occupent la Belgique et confisquent le quotidien national Le Soir à ses propriétaires pour en faire leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir. Le même papier, le même titre, le même format, mais truffé d'articles ridiculisant l'occupant ? Ceci est la folle aventure et l'histoire vraie du faux numéro d’un vrai journal…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
-      {
-        "heure": "22/12 13:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "22/12 13:50",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "22/12 16:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "22/12 18:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "22/12 18:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "23/12 12:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "23/12 15:20",
         "cinema": "Galeries"
@@ -1784,6 +1754,26 @@
       {
         "heure": "29/12 12:00",
         "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 13:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "29/12 15:55",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 18:30",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 18:45",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 18:50",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -1797,14 +1787,6 @@
     "synopsis": "Lucy se sent comme étrangère parmi les siens. Ses dons extraordinaires et son étrange chevelure blanche suscitent la méfiance et l’hostilité des gens du village. Aidée de Milly, petite fille qu'elle seule peut voir, Lucy embarque dans une grande aventure pour percer le secret de ses mystérieux pouvoirs. Adapté du roman « Listen to the Moon » de l’auteur à succès britannique Michael Morpurgo.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/07c9af04-e663-4178-8c9a-351c619cf949.jpg",
     "seances": [
-      {
-        "heure": "22/12 13:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "22/12 14:00",
-        "cinema": "Cineflagey"
-      },
       {
         "heure": "23/12 14:00",
         "cinema": "Palace"
@@ -1833,26 +1815,6 @@
     "synopsis": "À l’approche des fêtes et au cœur de l’hiver, Ernest et Célestine nous entraînent dans une série d’aventures tendres, drôles et poétiques. Entre paysages enneigés, préparatifs de Noël, rencontres inattendues et moments de partage, les deux inséparables amis découvrent que la magie de cette saison se cache souvent dans les petites choses du quotidien. Au fil de six histoires pleines de douceur, ils célèbrent l’amitié, la solidarité et l’émerveillement.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
-      {
-        "heure": "22/12 14:00",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "22/12 15:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 10:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "23/12 10:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "23/12 12:30",
-        "cinema": "Galeries"
-      },
       {
         "heure": "23/12 14:30",
         "cinema": "Vendôme"
@@ -1928,6 +1890,10 @@
       {
         "heure": "29/12 12:20",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "29/12 14:30",
+        "cinema": "Vendôme"
       }
     ]
   },
@@ -1941,6 +1907,10 @@
     "seances": [
       {
         "heure": "25/12 18:00",
+        "cinema": "Cinematek"
+      },
+      {
+        "heure": "29/12 18:00",
         "cinema": "Cinematek"
       }
     ]
@@ -1988,10 +1958,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c04c6292-ee59-422a-819b-d13042562735.jpg",
     "seances": [
       {
-        "heure": "22/12 18:50",
-        "cinema": "Palace"
-      },
-      {
         "heure": "23/12 21:15",
         "cinema": "Palace"
       },
@@ -2014,6 +1980,10 @@
       {
         "heure": "28/12 18:30",
         "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 16:15",
+        "cinema": "Palace"
       }
     ]
   },
@@ -2027,10 +1997,6 @@
     "synopsis": "Couronné d’un Grand Prix au dernier Festival de Cannes, Minotaur entremêle le récit d’un adultère bourgeois à celui de la décadence des oligarques à l’aube de la guerre en Ukraine. Le dissident russe Zviaguintsev signe un film glaçant, à la mise en scène millimétrée, et dresse un constat terrible sur notre époque.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
-      {
-        "heure": "22/12 17:10",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "23/12 17:20",
         "cinema": "Vendôme"
@@ -2062,6 +2028,10 @@
       {
         "heure": "29/12 11:00",
         "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 17:20",
+        "cinema": "Vendôme"
       }
     ]
   },
@@ -2111,6 +2081,14 @@
       {
         "heure": "28/12 17:20",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 14:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "29/12 21:30",
+        "cinema": "Vendôme"
       }
     ]
   },
@@ -2124,10 +2102,6 @@
     "synopsis": "Deux pré-adolescents ont vécu un événement surnaturel, qui plus tard influence leurs vies. L’un devient un prostitué se lançant dans une vie d’aventures sexuelles, tandis que l’autre se recule dans le fantasme d’un enlèvement extraterrestre. Le style brutal de sincérité d’Araki, dans un film bouleversant qui traite de front l’impact considérable dont les gens apprennent à gérer un passé douloureux et les défenses qu’ils ont construites pour protéger des secrets potentiellement dévastateurs.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/505dcc1f-6329-4bae-bb0c-4ccf21ee776a.jpg",
     "seances": [
-      {
-        "heure": "23/12 09:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "23/12 18:15",
         "cinema": "Palace"
@@ -2150,6 +2124,10 @@
       },
       {
         "heure": "28/12 18:15",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 18:15",
         "cinema": "Palace"
       }
     ]
@@ -2183,6 +2161,10 @@
       {
         "heure": "27/12 10:15",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "29/12 18:30",
+        "cinema": "Cineflagey"
       }
     ]
   },
@@ -2203,6 +2185,32 @@
     ]
   },
   {
+    "titre": "Premières Neiges",
+    "annee": 0,
+    "duree_minutes": 0,
+    "realisateurs": [],
+    "synopsis": "",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/21f9f8a5-c5a3-463a-a7a2-4dfb3e466f53.jpeg",
+    "seances": [
+      {
+        "heure": "24/12 12:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "26/12 10:15",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "27/12 10:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "28/12 11:00",
+        "cinema": "Galeries"
+      }
+    ]
+  },
+  {
     "titre": "Res Nullius",
     "annee": 2026,
     "duree_minutes": 67,
@@ -2212,10 +2220,6 @@
     "synopsis": "Res Nullius explore la cohabitation entre humains et faune sauvage au cœur de Bruxelles et interroge notre manière d’habiter la ville. En suivant la trace d’un sanglier aperçu dans un parc, le film révèle une réalité souvent invisible, la ville est un écosystème vivant, traversé par des enjeux de biodiversité, d’aménagement du territoire et de justice sociale. À travers les regards d’acteurs de terrain, il propose une réflexion engagée et politique sur le développement urbain et son impact sur le Vivant.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d38e0cb9-0872-4e14-a49a-917752ed054b.jpeg",
     "seances": [
-      {
-        "heure": "23/12 12:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "24/12 12:20",
         "cinema": "Aventure"
@@ -2297,24 +2301,8 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/fa7795b4-9436-483b-a8db-338e3dfd59d6.jpg",
     "seances": [
       {
-        "heure": "22/12 19:00",
+        "heure": "29/12 19:00",
         "cinema": "Galeries"
-      }
-    ]
-  },
-  {
-    "titre": "Soljaris",
-    "annee": 1972,
-    "duree_minutes": 166,
-    "realisateurs": [
-      "Andrej Tarkovskij"
-    ],
-    "synopsis": "Envoyé sur une station spatiale en orbite autour de l’océan vivant de Solaris, un psychologue découvre l’équipage plongé dans la folie. Il se retrouve bientôt confronté à la matérialisation de ses propres souvenirs coupables sous les traits de sa défunte épouse. Andreï Tarkovski signe une œuvre de science-fiction métaphysique d’une beauté hypnotique. Conçu en réponse à 2001, l’Odyssée de l’espace, ce poème philosophique explore la mémoire, le deuil et les limites de la conscience humaine.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9e521084-831d-496f-a1d3-a592199e87a5.jpg",
-    "seances": [
-      {
-        "heure": "22/12 21:00",
-        "cinema": "Cinematek"
       }
     ]
   },
@@ -2345,10 +2333,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
     "seances": [
       {
-        "heure": "22/12 20:00",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "23/12 13:30",
         "cinema": "Vendôme"
       },
@@ -2370,6 +2354,10 @@
       },
       {
         "heure": "28/12 13:30",
+        "cinema": "Vendôme"
+      },
+      {
+        "heure": "29/12 13:30",
         "cinema": "Vendôme"
       }
     ]
@@ -2470,15 +2458,27 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9c908741-4849-4680-be3d-c02b593f7e98.jpg",
     "seances": [
       {
-        "heure": "22/12 20:00",
-        "cinema": "Cinematek"
-      },
-      {
         "heure": "25/12 20:00",
         "cinema": "Cinematek"
       },
       {
         "heure": "28/12 18:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "The Name of the Rose",
+    "annee": 1986,
+    "duree_minutes": 130,
+    "realisateurs": [
+      "Jean-Jacques Annaud"
+    ],
+    "synopsis": "À la suite d’un décès mystérieux dans un monastère, les moines y voient le signe avant-coureur d’une nouvelle apocalypse. Le moment est, par ailleurs, particulièrement mal choisi, car ils doivent bientôt recevoir la visite d’éminents dignitaires religieux.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e996aaa7-02ca-4f19-ad7e-cff6d369f0f2.jpg",
+    "seances": [
+      {
+        "heure": "29/12 21:30",
         "cinema": "Cinematek"
       }
     ]
@@ -2509,10 +2509,6 @@
     "synopsis": "Harry est le dernier pickpocket de New York. Les temps sont durs, mais un jour la chance tourne : il dérobe une mystérieuse clef USB qu’il revend à prix d’or. Mais ce précieux butin appartient à une organisation criminelle impitoyable prête à tout pour le récupérer. Harry n’a que quelques heures pour retrouver la clef, et la restituer.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
-      {
-        "heure": "23/12 12:30",
-        "cinema": "Aventure"
-      },
       {
         "heure": "25/12 12:30",
         "cinema": "Aventure"
@@ -2547,24 +2543,6 @@
     "seances": [
       {
         "heure": "27/12 21:15",
-        "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "The Wizard of Oz + Gravity Is Tops",
-    "annee": 1939,
-    "duree_minutes": 112,
-    "realisateurs": [
-      "Victor Fleming",
-      "King Vidor",
-      "Ken Jacobs"
-    ],
-    "synopsis": " Un grand classique du cinéma en famille, avec Judy Garland dans le rôle de la jeune Dorothy qui suit la route des briques jaunes, flanquée de ses compagnons d’infortune, en quête du Tout-Puissant Magicien. Ken Jacobs imagine ce qui se cache au-delà de la surface de cette merveille en Technicolor : « Alors même que nos cœurs fondent, nous devons nous efforcer de comprendre comment et dans quel but ce film a été conçu pour attirer un public issu de la Grande Dépression, au moment où se profilait la Seconde Guerre mondiale. » ",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/dba5dd2d-24e9-4772-bfdc-f8425136c2e5.jpg",
-    "seances": [
-      {
-        "heure": "22/12 19:00",
         "cinema": "Cinematek"
       }
     ]
@@ -2645,18 +2623,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
       {
-        "heure": "22/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "22/12 21:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "22/12 21:30",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "23/12 20:15",
         "cinema": "Vendôme"
       },
@@ -2715,6 +2681,10 @@
       {
         "heure": "29/12 12:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "29/12 20:15",
+        "cinema": "Vendôme"
       }
     ]
   },
@@ -2728,14 +2698,6 @@
     "synopsis": "Lorsque Mac, nourrisson et petit frère de Prue McKeel, est enlevé et emmené dans la forêt par une horde de corbeaux, elle et son camarade de classe Curtis doivent affronter leurs peurs et faire tout ce qu’ils peuvent pour le ramener chez lui avant qu’il ne soit trop tard.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
-      {
-        "heure": "22/12 15:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "22/12 15:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "23/12 15:40",
         "cinema": "Galeries"
@@ -2806,6 +2768,18 @@
       },
       {
         "heure": "28/12 21:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "29/12 15:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "29/12 16:00",
+        "cinema": "Palace"
+      },
+      {
+        "heure": "29/12 21:20",
         "cinema": "Aventure"
       }
     ]

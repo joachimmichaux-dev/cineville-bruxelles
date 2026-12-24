@@ -189,7 +189,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000014226/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 118
+      "nb_notes_spectateurs": 122
     }
   },
   {
@@ -424,6 +424,10 @@
       {
         "heure": "27/12 17:00",
         "cinema": "Cinematek"
+      },
+      {
+        "heure": "30/12 21:15",
+        "cinema": "Cinematek"
       }
     ],
     "allocine": {
@@ -459,14 +463,20 @@
     "allocine": {
       "allocine_id": "1000004507",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000004507/critiques/presse/",
-      "note_moyenne_presse": 3.0,
-      "nb_critiques_presse": 11,
+      "note_moyenne_presse": 2.7,
+      "nb_critiques_presse": 17,
       "critiques_presse": [
         {
           "titre_presse": "Le Journal du Dimanche",
           "note": 4.0,
           "auteur": "Stéphanie Belpêche",
           "citation": "Un volet intime et spectaculaire, plein d’humour et d’énergie, qui va régaler toute la famille pour les fêtes."
+        },
+        {
+          "titre_presse": "Le Parisien",
+          "note": 4.0,
+          "auteur": "Renaud Baronian",
+          "citation": "Hilarant, ce nouveau long-métrage animé met le paquet sur les situations farfelues et les dialogues comiques hard-core."
         },
         {
           "titre_presse": "Public",
@@ -495,14 +505,32 @@
         {
           "titre_presse": "Version Femina",
           "note": 3.0,
-          "auteur": "H.M.",
-          "citation": "Porté par les voix de l’acteur Marc Arnaud (Red), de la chanteuse Marine (June) et de l’humoriste Louis Cattelat (Glider), ce film d’animation repose sur un langage, un humour, une émotion et un rythme faits pour séduire les petits dès 6 ans. Et ça fonctionne !"
+          "auteur": "Hadrien Machart",
+          "citation": "Ce film d’animation repose sur un langage, un humour, une émotion et un rythme faits pour séduire les petits dès 6 ans. Et ça fonctionne !"
         },
         {
           "titre_presse": "Abus de Ciné",
           "note": 2.0,
           "auteur": "Olivier Bachelard",
           "citation": "Un film d'animation qui ne parvient pas à se démarquer d'autres productions sur la famille."
+        },
+        {
+          "titre_presse": "Dernières Nouvelles d'Alsace",
+          "note": 2.0,
+          "auteur": "Nathalie Chifflet",
+          "citation": "(...) une intrigue qui ne casse toujours pas trois pattes à un oiseau et se contente d’un arc narratif sommaire, paraissant balancé à coups de lance-pierres comme dans le jeu."
+        },
+        {
+          "titre_presse": "Le Dauphiné Libéré",
+          "note": 2.0,
+          "auteur": "Nathalie Chifflet",
+          "citation": "Rien de très inattendu, ni de très original, ni de très corrosif : il manque à ce troisième \"Angry Birds\", qui en met plein la vue et sans répit, une grande envolée d’inspiration."
+        },
+        {
+          "titre_presse": "Le Monde",
+          "note": 2.0,
+          "auteur": "Pauline Croquet",
+          "citation": "Reste que si le film n’est pas entièrement désagréable et prête à sourire, le scénario fait du rase-mottes."
         },
         {
           "titre_presse": "Les Fiches du Cinéma",
@@ -517,6 +545,12 @@
           "citation": "Un film d’animation générique, donc, et très hystérique, où tout se perd dans un brouhaha constant censé donner du punch, mais épuisant sur la durée."
         },
         {
+          "titre_presse": "Ouest France",
+          "note": 2.0,
+          "auteur": "Thierry Chèze",
+          "citation": "Les plus petits se régaleront, tandis que les parents décrocheront devant une intrigue convenue."
+        },
+        {
           "titre_presse": "Première",
           "note": 2.0,
           "auteur": "Anne Lenoir",
@@ -527,11 +561,17 @@
           "note": 2.0,
           "auteur": "Cédric Coppola",
           "citation": "Un propos vu et revu dans le monde de l’animation… et traité de manière générique dans un brouhaha constant, forcément épuisant."
+        },
+        {
+          "titre_presse": "Télérama",
+          "note": 1.0,
+          "auteur": "Adèle Buijtenhuijs",
+          "citation": "Un troisième opus d’animation raté."
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000004507/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.4,
-      "nb_notes_spectateurs": 6
+      "note_moyenne_spectateurs": 3.5,
+      "nb_notes_spectateurs": 17
     }
   },
   {
@@ -563,10 +603,6 @@
     "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6e4bf2c-d3ac-44b7-9601-5f847c59ce70.jpg",
     "seances": [
-      {
-        "heure": "23/12 14:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "25/12 13:15",
         "cinema": "Palace"
@@ -764,8 +800,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-313265/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 1160
+      "note_moyenne_spectateurs": 3.7,
+      "nb_notes_spectateurs": 1199
     }
   },
   {
@@ -787,8 +823,8 @@
     "allocine": {
       "allocine_id": "269068",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-269068/critiques/presse/",
-      "note_moyenne_presse": 2.3,
-      "nb_critiques_presse": 25,
+      "note_moyenne_presse": 2.4,
+      "nb_critiques_presse": 26,
       "critiques_presse": [
         {
           "titre_presse": "Dernières Nouvelles d'Alsace",
@@ -813,6 +849,12 @@
           "note": 4.0,
           "auteur": "Olivier Delcroix",
           "citation": "Anthony et Joe Russo livrent un blockbuster crépusculaire, qui offre un dernier tour de piste aux X-Men, Quatre Fantastique et Avengers face à l’inexpugnable méchant incarné par un impérial Robert Downey Jr."
+        },
+        {
+          "titre_presse": "aVoir-aLire.com",
+          "note": 4.0,
+          "auteur": "Romain Dubois",
+          "citation": "POUR - Une ambitieuse et salutaire synthèse des univers Marvel, capable de relancer une franchise en perte de vitesse tout en renouant avec l’esprit foisonnant des comics."
         },
         {
           "titre_presse": "20 Minutes",
@@ -938,12 +980,12 @@
           "titre_presse": "aVoir-aLire.com",
           "note": 1.0,
           "auteur": "Victoire Marin",
-          "citation": "Loin d’être un renouveau pour Marvel, Avengers Doomsday est l’ultime constat d’échec : une preuve de l’impossibilité à se renouveler quand l’appât du gain est l’unique moteur de la création."
+          "citation": "CONTRE - Loin d’être un renouveau pour Marvel, Avengers Doomsday est l’ultime constat d’échec : une preuve de l’impossibilité à se renouveler quand l’appât du gain est l’unique moteur de la création."
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-269068/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.1,
-      "nb_notes_spectateurs": 4038
+      "note_moyenne_spectateurs": 3.0,
+      "nb_notes_spectateurs": 4381
     }
   },
   {
@@ -965,8 +1007,8 @@
     "allocine": {
       "allocine_id": "269068",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-269068/critiques/presse/",
-      "note_moyenne_presse": 2.3,
-      "nb_critiques_presse": 25,
+      "note_moyenne_presse": 2.4,
+      "nb_critiques_presse": 26,
       "critiques_presse": [
         {
           "titre_presse": "Dernières Nouvelles d'Alsace",
@@ -991,6 +1033,12 @@
           "note": 4.0,
           "auteur": "Olivier Delcroix",
           "citation": "Anthony et Joe Russo livrent un blockbuster crépusculaire, qui offre un dernier tour de piste aux X-Men, Quatre Fantastique et Avengers face à l’inexpugnable méchant incarné par un impérial Robert Downey Jr."
+        },
+        {
+          "titre_presse": "aVoir-aLire.com",
+          "note": 4.0,
+          "auteur": "Romain Dubois",
+          "citation": "POUR - Une ambitieuse et salutaire synthèse des univers Marvel, capable de relancer une franchise en perte de vitesse tout en renouant avec l’esprit foisonnant des comics."
         },
         {
           "titre_presse": "20 Minutes",
@@ -1116,12 +1164,12 @@
           "titre_presse": "aVoir-aLire.com",
           "note": 1.0,
           "auteur": "Victoire Marin",
-          "citation": "Loin d’être un renouveau pour Marvel, Avengers Doomsday est l’ultime constat d’échec : une preuve de l’impossibilité à se renouveler quand l’appât du gain est l’unique moteur de la création."
+          "citation": "CONTRE - Loin d’être un renouveau pour Marvel, Avengers Doomsday est l’ultime constat d’échec : une preuve de l’impossibilité à se renouveler quand l’appât du gain est l’unique moteur de la création."
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-269068/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.0,
-      "nb_notes_spectateurs": 4142
+      "nb_notes_spectateurs": 4390
     }
   },
   {
@@ -1305,18 +1353,6 @@
     "synopsis": "Dans \"Billie, à la croisée des mondes\" Billie, une adolescente impulsive et anticonformiste, découvre qu’elle possède de mystérieux pouvoirs magiques. Lorsque ceux-ci se libèrent de façon inattendue, elle est entraînée dans une aventure spectaculaire qui l’emmène de sa banlieue jusqu’à Hexe, un vaste monde peuplé de sorcières. Billie est alors contrainte de faire équipe avec sa mère prudente, Alice. En perçant des secrets de famille longtemps enfouis, elles découvrent des révélations qui pourraient changer à jamais le monde des sorcières.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2678dcee-9ae6-4952-9aad-fd56e50dbdb2.jpg",
     "seances": [
-      {
-        "heure": "23/12 13:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 14:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "23/12 15:25",
-        "cinema": "Le Stockel"
-      },
       {
         "heure": "24/12 13:15",
         "cinema": "Vendôme"
@@ -1513,7 +1549,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-312529/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 853
+      "nb_notes_spectateurs": 871
     }
   },
   {
@@ -1718,7 +1754,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-316136/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 2075
+      "nb_notes_spectateurs": 2087
     }
   },
   {
@@ -1731,22 +1767,6 @@
     "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1f6d21f4-86b6-486f-a529-31d8b477e40e.jpg",
     "seances": [
-      {
-        "heure": "23/12 13:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 13:50",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "23/12 14:45",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "24/12 13:00",
-        "cinema": "Galeries"
-      },
       {
         "heure": "24/12 15:30",
         "cinema": "Vendôme"
@@ -1977,7 +1997,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-319971/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.8,
-      "nb_notes_spectateurs": 103
+      "nb_notes_spectateurs": 111
     }
   },
   {
@@ -1988,10 +2008,6 @@
     "synopsis": "",
     "affiche_url": null,
     "seances": [
-      {
-        "heure": "23/12 16:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "24/12 15:40",
         "cinema": "Aventure"
@@ -2072,11 +2088,11 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/8fb32823-4b02-438f-8ec1-0138672114f5.png",
     "seances": [
       {
-        "heure": "23/12 18:00",
+        "heure": "26/12 20:00",
         "cinema": "Cinematek"
       },
       {
-        "heure": "26/12 20:00",
+        "heure": "30/12 18:00",
         "cinema": "Cinematek"
       }
     ],
@@ -2159,26 +2175,6 @@
     "synopsis": "Un organisateur de soirées new-yorkais, adepte de la fête, voit son mode de vie trépidant bouleversé par l'arrivée d'un fils de 10 ans dont il ignorait l'existence.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
-      {
-        "heure": "23/12 18:10",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "23/12 21:05",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "23/12 21:20",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 21:25",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "24/12 11:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "24/12 16:15",
         "cinema": "Galeries"
@@ -2467,7 +2463,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000036932/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 2438
+      "nb_notes_spectateurs": 2472
     }
   },
   {
@@ -2480,14 +2476,6 @@
     "synopsis": "Pierre, un jeune soldat belge, souhaite faire ses preuves sur le champ de bataille durant la Première Guerre mondiale. À l’arrière du front, il rencontre Francis, chargé de trouver un moyen de remonter le moral des troupes.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c79e0d56-5081-4797-beda-2b31048a397d.jpg",
     "seances": [
-      {
-        "heure": "23/12 16:40",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "24/12 12:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "25/12 16:40",
         "cinema": "Palace"
@@ -2748,7 +2736,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000017168/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 1196
+      "nb_notes_spectateurs": 1201
     }
   },
   {
@@ -2805,7 +2793,7 @@
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-39225/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 30088
+      "nb_notes_spectateurs": 30091
     }
   },
   {
@@ -2818,18 +2806,6 @@
     "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
-      {
-        "heure": "23/12 19:15",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "23/12 19:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "23/12 21:35",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "24/12 14:35",
         "cinema": "Palace"
@@ -3064,7 +3040,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-302095/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 1074
+      "nb_notes_spectateurs": 1092
     }
   },
   {
@@ -3077,30 +3053,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d2eaa71b-817b-4028-a27b-e7e09baf7a46.jpg",
     "seances": [
-      {
-        "heure": "23/12 15:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "23/12 15:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "23/12 20:55",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "23/12 20:55",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "23/12 21:15",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "24/12 13:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "24/12 15:00",
         "cinema": "Galeries"
@@ -3423,7 +3375,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-324508/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 3382
+      "nb_notes_spectateurs": 3791
     }
   },
   {
@@ -3460,34 +3412,6 @@
     "synopsis": "La famille de Gheorghius, roumano-norvégienne, profondément religieuse et conservatrice, s'installe dans un village au bout d'un fjord en Norvège. Bien que le couple élève ses cinq enfants selon les principes et les valeurs de la Bible, il tisse des liens étroits avec ses nouveaux voisins. Mais lorsqu’un jour Elia, l’aînée des enfants Gheorghiu, se présente à l’école couverte de bleus, l’alerte est donnée et la communauté villageoise se retourne complètement contre le mode d’éducation traditionnel des parents…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
     "seances": [
-      {
-        "heure": "23/12 13:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "23/12 15:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 16:30",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "23/12 18:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "23/12 18:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "23/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "24/12 13:00",
-        "cinema": "Aventure"
-      },
       {
         "heure": "24/12 15:20",
         "cinema": "Vendôme"
@@ -3886,7 +3810,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-188280/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 3985
+      "nb_notes_spectateurs": 3993
     }
   },
   {
@@ -3899,10 +3823,6 @@
     "synopsis": "Un chat se réveille dans un univers envahi par l’eau où toute vie humaine semble avoir disparu. Il trouve refuge sur un bateau avec un groupe d’autres animaux. Mais s’entendre avec eux s’avère un défi encore plus grand que de surmonter sa peur de l'eau ! Tous devront désormais apprendre à surmonter leurs différences et à s’adapter au nouveau monde qui s’impose à eux.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/66f37d8b-de9e-4f8f-a651-51eab44ecf00.png",
     "seances": [
-      {
-        "heure": "24/12 11:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "25/12 13:00",
         "cinema": "Palace"
@@ -4119,7 +4039,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-302474/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.2,
-      "nb_notes_spectateurs": 7184
+      "nb_notes_spectateurs": 7189
     }
   },
   {
@@ -4322,7 +4242,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000004528/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.8,
-      "nb_notes_spectateurs": 3548
+      "nb_notes_spectateurs": 3572
     }
   },
   {
@@ -4335,30 +4255,6 @@
     "synopsis": "Sylvester Stallone, jeune acteur fauché, écrit un scénario qu’un grand studio de cinéma veut lui acheter. Mais le comédien refuse de le vendre à moins de pouvoir jouer le rôle principal. Confronté à des refus à chaque étape, Stallone mise tout sur lui-même et s'obstine à vouloir incarner le personnage qui finira par changer le cours de sa vie à jamais – celui de Rocky Balboa.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/99d6bc9d-2036-4ddb-a9b9-216f00812572.jpg",
     "seances": [
-      {
-        "heure": "23/12 15:55",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 16:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "23/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "23/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "24/12 13:00",
-        "cinema": "Aventure"
-      },
       {
         "heure": "24/12 15:30",
         "cinema": "Vendôme"
@@ -4423,14 +4319,26 @@
     "allocine": {
       "allocine_id": "1000002678",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000002678/critiques/presse/",
-      "note_moyenne_presse": 3.7,
-      "nb_critiques_presse": 19,
+      "note_moyenne_presse": 3.8,
+      "nb_critiques_presse": 34,
       "critiques_presse": [
         {
           "titre_presse": "Le Journal du Dimanche",
           "note": 5.0,
           "auteur": "Stéphanie Belpêche",
           "citation": "Il s’agit d’un vrai feel good movie, aussi fédérateur que revigorant, portant aux nues des valeurs universelles comme l’abnégation, la persévérance, le dépassement de soi, l’humilité et la dignité."
+        },
+        {
+          "titre_presse": "Le Parisien",
+          "note": 5.0,
+          "auteur": "Renaud Baronian",
+          "citation": "Aussi drôle qu’émouvante, cette ode au cinéma des années 1970 bénéficie à la fois de la mise en scène remarquable de Peter Farrelly — le réalisateur, entre autres, de « Mary à tout prix » — et de l’interprétation exceptionnelle du jeune Anthony Ippolito dans le rôle de Stallone."
+        },
+        {
+          "titre_presse": "Libération",
+          "note": 5.0,
+          "auteur": "Lelo Jimmy Batista",
+          "citation": "Ni film-analyse, ni énième lettre d’amour au cinéma, \"I Play Rocky\" s’amuse avec ses poupées et ses petites voitures, de manière parfois brutale et pataude, là où d’autres se contentent d’admirer leurs vieux jouets soigneusement rangés derrière une vitrine. Salutaire retour en enfance."
         },
         {
           "titre_presse": "Mad Movies",
@@ -4463,6 +4371,24 @@
           "citation": "Un spectacle d'une grande efficacité, tant pour les fans que pour les profanes."
         },
         {
+          "titre_presse": "20 Minutes",
+          "note": 4.0,
+          "auteur": "Caroline Vié",
+          "citation": "C’est le « feel good movie » de cette fin d’année !"
+        },
+        {
+          "titre_presse": "CinemaTeaser",
+          "note": 4.0,
+          "auteur": "Emmanuelle Spadacenta",
+          "citation": "La genèse incroyable du chef-d’œuvre ROCKY racontée dans une comédie connivente. Ça fait du gringue aux fans (mais ça le fait très bien)."
+        },
+        {
+          "titre_presse": "Ecran Large",
+          "note": 4.0,
+          "auteur": "Déborah Lechner",
+          "citation": "\"I Play Rocky\" a quelque chose d’assez irrésistible pour quiconque s’est déjà intéressé à l’histoire de Stallone ou apprécie un minimum le film culte de 1976."
+        },
+        {
           "titre_presse": "Elle",
           "note": 4.0,
           "auteur": "La Rédaction",
@@ -4475,16 +4401,52 @@
           "citation": "I Play Rocky s'avère une véritable leçon sur le processus créatif au cinéma et sur les risques qu'il faut parfois prendre. Le récit est, par ailleurs, véritablement immersif grâce à la double reconstitution des décors de ces années 1970 et de ceux de la fiction dont il est question."
         },
         {
+          "titre_presse": "La Croix",
+          "note": 4.0,
+          "auteur": "Corinne Renou-Nativel",
+          "citation": "Peter Farrelly relate l’émouvante genèse du film Rocky, dont le scénariste, Sylvester Stallone, a tenu envers et contre tout à incarner le rôle-titre. Un récit sensible et intimiste."
+        },
+        {
+          "titre_presse": "La Tribune Dimanche",
+          "note": 4.0,
+          "auteur": "Marc-Aurèle Garreau",
+          "citation": "\"I Play Rocky\" est un feel-good movie imparable, une ode aux outsiders et un hommage touchant au film extraordinaire qu’il raconte."
+        },
+        {
           "titre_presse": "Les Echos",
           "note": 4.0,
           "auteur": "Adrien Gombeaud",
           "citation": "Qui connaît un peu l'histoire du cinéma de cette époque n'apprendra là rien de nouveau. « I Play Rocky » n'en est pas moins charmant. Sans prétention, avec de petits moyens et beaucoup de respect, ce projet renvoie Stallone à une échelle humaine."
         },
         {
+          "titre_presse": "Ouest France",
+          "note": 4.0,
+          "auteur": "Philippe Lemoine",
+          "citation": "Porté par la mythique musique de Bill Conti, on ressort de la salle gonflé à bloc et avec le sourire."
+        },
+        {
+          "titre_presse": "Paris Match",
+          "note": 4.0,
+          "auteur": "Fabrice Leclerc",
+          "citation": "Cette chronique d’un buté génial, Peter Farrelly la raconte avec une gourmandise cinéphile qui fait plaisir à voir. C’est passionnant, drôle, déchirant, vibrant (...)."
+        },
+        {
           "titre_presse": "Public",
           "note": 4.0,
           "auteur": "La rédaction",
           "citation": "Entre sacrifices, ambition et persévérance, ce biopic revient sur les coulisses de la naissance de l’un des personnages les plus mythiques du cinéma. Une véritable leçon de détermination !"
+        },
+        {
+          "titre_presse": "Télérama",
+          "note": 4.0,
+          "auteur": "Samuel Douhaire",
+          "citation": "En revisitant l’histoire et les coulisses du film écrit et réalisé par Sylvester Stallone, le réalisateur de “Green Book” met son sens de l’humour au service d’un monument d’Hollywood."
+        },
+        {
+          "titre_presse": "Version Femina",
+          "note": 4.0,
+          "auteur": "Hadrien Machart",
+          "citation": "Aux côtés d’AnnaSophia Robb et de Matt Dillon, Anthony Ippolito livre une performance remarquable dans ce film dont le souffle nous fait vibrer, entre nostalgie et émerveillement."
         },
         {
           "titre_presse": "Critikat.com",
@@ -4499,10 +4461,28 @@
           "citation": "Les fans du film Rocky aimeront sûrement ce récit de sa genèse, et le remarquable interprète qui incarne Sylvester Stallone jeune."
         },
         {
+          "titre_presse": "L'Obs",
+          "note": 3.0,
+          "auteur": "Guillaume Loison",
+          "citation": "Une manière de réenchanter la légende Stallone par un classicisme hollywoodien sans faille, c’est-à-dire un professionnalisme à tous crins (...)."
+        },
+        {
+          "titre_presse": "La Voix du Nord",
+          "note": 3.0,
+          "auteur": "Christophe Caron",
+          "citation": "Peter Farrelly raconte avec humour les coulisses d’un film devenu mythique. Fabuleux Anthony Ippolito, interprète de Sylvester Stallone dans cette fiction qui aurait mérité une identité plus forte."
+        },
+        {
           "titre_presse": "Les Fiches du Cinéma",
           "note": 3.0,
           "auteur": "Nicolas Marcadé",
           "citation": "Entre biopic et making-of, le film de Peter Farrelly, s’il ne brille pas par son audace, séduit par sa tendresse et son honnêteté."
+        },
+        {
+          "titre_presse": "Nice-Matin",
+          "note": 3.0,
+          "auteur": "Cédric Coppola",
+          "citation": "\"I Play Rocky\" possède un autre atout poids lourd dans son gant, en la présence d’Anthony Ippolito. L’acteur est criant de vérité et redonne littéralement une seconde jeunesse au natif de Hell’s Kitchen."
         },
         {
           "titre_presse": "Positif",
@@ -4535,6 +4515,12 @@
           "citation": "Peter Farrelly, passé sous les radars depuis les Oscars de Green Book (2018), tire de cette inspirante trajectoire un récit paresseux, qui déroule la genèse du film puis son tournage périlleux à coups de coïncidences miraculeuses et de ficelles psychologisantes. La seule vraie curiosité d’I Play Rocky tient à son acteur principal, Anthony Ippolito."
         },
         {
+          "titre_presse": "Le Monde",
+          "note": 2.0,
+          "auteur": "Jacques Mandelbaum",
+          "citation": "\"I Play Rocky\", film passablement académique (...) marche fièrement sur ses deux béquilles : un acteur de composition correct et une équipe cosmétique fortiche."
+        },
+        {
           "titre_presse": "Les Inrockuptibles",
           "note": 2.0,
           "auteur": "Jacky Goldberg",
@@ -4542,8 +4528,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000002678/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 178
+      "note_moyenne_spectateurs": 4.4,
+      "nb_notes_spectateurs": 385
     }
   },
   {
@@ -4585,47 +4571,44 @@
     "allocine": {
       "allocine_id": "274111",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-274111/critiques/presse/",
-      "note_moyenne_presse": 3.0,
-      "nb_critiques_presse": 1,
+      "note_moyenne_presse": 3.2,
+      "nb_critiques_presse": 9,
       "critiques_presse": [
         {
-          "titre_presse": "Libération",
-          "note": 3.0,
-          "auteur": "Jérémy Piette",
-          "citation": "Malgré une intrigue insignifiante, l’ultime opus de la saga au milieu de la jungle, porté par un génial Dwayne Johnson, se révèle malin et joyeusement bouffon."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-274111/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 72
-    }
-  },
-  {
-    "titre": "Jumanji: open world",
-    "annee": 2026,
-    "duree_minutes": 126,
-    "realisateurs": [
-      "Jake Kasdan"
-    ],
-    "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/4c5e14da-35f0-42db-b669-42c8facb11ac.jpg",
-    "seances": [
-      {
-        "heure": "26/12 20:30",
-        "cinema": "Le Stockel"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "274111",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-274111/critiques/presse/",
-      "note_moyenne_presse": 3.2,
-      "nb_critiques_presse": 4,
-      "critiques_presse": [
+          "titre_presse": "Le Journal du Geek",
+          "note": 4.0,
+          "auteur": "Elisa Rahouadj",
+          "citation": "Le chaos promis est finalement plus sage que prévu, mais on ne boude pas le plaisir de retrouver une vraie bonne comédie de Noël au pied du sapin cette année. Une belle conclusion pour une saga qui aura eu le mérite de tout donner."
+        },
+        {
+          "titre_presse": "Le Parisien",
+          "note": 4.0,
+          "auteur": "Catherine Balle",
+          "citation": "Un peu long (2h01) mais réjouissant, ce dernier volet n’oublie pas de glisser au passage quelques petites leçons de morale."
+        },
         {
           "titre_presse": "Public",
           "note": 4.0,
           "auteur": "La rédaction",
           "citation": "Entre situations rocambolesques, action spectaculaire et humour déjanté, cette ultime aventure promet de faire vibrer les salles pendant les vacances de Noël !"
+        },
+        {
+          "titre_presse": "20 Minutes",
+          "note": 3.0,
+          "auteur": "Caroline Vié",
+          "citation": "Tous les comédiens grimacent tant et plus et certains changements d’avatars ne sont pas des plus heureux. On concède à tout le monde le mérite d’avoir tenté de se renouveler."
+        },
+        {
+          "titre_presse": "Dernières Nouvelles d'Alsace",
+          "note": 3.0,
+          "auteur": "Thibault Liessi",
+          "citation": "Un film d’action certes drôle et divertissant, mais rarement mémorable."
+        },
+        {
+          "titre_presse": "Le Dauphiné Libéré",
+          "note": 3.0,
+          "auteur": "Thibault Liessi",
+          "citation": "Troisième et ultime volet du \"Jumanji\" version jeu vidéo, \"Bienvenue dans notre monde\" est certes drôle et divertissant, mais rarement mémorable."
         },
         {
           "titre_presse": "Libération",
@@ -4647,8 +4630,89 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-274111/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.8,
-      "nb_notes_spectateurs": 74
+      "note_moyenne_spectateurs": 3.3,
+      "nb_notes_spectateurs": 157
+    }
+  },
+  {
+    "titre": "Jumanji: open world",
+    "annee": 2026,
+    "duree_minutes": 126,
+    "realisateurs": [
+      "Jake Kasdan"
+    ],
+    "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/4c5e14da-35f0-42db-b669-42c8facb11ac.jpg",
+    "seances": [
+      {
+        "heure": "26/12 20:30",
+        "cinema": "Le Stockel"
+      }
+    ],
+    "allocine": {
+      "allocine_id": "274111",
+      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-274111/critiques/presse/",
+      "note_moyenne_presse": 3.2,
+      "nb_critiques_presse": 9,
+      "critiques_presse": [
+        {
+          "titre_presse": "Le Journal du Geek",
+          "note": 4.0,
+          "auteur": "Elisa Rahouadj",
+          "citation": "Le chaos promis est finalement plus sage que prévu, mais on ne boude pas le plaisir de retrouver une vraie bonne comédie de Noël au pied du sapin cette année. Une belle conclusion pour une saga qui aura eu le mérite de tout donner."
+        },
+        {
+          "titre_presse": "Le Parisien",
+          "note": 4.0,
+          "auteur": "Catherine Balle",
+          "citation": "Un peu long (2h01) mais réjouissant, ce dernier volet n’oublie pas de glisser au passage quelques petites leçons de morale."
+        },
+        {
+          "titre_presse": "Public",
+          "note": 4.0,
+          "auteur": "La rédaction",
+          "citation": "Entre situations rocambolesques, action spectaculaire et humour déjanté, cette ultime aventure promet de faire vibrer les salles pendant les vacances de Noël !"
+        },
+        {
+          "titre_presse": "20 Minutes",
+          "note": 3.0,
+          "auteur": "Caroline Vié",
+          "citation": "Tous les comédiens grimacent tant et plus et certains changements d’avatars ne sont pas des plus heureux. On concède à tout le monde le mérite d’avoir tenté de se renouveler."
+        },
+        {
+          "titre_presse": "Dernières Nouvelles d'Alsace",
+          "note": 3.0,
+          "auteur": "Thibault Liessi",
+          "citation": "Un film d’action certes drôle et divertissant, mais rarement mémorable."
+        },
+        {
+          "titre_presse": "Le Dauphiné Libéré",
+          "note": 3.0,
+          "auteur": "Thibault Liessi",
+          "citation": "Troisième et ultime volet du \"Jumanji\" version jeu vidéo, \"Bienvenue dans notre monde\" est certes drôle et divertissant, mais rarement mémorable."
+        },
+        {
+          "titre_presse": "Libération",
+          "note": 3.0,
+          "auteur": "Jérémy Piette",
+          "citation": "Malgré une intrigue insignifiante, l’ultime opus de la saga au milieu de la jungle, porté par un génial Dwayne Johnson, se révèle malin et joyeusement bouffon."
+        },
+        {
+          "titre_presse": "Télérama",
+          "note": 3.0,
+          "auteur": "Augustin Pietron-Locatelli",
+          "citation": "Sans renouveler aucunement la formule, ce “Jumanji” nouveau (le 4ᵉ, en comptant celui de Robin Williams) amuse toujours autant en tant que film d’aventures familial à l’ancienne."
+        },
+        {
+          "titre_presse": "Ecran Large",
+          "note": 2.0,
+          "auteur": "Antoine Desrues",
+          "citation": "Après cette trilogie sans idées et l’horrible \"Red One\", il s’agirait d’arrêter de donner du boulot à Jake Kasdan, qui nous a suffisamment prouvé ne pas avoir le talent de son père Lawrence."
+        }
+      ],
+      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-274111/critiques/spectateurs/",
+      "note_moyenne_spectateurs": 3.3,
+      "nb_notes_spectateurs": 157
     }
   },
   {
@@ -4729,7 +4793,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-8488/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 74859
+      "nb_notes_spectateurs": 74864
     }
   },
   {
@@ -5071,7 +5135,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-318225/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 2646
+      "nb_notes_spectateurs": 2650
     }
   },
   {
@@ -5085,42 +5149,6 @@
     "synopsis": "Espagne, 1932, 1937, 2017. À trois époques différentes, trois hommes vivent leur homosexualité dans une société qui ne leur laisse pas toujours la même liberté. Leurs histoires se répondent à travers le temps, liées par la douleur, le désir et la mémoire. Inspiré d’une œuvre inachevée de Federico García Lorca, le film en prolonge l’univers dans une fresque queer, romanesque et poétique où les époques se confondent et les amours que l’Histoire a voulu effacer continuent de résonner. Un film incontournable de Los Javis, figures majeures du cinéma queer espagnol contemporain.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/11b4ebb7-fa7a-4938-864c-bb0a4e7d2244.jpeg",
     "seances": [
-      {
-        "heure": "23/12 14:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "23/12 16:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 18:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "23/12 19:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 20:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "23/12 20:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "23/12 20:40",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "24/12 12:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "24/12 13:00",
-        "cinema": "Galeries"
-      },
       {
         "heure": "24/12 15:10",
         "cinema": "Vendôme"
@@ -5591,7 +5619,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000024810/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 1233
+      "nb_notes_spectateurs": 1368
     }
   },
   {
@@ -5622,14 +5650,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
     "seances": [
       {
-        "heure": "23/12 13:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "24/12 11:00",
-        "cinema": "Galeries"
-      },
-      {
         "heure": "28/12 11:45",
         "cinema": "Galeries"
       }
@@ -5646,30 +5666,6 @@
     "synopsis": "1943. Les Nazis occupent la Belgique et confisquent le quotidien national Le Soir à ses propriétaires pour en faire leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir. Le même papier, le même titre, le même format, mais truffé d'articles ridiculisant l'occupant ? Ceci est la folle aventure et l'histoire vraie du faux numéro d’un vrai journal…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
-      {
-        "heure": "23/12 15:20",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "23/12 15:55",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "23/12 17:45",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "23/12 18:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "23/12 18:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "23/12 18:45",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "24/12 15:45",
         "cinema": "Vendôme"
@@ -5828,10 +5824,6 @@
     "synopsis": "Lucy se sent comme étrangère parmi les siens. Ses dons extraordinaires et son étrange chevelure blanche suscitent la méfiance et l’hostilité des gens du village. Aidée de Milly, petite fille qu'elle seule peut voir, Lucy embarque dans une grande aventure pour percer le secret de ses mystérieux pouvoirs. Adapté du roman « Listen to the Moon » de l’auteur à succès britannique Michael Morpurgo.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/07c9af04-e663-4178-8c9a-351c619cf949.jpg",
     "seances": [
-      {
-        "heure": "23/12 14:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "25/12 13:30",
         "cinema": "Galeries"
@@ -6010,7 +6002,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000012316/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.5,
-      "nb_notes_spectateurs": 446
+      "nb_notes_spectateurs": 447
     }
   },
   {
@@ -6023,18 +6015,6 @@
     "synopsis": "À l’approche des fêtes et au cœur de l’hiver, Ernest et Célestine nous entraînent dans une série d’aventures tendres, drôles et poétiques. Entre paysages enneigés, préparatifs de Noël, rencontres inattendues et moments de partage, les deux inséparables amis découvrent que la magie de cette saison se cache souvent dans les petites choses du quotidien. Au fil de six histoires pleines de douceur, ils célèbrent l’amitié, la solidarité et l’émerveillement.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
-      {
-        "heure": "23/12 14:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "24/12 10:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "24/12 10:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "24/12 13:35",
         "cinema": "Le Stockel"
@@ -6155,7 +6135,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000041096/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.0,
-      "nb_notes_spectateurs": 31
+      "nb_notes_spectateurs": 32
     }
   },
   {
@@ -6269,7 +6249,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1617/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 8192
+      "nb_notes_spectateurs": 8194
     }
   },
   {
@@ -6282,14 +6262,6 @@
     "synopsis": "Mars 1978, dans les faubourgs de Nantes. C’est aujourd’hui qu’on marie Jacques, le petit dernier de la fratrie Puig. Banni de la famille, le père n’assiste pas aux noces. Les frères et sœurs sont en revanche tous et toutes là, heureux·ses de se retrouver. Entre Jacques et Martine, c’est un mariage d’amour. Mais l’amour peut-il sauver des blessures de l’enfance ?",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c04c6292-ee59-422a-819b-d13042562735.jpg",
     "seances": [
-      {
-        "heure": "23/12 21:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "24/12 11:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "25/12 21:15",
         "cinema": "Palace"
@@ -6542,7 +6514,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000033622/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.2,
-      "nb_notes_spectateurs": 1069
+      "nb_notes_spectateurs": 1093
     }
   },
   {
@@ -6555,10 +6527,6 @@
     "synopsis": "Couronné d’un Grand Prix au dernier Festival de Cannes, Minotaur entremêle le récit d’un adultère bourgeois à celui de la décadence des oligarques à l’aube de la guerre en Ukraine. Le dissident russe Zviaguintsev signe un film glaçant, à la mise en scène millimétrée, et dresse un constat terrible sur notre époque.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
-      {
-        "heure": "23/12 17:20",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "25/12 15:45",
         "cinema": "Vendôme"
@@ -6829,7 +6797,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000022205/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 1711
+      "nb_notes_spectateurs": 1713
     }
   },
   {
@@ -6843,18 +6811,6 @@
     "synopsis": "À l'aube de leur dernière année de lycée, Minnie vit dans l'ombre de Callie, sa meilleure amie, solaire et populaire. Lorsque celle-ci meurt brutalement dans un accident, Minnie se retrouve sans repères. Elle se rapproche alors de Helen, la mère de Callie, pianiste classique qui lui propose de l'entraîner pour le cabaret organisé par son lycée en l'honneur de Callie. Entre deuil, nouveaux désirs, différences de classe et besoin de s'inventer loin de celle qu'elle a perdue, Mouse raconte avec délicatesse une adolescente qui apprend à devenir elle-même.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1c2ec0f5-5f27-4e30-b46a-f4d2e26ecb87.jpg",
     "seances": [
-      {
-        "heure": "23/12 14:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "23/12 21:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "24/12 12:40",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "25/12 14:20",
         "cinema": "Aventure"
@@ -6909,10 +6865,6 @@
     "synopsis": "Deux pré-adolescents ont vécu un événement surnaturel, qui plus tard influence leurs vies. L’un devient un prostitué se lançant dans une vie d’aventures sexuelles, tandis que l’autre se recule dans le fantasme d’un enlèvement extraterrestre. Le style brutal de sincérité d’Araki, dans un film bouleversant qui traite de front l’impact considérable dont les gens apprennent à gérer un passé douloureux et les défenses qu’ils ont construites pour protéger des secrets potentiellement dévastateurs.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/505dcc1f-6329-4bae-bb0c-4ccf21ee776a.jpg",
     "seances": [
-      {
-        "heure": "23/12 18:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "24/12 17:00",
         "cinema": "Palace"
@@ -7085,238 +7037,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-59125/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 6234
-    }
-  },
-  {
-    "titre": "Nine",
-    "annee": 2009,
-    "duree_minutes": 118,
-    "realisateurs": [
-      "Rob Marshall"
-    ],
-    "synopsis": "Guido Contini, un réalisateur arrogant et égocentrique, peine à trouver un sens, un objectif et un scénario pour son nouveau projet cinématographique. À une semaine seulement du début du tournage, il cherche désespérément des réponses et de l’inspiration auprès de son épouse, de sa maîtresse, de sa muse et de sa mère.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e2c4a7b4-4cfb-4332-8964-e6d7ed9b6730.jpg",
-    "seances": [
-      {
-        "heure": "23/12 20:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "298024",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-298024/critiques/presse/",
-      "note_moyenne_presse": 3.9,
-      "nb_critiques_presse": 34,
-      "critiques_presse": [
-        {
-          "titre_presse": "CinemaTeaser",
-          "note": 5.0,
-          "auteur": "Renan Cros",
-          "citation": "Tour de magie de cinéma, WILD HORSE NINE nous trimballe entre comédie, mélancolie et thriller avec une virtuosité imparable. Du grand art."
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 5.0,
-          "auteur": "S. B.",
-          "citation": "Produit par Pablo Larraín, un classique instantané en route pour les Oscars."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 5.0,
-          "auteur": "Renaud Baronian",
-          "citation": "Une pépite de haut niveau."
-        },
-        {
-          "titre_presse": "Positif",
-          "note": 5.0,
-          "auteur": "Jean-Dominique Nuttens",
-          "citation": "Le premier des talents de Martin McDonagh (…) réside dans sa capacité à donner vie à des personnages cabossés, ou bien fêlés, ou bien les deux à la fois, qui souffrent ou qui font le mal, ou bien les deux à la fois. (…) Derrière l’humour féroce émerge une dimension métaphysique, et le mélange si caractéristique des contraires évoque parfois l’art de Shakespeare."
-        },
-        {
-          "titre_presse": "Télé 7 Jours",
-          "note": 5.0,
-          "auteur": "J.B.",
-          "citation": "Un bijou où les punchline et les flingues ne font pas de quartiers."
-        },
-        {
-          "titre_presse": "Abus de Ciné",
-          "note": 4.0,
-          "auteur": "Olivier Bachelard",
-          "citation": "Marque de fabrique de Martin McDonagh, les dialogues, dont le tandem Malkovich / Sam Rockwell s’empare avec délectation, recèlent une noirceur qui contraste avec les espaces ouverts et lumineux de l'île. [...] Un requiem délicieusement cynique par un auteur habitué à l'humour noir."
-        },
-        {
-          "titre_presse": "Culturopoing.com",
-          "note": 4.0,
-          "auteur": "Dora Seknadji",
-          "citation": "McDonagh excelle dans sa capacité à faire surgir le comique des situations les plus tragiques. Fidèle à sa singularité, son écriture trouve l’équilibre parfait entre ces deux registres. La gravité des événements n’entrave jamais la drôlerie des dialogues, et le rire n’atténue en rien la violence du récit."
-        },
-        {
-          "titre_presse": "Dernières Nouvelles d'Alsace",
-          "note": 4.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "L’intrigue va et vient entre le film politique, l’espionnage vintage, le thriller sanglant, la comédie rosse, le drame personnel, le conte fantastique. Divers sans se disperser, le scénario garde sa cohérence, sa ligne narrative, l’œil droit sur ses personnages, aussi brillamment écrits qu’incarnés."
-        },
-        {
-          "titre_presse": "Ecran Large",
-          "note": 4.0,
-          "auteur": "Antoine Desrues",
-          "citation": "S’il étonne moins que Les Banshees d’Inisherin, Wild Horse Nine rappelle une nouvelle fois tout le talent d’écriture de Martin McDonagh, et sa manière de transformer un microcosme en métaphore géopolitique grinçante."
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 4.0,
-          "auteur": "Michaël Mélinard",
-          "citation": "Un long-métrage aux dialogues ciselés qui mêle humour noir et violence dans les splendides paysages volcaniques de Rapa Nui."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 4.0,
-          "auteur": "Nicolas Schaller",
-          "citation": "Derrière la charge sans sommation contre l’impérialisme américain se dessine, comme toujours chez lui, le récit d’une amitié contrariée. Il est porté par deux comédiens fabuleux, Sam Rockwell et John Malkovich, lauréat à Venise d’un prix du meilleur acteur qui aurait dû également couronner son partenaire."
-        },
-        {
-          "titre_presse": "La Croix",
-          "note": 4.0,
-          "auteur": "Céline Rouden",
-          "citation": "Une comédie noire et corrosive signée par le réalisateur de 3 Billboards."
-        },
-        {
-          "titre_presse": "La Voix du Nord",
-          "note": 4.0,
-          "auteur": "Christophe Caron",
-          "citation": "Deux agents de la CIA initialement missionnés pour déstabiliser le Chili d’Allende en 1973 errent sur l’île de Pâques, pour une mission aux contours flous. En fait un voyage intérieur drôle, rédempteur et particulièrement émouvant."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 4.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "Wild Horse Nine présente des similitudes avec un autre film de McDonagh, Bons Baisers de Bruges (2008) et son tueur suicidaire."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 4.0,
-          "auteur": "J. Ma.",
-          "citation": "Facture pop seventies, couleurs chaudes, tribulation déphasée de deux salopards, décor de bout du monde. On est ici dans une esthétique qui se veut à la confluence de Jim Jarmusch et des frères Coen."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 4.0,
-          "auteur": "Jean Luc Wachthausen",
-          "citation": "Le résultat est grinçant, drôle, déstabilisant."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 4.0,
-          "auteur": "Adrien Gombeaud",
-          "citation": "Dans les années 1970, deux assassins de la CIA sévissent aux antipodes. « Wild Horse Nine » marque le retour en force du réalisateur des « Banshees d'Inisherin » avec une comédie noire et un brûlot historique ravageur, porté par un John Malkovich des grands jours."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 4.0,
-          "auteur": "Michael Ghennam",
-          "citation": "Farce noire ultra grinçante, Wild Horse Nine scrute l’âme d’un assassin usé pour mieux brocarder les ingérences américaines."
-        },
-        {
-          "titre_presse": "Nice-Matin",
-          "note": 4.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Un film inventif, mordant et percutant, qui parvient à troubler le spectateur et à le surprendre grâce à une succession d’idées plus brillantes les unes que les autres."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 4.0,
-          "auteur": "Philippe Lemoine",
-          "citation": "John Malkovich est magistral."
-        },
-        {
-          "titre_presse": "Paris Match",
-          "note": 4.0,
-          "auteur": "Yannick Vély",
-          "citation": "Toujours aussi inspiré, Martin McDonagh (« Les Banshees d'Inisherin ») fustige l'impérialisme américain tout en contant une formidable histoire d'amitié."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 4.0,
-          "auteur": "Frédéric Foubert",
-          "citation": "Ce nouveau film, de fait, ne réconciliera pas avec le cinéaste anglo-irlandais ceux qui sont allergiques à son style théâtral, ses dialogues très écrits, son goût pour les performances d’acteurs légèrement over the top. Les autres, ceux qui au contraire apprécient ça, ce théâtre de l’absurde saupoudré de frissons néo-noir et de commentaire politique, quelque part entre Pinter et les Coen, ceux-là, donc, peuvent commencer à se lécher les babines."
-        },
-        {
-          "titre_presse": "Rolling Stone",
-          "note": 4.0,
-          "auteur": "Xavier Bonnet",
-          "citation": "Polar, thriller historique, comédie burlesque, drame humain, Wild Horse Nine prend un malin plaisir à cocher toutes les cases, à brouiller les pistes que croit pouvoir emprunter son spectateur."
-        },
-        {
-          "titre_presse": "Sud Ouest",
-          "note": 4.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Dans la peau d’un agent de la CIA qui se rend sur l’île de Pâques en compagnie de son meilleur ami, campé par un formidable Sam Rockwell, John Malkovich fait ressortir toute l’ambiguïté de son personnage."
-        },
-        {
-          "titre_presse": "Télé Loisirs",
-          "note": 4.0,
-          "auteur": "M.L.",
-          "citation": "Un buddy movie souvent hilarant."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 4.0,
-          "auteur": "Jacques Morice",
-          "citation": "Un périple caustique signé de I’Irlandais Martin McDonagh, porté par un duo d’acteurs savoureux."
-        },
-        {
-          "titre_presse": "Version Femina",
-          "note": 4.0,
-          "auteur": "Hadrien Machart",
-          "citation": "Comme à son habitude, le talentueux Martin McDonagh a su installer une intrigue palpitante dans des décors à couper le souffle. Nourrissant son film de dialogues ciselés, il livre une partition enlevée qu’il confie à des interprètes de haut vol."
-        },
-        {
-          "titre_presse": "Voici",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Wild Horse Nine est peut-être le meilleur film de Martin McDonagh, notamment grâce à la prestation hilarante et poignante de John Malkovich."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 3.0,
-          "auteur": "Etienne Sorin",
-          "citation": "Le réalisateur irlandais met en scène John Malkovich et Sam Rockwell en agents de la CIA en bout de course, et s’enlise dans une méditation balourde sur l’existence."
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 3.0,
-          "auteur": "Théo Ribeton",
-          "citation": "Des tueurs mélancoliques, un décor touristique et singulier : Martin McDonagh retrouve la formule de ses débuts avec une certaine maestria, néanmoins bien quadrillée."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 3.0,
-          "auteur": "Robin Berthelot",
-          "citation": "Quelque part entre un vaudeville et une odyssée criminelle à la Coen, un film d’espionnage aussi poilant qu’étonnant. Anti-héros de ce voyage sans retour au Chili, John Malkovich a mangé du lion."
-        },
-        {
-          "titre_presse": "Critikat.com",
-          "note": 2.0,
-          "auteur": "Josué Morel",
-          "citation": "Si Wild Horse Nine ne tourne pas le dos aux lourdeurs du cinéma de McDonagh, il a tout de même le mérite de renfermer un beau portrait de John Malkovich."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 2.0,
-          "auteur": "Clément Colliaux",
-          "citation": "Martin McDonagh filme deux agents de la CIA des années 70 réunis sur l’île de Paques dans une comédie de vieux briscards balourde, qui révèle vite ses limites."
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 1.0,
-          "auteur": "Marcos Uzal",
-          "citation": "Wild Horse Nine fit son effet à la Mostra, et il le fera sans doute encore à sa sortie, pour son petit talent d’écriture reposant sur des facilités et des mécanismes répétitifs, servis par des acteurs qui en font des tonnes. Tout cela en ferait un simple film de petit malin, d’abord amusant puis vite pénible, s’il n’était politiquement assez abject."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-298024/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 2981
+      "nb_notes_spectateurs": 6245
     }
   },
   {
@@ -7605,7 +7326,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000014559/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 2714
+      "nb_notes_spectateurs": 2773
     }
   },
   {
@@ -7633,10 +7354,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/21f9f8a5-c5a3-463a-a7a2-4dfb3e466f53.jpeg",
     "seances": [
-      {
-        "heure": "24/12 12:00",
-        "cinema": "Galeries"
-      },
       {
         "heure": "26/12 10:15",
         "cinema": "Galeries"
@@ -7697,10 +7414,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d38e0cb9-0872-4e14-a49a-917752ed054b.jpeg",
     "seances": [
       {
-        "heure": "24/12 12:20",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "25/12 13:00",
         "cinema": "Aventure"
       },
@@ -7714,63 +7427,6 @@
       }
     ],
     "allocine": null
-  },
-  {
-    "titre": "Rocky",
-    "annee": 1976,
-    "duree_minutes": 120,
-    "realisateurs": [
-      "John G. Avildsen"
-    ],
-    "synopsis": "Rocky Balboa est un boxeur des salles de Philadelphie dont la carrière semble au point mort. Mais, par un heureux hasard, il se retrouve sur le ring face au champion du monde des poids lourds ; Rocky comprend alors qu'il s'agit de sa chance unique de percer — une occasion en or, qui ne se présentera qu'une fois dans sa vie, d'aller jusqu'au bout et de sortir vainqueur !",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e578107f-e568-4420-bbfe-2afaccde13ba.jpg",
-    "seances": [
-      {
-        "heure": "23/12 21:20",
-        "cinema": "Aventure"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "28251",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-28251/critiques/presse/",
-      "note_moyenne_presse": 2.8,
-      "nb_critiques_presse": 5,
-      "critiques_presse": [
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "Michel Mohrt",
-          "citation": "Le match nous tient en haleine, nous y participons, nous souffrons avec Rocky et le suspense est efficace jusqu’au bout.  Le Figaro, 30 mars 77"
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 4.0,
-          "auteur": "Jacques Meillant",
-          "citation": "D’un récit intimiste dans sa première partie, Avildsen et Stallone font, peu à peu, un grand ballet dont le rythme monte jusqu’au sommet qu’est le combat de boxe. Télérama, 30 mars 77"
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 3.0,
-          "auteur": "Gilbert Rochu",
-          "citation": "Plus ironique que critique, le film touche par une certaine sincérité. Libération, 4 avril 77"
-        },
-        {
-          "titre_presse": "Positif",
-          "note": 2.0,
-          "auteur": "Olivier Eyquem",
-          "citation": "Film obstinément linéaire, \"Rocky\" (…) se situe constamment dans l'entre-deux du possible, et l'on y prend soin d'effacer tout ce qui pourrait dramatiser et faire pencher le propos vers une affirmation trop décidée. Positif 194, juin 77"
-        },
-        {
-          "titre_presse": "Charlie Hebdo",
-          "note": 1.0,
-          "auteur": "La rédaction",
-          "citation": "Trois Oscars pour cette merde (si peu sournoisement) raciste dont la grande audace consiste à doter un vague mafioso de trentième ordre de toute l’ardeur des pionniers de la libre entreprise.  Charlie Hebdo, 7 avril 77"
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-28251/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 31820
-    }
   },
   {
     "titre": "Sanshō dayū (Sansho the Bailiff)",
@@ -7987,64 +7643,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000022114/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.3,
-      "nb_notes_spectateurs": 688
-    }
-  },
-  {
-    "titre": "Some Like It Hot",
-    "annee": 1959,
-    "duree_minutes": 121,
-    "realisateurs": [
-      "Billy Wilder"
-    ],
-    "synopsis": "Après que deux musiciens masculins ont été témoins d'une attaque de la mafia, ils fuient l'État à bord d'un groupe entièrement féminin déguisé en femme, mais d'autres complications surviennent.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/4653a982-3faa-4d8b-ab5e-f04cf006a7ae.jpg",
-    "seances": [
-      {
-        "heure": "23/12 21:15",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "26186",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-26186/critiques/presse/",
-      "note_moyenne_presse": 3.2,
-      "nb_critiques_presse": 5,
-      "critiques_presse": [
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 5.0,
-          "auteur": "Jacques Doniol-Valcroze",
-          "citation": "J’ai trouvé ce film fin, subtil, aigu, séduisant, admirablement dirigé et réalisé… N°101 -Novembre 1959"
-        },
-        {
-          "titre_presse": "Positif",
-          "note": 5.0,
-          "auteur": "Yves Alix",
-          "citation": "(…) la dernière pirouette, la plus audacieuse, pour faire redoubler les rires, met le film entier cul par-dessus tête. N°336 - février 1989"
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 4.0,
-          "auteur": "Samuel Lachize",
-          "citation": "Billy Wilder enfile de gros sabots et entre délibérément dans un magazine de porcelaine, pour tout casser, ce qui fait beaucoup rire. 03/10/1959"
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 1.0,
-          "auteur": "Yvonne Baby",
-          "citation": "Billy Wilder s’est borné à régler habilement les vieux ressorts d’une mécanique à effets sans craindre les situations équivoques, le comique de boulevard, le mauvais goût et les pires clichés. 20/09/1959"
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 1.0,
-          "auteur": "Jeander",
-          "citation": "A vouloir trop « chauffer » le spectateur on finit par faire claquer sa « résistance ». (…) Nous avons échappé au court-circuit d’extrême justesse. 05/10/1959"
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-26186/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 13473
+      "nb_notes_spectateurs": 692
     }
   },
   {
@@ -8057,10 +7656,6 @@
     "synopsis": "Directrice d’un établissement pour personnes âgées, Marie-Lou s’efforce d’instaurer une philosophie de prise en charge innovante, fondée sur l’écoute et le respect de la dignité des résidents, malgré les résistances d’une partie de son personnel. Sa rencontre avec Mari, une metteuse en scène japonaise confrontée à un cancer, va profondément infléchir son parcours. En nouant une amitié profonde et solidaire, les deux femmes unissent leurs forces dans un combat commun : rendre possible ce qui semblait impossible.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
     "seances": [
-      {
-        "heure": "23/12 13:30",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "25/12 13:30",
         "cinema": "Vendôme"
@@ -8321,69 +7916,6 @@
     }
   },
   {
-    "titre": "Star Wars: Episode IV - A New Hope",
-    "annee": 1977,
-    "duree_minutes": 119,
-    "realisateurs": [
-      "George Lucas"
-    ],
-    "synopsis": "Luke Skywalker travaille dans la ferme de son oncle et de sa tante sur la planète Tatooine. Lorsque ces derniers sont tués par les forces impériales, Luke rejoint un groupe de rebelles qui luttent contre la tyrannie de l’Empereur et du maléfique Dark Vador. Luke, la princesse Leia, Han Solo et les autres rebelles tentent de détruire l’Étoile de la Mort, la nouvelle arme de l’Empereur.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3667e147-c18c-4f47-9a42-66255410c018.jpg",
-    "seances": [
-      {
-        "heure": "23/12 19:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "25801",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-25801/critiques/presse/",
-      "note_moyenne_presse": 4.8,
-      "nb_critiques_presse": 6,
-      "critiques_presse": [
-        {
-          "titre_presse": "France Soir",
-          "note": 5.0,
-          "auteur": "Robert Chazal",
-          "citation": "\"La Guerre des Etoiles\", c'est le retour au cinéma de grand divertissement, mais cette fois c'est le film tout entier qui en est la star. 12/09/1977"
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 5.0,
-          "auteur": "Louis Marcorelles",
-          "citation": "Techniquement (…) la Guerre des étoiles est une merveille, coupe le souffle, supprime toute résistance chez le spectatuer (…) 25/08/1977"
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 5.0,
-          "auteur": "Gilbert Rochu",
-          "citation": "La Guerre des étoiles, c'est (…) sans aucun sens péjoratif, le conte de fées de la culture de drug-store. 16-10-1977"
-        },
-        {
-          "titre_presse": "Positif",
-          "note": 5.0,
-          "auteur": "Robert Benayoun",
-          "citation": "(…) la débauche de trouvailles, divertissantes ou captivantes, fait de ce protype exemplaire un triomphe de l'imaginaire sur celluloïd. N°197, septembre 1977"
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 5.0,
-          "auteur": "Gilbert Salachas",
-          "citation": "Ce qui fait le charme de La Guerre des étoiles, c'est l'accumulation, la profusion, la surenchère. 19/10/1977"
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 4.0,
-          "auteur": "Serge Le Péron",
-          "citation": "L'ensemble s'il fonctionne admirablement (...), laisse l'amateur de fiction sur sa faim (…) N°283-décembre 1977"
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-25801/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.4,
-      "nb_notes_spectateurs": 81648
-    }
-  },
-  {
     "titre": "Star Wars: Episode V - The Empire Strikes Back",
     "annee": 1980,
     "duree_minutes": 123,
@@ -8395,6 +7927,10 @@
     "seances": [
       {
         "heure": "26/12 17:00",
+        "cinema": "Cinematek"
+      },
+      {
+        "heure": "30/12 19:00",
         "cinema": "Cinematek"
       }
     ],
@@ -8437,7 +7973,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-25802/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.5,
-      "nb_notes_spectateurs": 83990
+      "nb_notes_spectateurs": 83995
     }
   },
   {
@@ -8492,7 +8028,16 @@
         "cinema": "Palace"
       }
     ],
-    "allocine": null
+    "allocine": {
+      "allocine_id": "1000054913",
+      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000054913/critiques/presse/",
+      "note_moyenne_presse": null,
+      "nb_critiques_presse": 0,
+      "critiques_presse": [],
+      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000054913/critiques/spectateurs/",
+      "note_moyenne_spectateurs": null,
+      "nb_notes_spectateurs": null
+    }
   },
   {
     "titre": "The Discovery + Greed",
@@ -8596,7 +8141,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-2402/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 39606
+      "nb_notes_spectateurs": 39607
     }
   },
   {
@@ -8659,7 +8204,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-27633/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.2,
-      "nb_notes_spectateurs": 48983
+      "nb_notes_spectateurs": 48984
     }
   },
   {
@@ -8884,7 +8429,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-3942/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 31401
+      "nb_notes_spectateurs": 31402
     }
   },
   {
@@ -9094,7 +8639,7 @@
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-55142/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 1460
+      "nb_notes_spectateurs": 1463
     }
   },
   {
@@ -9142,14 +8687,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
       {
-        "heure": "23/12 20:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "24/12 12:45",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "24/12 16:15",
         "cinema": "Cineflagey"
       },
@@ -9184,6 +8721,10 @@
       {
         "heure": "27/12 19:45",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "27/12 21:20",
+        "cinema": "Aventure"
       },
       {
         "heure": "28/12 12:10",
@@ -9419,7 +8960,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-298024/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 2981
+      "nb_notes_spectateurs": 2990
     }
   },
   {
@@ -9432,18 +8973,6 @@
     "synopsis": "Lorsque Mac, nourrisson et petit frère de Prue McKeel, est enlevé et emmené dans la forêt par une horde de corbeaux, elle et son camarade de classe Curtis doivent affronter leurs peurs et faire tout ce qu’ils peuvent pour le ramener chez lui avant qu’il ne soit trop tard.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
-      {
-        "heure": "23/12 15:40",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "23/12 16:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "23/12 18:35",
-        "cinema": "Aventure"
-      },
       {
         "heure": "24/12 13:45",
         "cinema": "Palace"
@@ -9700,7 +9229,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-296439/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.4,
-      "nb_notes_spectateurs": 840
+      "nb_notes_spectateurs": 867
     }
   },
   {
@@ -9719,6 +9248,30 @@
       }
     ],
     "allocine": null
+  },
+  {
+    "titre": "You Can See Everything",
+    "annee": 2026,
+    "duree_minutes": 174,
+    "realisateurs": [],
+    "synopsis": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/39ddceef-1ccb-4486-ab27-bbe0bb022d2c.jpg",
+    "seances": [
+      {
+        "heure": "30/12 20:15",
+        "cinema": "Galeries"
+      }
+    ],
+    "allocine": {
+      "allocine_id": "1000051707",
+      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000051707/critiques/presse/",
+      "note_moyenne_presse": null,
+      "nb_critiques_presse": 0,
+      "critiques_presse": [],
+      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000051707/critiques/spectateurs/",
+      "note_moyenne_spectateurs": null,
+      "nb_notes_spectateurs": null
+    }
   },
   {
     "titre": "Zero A.D.: The Birth of Christ",

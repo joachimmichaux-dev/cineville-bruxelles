@@ -46,10 +46,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2c890c7e-142f-4cff-aaa8-acb56b81f044.jpg",
     "seances": [
       {
-        "heure": "27/12 17:00",
-        "cinema": "Cinematek"
-      },
-      {
         "heure": "30/12 21:15",
         "cinema": "Cinematek"
       }
@@ -65,10 +61,6 @@
     "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3f78b0b0-7171-4ce4-a82d-1ddf86053461.jpg",
     "seances": [
-      {
-        "heure": "28/12 13:00",
-        "cinema": "Le Stockel"
-      },
       {
         "heure": "29/12 15:45",
         "cinema": "Le Stockel"
@@ -104,14 +96,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6e4bf2c-d3ac-44b7-9601-5f847c59ce70.jpg",
     "seances": [
       {
-        "heure": "27/12 14:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 11:15",
-        "cinema": "Palace"
-      },
-      {
         "heure": "28/12 15:15",
         "cinema": "Le Stockel"
       },
@@ -121,6 +105,14 @@
       },
       {
         "heure": "29/12 14:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 13:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 13:50",
         "cinema": "Aventure"
       }
     ]
@@ -143,27 +135,6 @@
     ]
   },
   {
-    "titre": "Beauty and the Beast (La Belle et la Bête)",
-    "annee": 1991,
-    "duree_minutes": 84,
-    "realisateurs": [
-      "Gary Trousdale",
-      "Kirk Wise"
-    ],
-    "synopsis": "Dans un village où chacun semble connaître sa place, Belle se distingue par sa curiosité et son amour des histoires. Lorsque son père se retrouve prisonnier d’un château mystérieux, elle prend sa place pour le libérer. Derrière ses hauts murs, elle découvre d’étranges habitants et une Bête dont l’apparence terrifiante cache bien des secrets. Au fil de ses découvertes, Belle comprend que la véritable beauté est celle du cœur. ",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6a44d132-d3a3-418d-9e16-1e5bb0044f1c.jpg",
-    "seances": [
-      {
-        "heure": "27/12 15:00",
-        "cinema": "Cinematek"
-      },
-      {
-        "heure": "27/12 15:15",
-        "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
     "titre": "Billie, à la croisée des mondes",
     "annee": 2026,
     "duree_minutes": 109,
@@ -175,22 +146,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2678dcee-9ae6-4952-9aad-fd56e50dbdb2.jpg",
     "seances": [
       {
-        "heure": "27/12 13:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "27/12 15:10",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "28/12 13:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 13:40",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "29/12 10:15",
         "cinema": "Galeries"
       },
@@ -201,6 +156,38 @@
       {
         "heure": "29/12 13:40",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "30/12 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "30/12 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 13:10",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -214,18 +201,6 @@
     "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1f6d21f4-86b6-486f-a529-31d8b477e40e.jpg",
     "seances": [
-      {
-        "heure": "27/12 13:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 13:45",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 13:45",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "29/12 10:30",
         "cinema": "Galeries"
@@ -249,22 +224,6 @@
     "affiche_url": null,
     "seances": [
       {
-        "heure": "27/12 13:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "27/12 15:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "27/12 17:35",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "27/12 18:35",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "28/12 15:40",
         "cinema": "Aventure"
       },
@@ -287,6 +246,38 @@
       {
         "heure": "29/12 20:25",
         "cinema": "Le Stockel"
+      },
+      {
+        "heure": "30/12 15:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "30/12 18:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 15:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 15:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 18:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 15:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 15:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 18:10",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -314,14 +305,6 @@
     "synopsis": "Un organisateur de soirées new-yorkais, adepte de la fête, voit son mode de vie trépidant bouleversé par l'arrivée d'un fils de 10 ans dont il ignorait l'existence.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
-      {
-        "heure": "27/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "27/12 21:25",
-        "cinema": "Palace"
-      },
       {
         "heure": "28/12 21:20",
         "cinema": "Vendôme"
@@ -354,10 +337,6 @@
     "synopsis": "Pierre, un jeune soldat belge, souhaite faire ses preuves sur le champ de bataille durant la Première Guerre mondiale. À l’arrière du front, il rencontre Francis, chargé de trouver un moyen de remonter le moral des troupes.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c79e0d56-5081-4797-beda-2b31048a397d.jpg",
     "seances": [
-      {
-        "heure": "27/12 16:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "29/12 21:15",
         "cinema": "Palace"
@@ -392,10 +371,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
       {
-        "heure": "27/12 19:05",
-        "cinema": "Palace"
-      },
-      {
         "heure": "28/12 16:30",
         "cinema": "Palace"
       },
@@ -419,30 +394,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d2eaa71b-817b-4028-a27b-e7e09baf7a46.jpg",
     "seances": [
-      {
-        "heure": "27/12 15:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "27/12 18:05",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "27/12 20:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "27/12 20:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "27/12 21:15",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 13:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "28/12 15:15",
         "cinema": "Palace"
@@ -478,6 +429,22 @@
       {
         "heure": "29/12 21:15",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "30/12 18:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 20:50",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 18:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 20:50",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -489,26 +456,6 @@
     "synopsis": "La famille de Gheorghius, roumano-norvégienne, profondément religieuse et conservatrice, s'installe dans un village au bout d'un fjord en Norvège. Bien que le couple élève ses cinq enfants selon les principes et les valeurs de la Bible, il tisse des liens étroits avec ses nouveaux voisins. Mais lorsqu’un jour Elia, l’aînée des enfants Gheorghiu, se présente à l’école couverte de bleus, l’alerte est donnée et la communauté villageoise se retourne complètement contre le mode d’éducation traditionnel des parents…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
     "seances": [
-      {
-        "heure": "27/12 15:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "27/12 16:50",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "27/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "27/12 20:25",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 12:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "28/12 15:40",
         "cinema": "Vendôme"
@@ -548,6 +495,10 @@
       {
         "heure": "29/12 20:45",
         "cinema": "Palace"
+      },
+      {
+        "heure": "02/01 18:40",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -561,10 +512,6 @@
     "synopsis": "James Whale, célèbre réalisateur de La Fiancée de Frankenstein ou L’Homme invisible, passe ses vieux jours reclus dans sa villa hollywoodienne. Lorsque Clayton Boone, un ancien marine, est engagé pour s’occuper de son jardin, Whale l’invite à prendre un thé glacé puis à poser pour un portrait.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3dd4865c-cbb8-48be-a3a1-de116aef2320.jpeg",
     "seances": [
-      {
-        "heure": "27/12 20:00",
-        "cinema": "Cinematek"
-      },
       {
         "heure": "02/01 20:30",
         "cinema": "Cinematek"
@@ -581,18 +528,6 @@
     "synopsis": "Sylvester Stallone, jeune acteur fauché, écrit un scénario qu’un grand studio de cinéma veut lui acheter. Mais le comédien refuse de le vendre à moins de pouvoir jouer le rôle principal. Confronté à des refus à chaque étape, Stallone mise tout sur lui-même et s'obstine à vouloir incarner le personnage qui finira par changer le cours de sa vie à jamais – celui de Rocky Balboa.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/99d6bc9d-2036-4ddb-a9b9-216f00812572.jpg",
     "seances": [
-      {
-        "heure": "27/12 15:55",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "27/12 16:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "27/12 21:15",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "28/12 15:55",
         "cinema": "Vendôme"
@@ -616,6 +551,14 @@
       {
         "heure": "29/12 21:15",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "02/01 21:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 10:10",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -646,28 +589,12 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a187d625-8634-4231-93e3-83d6e5f9ce2f.jpeg",
     "seances": [
       {
-        "heure": "27/12 19:00",
+        "heure": "31/12 17:15",
         "cinema": "Cinematek"
       },
       {
-        "heure": "31/12 17:15",
+        "heure": "03/01 19:15",
         "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "L'incroyable Noël de Shaun le mouton",
-    "annee": 2023,
-    "duree_minutes": 52,
-    "realisateurs": [
-      "Steve Cox"
-    ],
-    "synopsis": "Un programme de 2 courts métrages :\nJoyeux Noël, Timmy ! (22 min)\nShaun le mouton, L’échappée de Noël (30 min)\n\nCette année, Noël devrait être parfait ! Sauf qu’avec Shaun et son troupeau d’amis rien ne se passe jamais comme prévu… Les joyeux préparatifs se transforment rapidement en une mission quasi impossible : entre les guirlandes tyroliennes, les paquets cadeaux surprises et les enfants pas vraiment sages, ça ne va pas être une mince affaire de réunir tout le monde autour du sapin. Prêts pour une course poursuite en traineau ? À vos marques, prêts, moutonnez !",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/82d4f379-602d-4cb5-b988-8b52d76cfba0.jpg",
-    "seances": [
-      {
-        "heure": "28/12 13:30",
-        "cinema": "Galeries"
       }
     ]
   },
@@ -681,14 +608,6 @@
     "synopsis": "Un groupe de lycéens français, en voyage scolaire, sont à Naples dans le but de visiter les ruines de Pompéi, mais ils éprouvent, l'un après l'autre, le désir et la colère en découvrant des corps pétrifiés par le Vésuve en 79.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b784e532-f313-4e4b-ba00-a4dd7fea2c42.jpg",
     "seances": [
-      {
-        "heure": "27/12 17:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 11:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "29/12 18:00",
         "cinema": "Palace"
@@ -706,54 +625,6 @@
     "synopsis": "Espagne, 1932, 1937, 2017. À trois époques différentes, trois hommes vivent leur homosexualité dans une société qui ne leur laisse pas toujours la même liberté. Leurs histoires se répondent à travers le temps, liées par la douleur, le désir et la mémoire. Inspiré d’une œuvre inachevée de Federico García Lorca, le film en prolonge l’univers dans une fresque queer, romanesque et poétique où les époques se confondent et les amours que l’Histoire a voulu effacer continuent de résonner. Un film incontournable de Los Javis, figures majeures du cinéma queer espagnol contemporain.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/11b4ebb7-fa7a-4938-864c-bb0a4e7d2244.jpeg",
     "seances": [
-      {
-        "heure": "27/12 12:40",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "27/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "27/12 14:55",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "27/12 16:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "27/12 18:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "27/12 19:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "27/12 19:45",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "27/12 21:05",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 11:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 14:50",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 14:55",
-        "cinema": "Palace"
-      },
       {
         "heure": "28/12 16:00",
         "cinema": "Aventure"
@@ -813,6 +684,22 @@
       {
         "heure": "29/12 21:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "30/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 18:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 20:45",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 18:00",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -826,14 +713,6 @@
     "synopsis": "Le Corset raconte l’enfance de Christophe, 11 ans, qui grandit dans une ferme de Beauce ; enfance marquée par les difficultés agricoles et l’autorité d’un père taiseux. Sujet à de constantes chutes à cause de sa scoliose, il est contraint de porter un corset orthopédique, véritable carcan qui entrave son corps autant que son quotidien. Entre incompréhension familiale et solitude, le jeune garçon développe un imaginaire puissant : s’il ne peut plus pencher, c’est le monde autour de lui qu’il fait basculer. À travers la musique, la découverte de l’orgue et sa rencontre avec Clara, Christophe apprivoise peu à peu sa différence et trouve un nouvel élan.  \n\nPorté par une animation traditionnelle à l’aquarelle et à l’encre de Chine, le film mêle poésie, réalisme et émotion dans un récit intime et universel, ponctué de pointes d’humour délicates et inattendues. Le film est un classique instantané qui épate par l’intelligence de sa narration, la finesse de ses personnages et son visuel d’une beauté rare.   ",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
     "seances": [
-      {
-        "heure": "27/12 14:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 11:45",
-        "cinema": "Galeries"
-      },
       {
         "heure": "29/12 14:00",
         "cinema": "Palace"
@@ -850,30 +729,6 @@
     "synopsis": "1943. Les Nazis occupent la Belgique et confisquent le quotidien national Le Soir à ses propriétaires pour en faire leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir. Le même papier, le même titre, le même format, mais truffé d'articles ridiculisant l'occupant ? Ceci est la folle aventure et l'histoire vraie du faux numéro d’un vrai journal…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
-      {
-        "heure": "27/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "27/12 15:45",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "27/12 18:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "27/12 18:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "27/12 20:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 13:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "28/12 15:55",
         "cinema": "Vendôme"
@@ -925,22 +780,30 @@
       {
         "heure": "29/12 18:50",
         "cinema": "Aventure"
-      }
-    ]
-  },
-  {
-    "titre": "Le Mystère Lucy Lost",
-    "annee": 2024,
-    "duree_minutes": 90,
-    "realisateurs": [
-      "Olivier Clert"
-    ],
-    "synopsis": "Lucy se sent comme étrangère parmi les siens. Ses dons extraordinaires et son étrange chevelure blanche suscitent la méfiance et l’hostilité des gens du village. Aidée de Milly, petite fille qu'elle seule peut voir, Lucy embarque dans une grande aventure pour percer le secret de ses mystérieux pouvoirs. Adapté du roman « Listen to the Moon » de l’auteur à succès britannique Michael Morpurgo.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/07c9af04-e663-4178-8c9a-351c619cf949.jpg",
-    "seances": [
+      },
       {
-        "heure": "28/12 14:00",
-        "cinema": "Palace"
+        "heure": "30/12 13:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 16:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 13:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 16:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 13:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 14:30",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -970,26 +833,6 @@
     "synopsis": "À l’approche des fêtes et au cœur de l’hiver, Ernest et Célestine nous entraînent dans une série d’aventures tendres, drôles et poétiques. Entre paysages enneigés, préparatifs de Noël, rencontres inattendues et moments de partage, les deux inséparables amis découvrent que la magie de cette saison se cache souvent dans les petites choses du quotidien. Au fil de six histoires pleines de douceur, ils célèbrent l’amitié, la solidarité et l’émerveillement.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
-      {
-        "heure": "27/12 13:45",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "27/12 15:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 10:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 12:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 14:30",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "29/12 10:30",
         "cinema": "Palace"
@@ -1045,16 +888,28 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c04c6292-ee59-422a-819b-d13042562735.jpg",
     "seances": [
       {
-        "heure": "27/12 21:15",
-        "cinema": "Palace"
-      },
-      {
         "heure": "28/12 18:30",
         "cinema": "Palace"
       },
       {
         "heure": "29/12 16:15",
         "cinema": "Palace"
+      }
+    ]
+  },
+  {
+    "titre": "Martha",
+    "annee": 1974,
+    "duree_minutes": 116,
+    "realisateurs": [
+      "Rainer Werner Fassbinder"
+    ],
+    "synopsis": "Martha, une femme célibataire, est en vacances avec son père lorsque celui-ci meurt d’une crise cardiaque. De retour chez elle, elle se met à s’occuper de sa mère ingrate, qui la considère comme une « vieille fille laide » et ne cesse de l’insulter.\n",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/030f0ba3-f930-4a6d-9d6a-a7987cd6cbaf.jpg",
+    "seances": [
+      {
+        "heure": "03/01 21:30",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -1068,14 +923,6 @@
     "synopsis": "Couronné d’un Grand Prix au dernier Festival de Cannes, Minotaur entremêle le récit d’un adultère bourgeois à celui de la décadence des oligarques à l’aube de la guerre en Ukraine. Le dissident russe Zviaguintsev signe un film glaçant, à la mise en scène millimétrée, et dresse un constat terrible sur notre époque.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
-      {
-        "heure": "27/12 13:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "27/12 17:20",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "28/12 20:55",
         "cinema": "Palace"
@@ -1102,14 +949,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1c2ec0f5-5f27-4e30-b46a-f4d2e26ecb87.jpg",
     "seances": [
       {
-        "heure": "27/12 14:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "27/12 21:30",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "28/12 17:20",
         "cinema": "Vendôme"
       },
@@ -1120,6 +959,14 @@
       {
         "heure": "29/12 21:30",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "30/12 14:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 10:10",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -1170,42 +1017,8 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/bdcc9dd4-1ac2-4a61-a2fa-fe1dca96f134.png",
     "seances": [
       {
-        "heure": "27/12 18:00",
-        "cinema": "Cinematek"
-      },
-      {
         "heure": "01/01 18:00",
         "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "Premières Neiges",
-    "annee": 0,
-    "duree_minutes": 0,
-    "realisateurs": [],
-    "synopsis": "",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/21f9f8a5-c5a3-463a-a7a2-4dfb3e466f53.jpeg",
-    "seances": [
-      {
-        "heure": "28/12 11:00",
-        "cinema": "Galeries"
-      }
-    ]
-  },
-  {
-    "titre": "Res Nullius",
-    "annee": 2026,
-    "duree_minutes": 67,
-    "realisateurs": [
-      "Thomas Jean"
-    ],
-    "synopsis": "Res Nullius explore la cohabitation entre humains et faune sauvage au cœur de Bruxelles et interroge notre manière d’habiter la ville. En suivant la trace d’un sanglier aperçu dans un parc, le film révèle une réalité souvent invisible, la ville est un écosystème vivant, traversé par des enjeux de biodiversité, d’aménagement du territoire et de justice sociale. À travers les regards d’acteurs de terrain, il propose une réflexion engagée et politique sur le développement urbain et son impact sur le Vivant.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d38e0cb9-0872-4e14-a49a-917752ed054b.jpeg",
-    "seances": [
-      {
-        "heure": "28/12 12:20",
-        "cinema": "Aventure"
       }
     ]
   },
@@ -1252,20 +1065,24 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
     "seances": [
       {
-        "heure": "27/12 13:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "27/12 13:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 13:30",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "29/12 13:30",
         "cinema": "Vendôme"
+      }
+    ]
+  },
+  {
+    "titre": "Star Spangled to Death",
+    "annee": 2004,
+    "duree_minutes": 402,
+    "realisateurs": [
+      "Ken Jacobs"
+    ],
+    "synopsis": "Un examen de l’histoire des États-Unis à travers des images d’archives et des visions contrastées de la société, intégrant des documents audiovisuels allant de films de campagne politique à des dessins animés, en passant par des disques pour enfants ; on y retrouve notamment Al Jolson, Mickey Mouse, le jeune Jack Smith et une demi-douzaine de présidents américains.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/123e1caa-b6ff-486f-9050-0bd6991162fa.jpg",
+    "seances": [
+      {
+        "heure": "03/01 15:30",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -1329,10 +1146,6 @@
     "synopsis": "Dans l’intimité de leurs chambres, une réalisatrice écoute des hommes de sa génération lui parler de sexe. À mesure qu’ils se racontent, elle cherche à saisir comment la violence peut s’immiscer dans nos sexualités, souvent sans même qu’on s’en aperçoive.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6ea964e2-d42e-41df-94ea-9a7ac219c54e.png",
     "seances": [
-      {
-        "heure": "27/12 13:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "29/12 10:45",
         "cinema": "Palace"
@@ -1423,12 +1236,44 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
       {
-        "heure": "28/12 14:20",
+        "heure": "29/12 12:30",
         "cinema": "Aventure"
       },
       {
-        "heure": "29/12 12:30",
+        "heure": "30/12 16:30",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 12:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 14:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 12:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 16:30",
+        "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "The Prince and the Showgirl",
+    "annee": 1957,
+    "duree_minutes": 115,
+    "realisateurs": [
+      "Laurence Olivier"
+    ],
+    "synopsis": "Lorsqu’un monarque européen autoritaire jette son dévolu sur une éblouissante danseuse américaine, cela vient confirmer, une fois de plus, que les opposés s’attirent. À Londres, le prince régent de Carpathie — un homme guindé et rigide — rencontre Elsie Marina, une jeune femme originaire de Milwaukee qui gagne sa vie sur scène et compense son manque de raffinement mondain par une bonne dose de bon sens. Leur relation singulière — où l’on ne sait jamais vraiment qui séduit l’autre — donne lieu à toutes sortes de complications et de situations hilarantes. Un classique plein d’esprit et profondément attachant, adapté de la pièce *The Sleeping Prince* de Terence Rattigan.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5396a55d-91ab-4871-b4ce-150a1a240633.jpg",
+    "seances": [
+      {
+        "heure": "03/01 17:00",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -1442,10 +1287,6 @@
     "synopsis": "États-Unis, années 1970. Cecilia Lisbon, dernière née d’une fratrie de cinq filles, vient de faire une tentative de suicide. Pour changer les idées de leur benjamine, les parents acceptent d’organiser une fête à laquelle sont conviés des garçons du quartier, depuis toujours fascinés par ces cinq soeurs à la beauté renversante. Au cours de cette soirée, Cecilia se jette par la fenêtre. Dès lors, les filles Lisbon, au nombre de quatre, vont être de plus en plus étouffées par leurs parents surprotecteurs, jusqu’à la tragédie ultime…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6c7846f7-64cf-4ce0-a889-9b5696bf3b0f.jpeg",
     "seances": [
-      {
-        "heure": "27/12 21:15",
-        "cinema": "Cinematek"
-      },
       {
         "heure": "02/01 21:30",
         "cinema": "Cinematek"
@@ -1469,23 +1310,6 @@
     ]
   },
   {
-    "titre": "Tokyo Godfathers",
-    "annee": 2003,
-    "duree_minutes": 93,
-    "realisateurs": [
-      "Satoshi Kon",
-      "Shôgo Furuya"
-    ],
-    "synopsis": "La veille de Noël, trois sans-abri vivant dans les rues de Tokyo découvrent un nouveau-né dans les ordures et partent à la recherche de ses parents.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a74a4ac3-ff8c-4d69-84f4-561287400100.jpg",
-    "seances": [
-      {
-        "heure": "27/12 18:30",
-        "cinema": "Galeries"
-      }
-    ]
-  },
-  {
     "titre": "Tou ze (A Simple Life)",
     "annee": 2011,
     "duree_minutes": 118,
@@ -1502,18 +1326,19 @@
     ]
   },
   {
-    "titre": "Twins Peaks Marathon",
+    "titre": "Victorin-Hippolyte Jasset",
     "annee": 0,
-    "duree_minutes": 0,
+    "duree_minutes": 101,
     "realisateurs": [
-      "David Lynch"
+      "Victorin-Hippolyte Jasset",
+      "Ferdinand Zecca"
     ],
-    "synopsis": "",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e7caf630-eef2-4365-81fd-27271bb05031.jpg",
+    "synopsis": "Après être passé chez Gaumont et avoir été impliqué dans des grandes fresques historiques, Victorin Jasset s’impose au sein de la firme Éclair comme l’inventeur, avant Louis Feuillade, du film policier à épisodes. De l’œuvre prolifique de ce grand novateur du cinéma populaire subsiste peu. Ici, deux films basés sur des histoires vraies, celle de la bande à Bonnot avec en miroir le journal filmé à l’époque par Gaumont et un sujet d’explosion minière également tourné par son collègue Zecca, tous restaurés en couleurs d’origine par Noël Desmet. ",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/ff3c09b2-cdc1-4a43-bbfd-f96e0a2346b5.png",
     "seances": [
       {
-        "heure": "27/12 14:00",
-        "cinema": "Cineflagey"
+        "heure": "03/01 15:00",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -1528,8 +1353,36 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/71b8f905-adb0-4263-9134-f8216739bd27.jpg",
     "seances": [
       {
+        "heure": "30/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
         "heure": "01/01 21:20",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "01/01 21:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 23:20",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 10:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 21:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 10:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 21:30",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -1544,26 +1397,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
       {
-        "heure": "27/12 17:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "27/12 19:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "27/12 21:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 12:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 14:00",
-        "cinema": "Cineflagey"
-      },
-      {
         "heure": "28/12 19:45",
         "cinema": "Vendôme"
       },
@@ -1574,6 +1407,34 @@
       {
         "heure": "29/12 20:15",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "30/12 12:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "30/12 20:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 14:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 16:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 13:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 20:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 12:20",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -1587,22 +1448,6 @@
     "synopsis": "Lorsque Mac, nourrisson et petit frère de Prue McKeel, est enlevé et emmené dans la forêt par une horde de corbeaux, elle et son camarade de classe Curtis doivent affronter leurs peurs et faire tout ce qu’ils peuvent pour le ramener chez lui avant qu’il ne soit trop tard.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
-      {
-        "heure": "27/12 14:20",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "27/12 16:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "27/12 21:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "27/12 21:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "28/12 15:40",
         "cinema": "Galeries"
@@ -1625,6 +1470,22 @@
       },
       {
         "heure": "29/12 21:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "30/12 21:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 20:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 13:40",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 14:00",
         "cinema": "Aventure"
       }
     ]
@@ -1654,8 +1515,60 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/39ddceef-1ccb-4486-ab27-bbe0bb022d2c.jpg",
     "seances": [
       {
+        "heure": "30/12 10:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "30/12 15:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "30/12 18:00",
+        "cinema": "Aventure"
+      },
+      {
         "heure": "30/12 20:15",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "31/12 15:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 15:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 18:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 10:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 15:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 18:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 10:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 15:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 18:20",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 12:20",
+        "cinema": "Aventure"
       }
     ]
   }

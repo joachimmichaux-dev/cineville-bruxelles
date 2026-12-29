@@ -10,10 +10,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e6c7d843-f865-40cc-a8a9-b48b57f4b1df.jpg",
     "seances": [
       {
-        "heure": "28/12 21:30",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "29/12 21:35",
         "cinema": "Vendôme"
       }
@@ -96,18 +92,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6e4bf2c-d3ac-44b7-9601-5f847c59ce70.jpg",
     "seances": [
       {
-        "heure": "28/12 15:15",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "29/12 11:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "29/12 14:10",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "31/12 13:50",
         "cinema": "Aventure"
       },
@@ -118,19 +102,34 @@
     ]
   },
   {
-    "titre": "Avengers : Doomsday",
+    "titre": "Best of 2026 - I Swear",
     "annee": 2026,
-    "duree_minutes": 150,
+    "duree_minutes": 121,
     "realisateurs": [
-      "Anthony Russo",
-      "Joe Russo"
+      "Kirk Jones"
     ],
-    "synopsis": "Dans \"Avengers: Doomsday\", des héros emblématiques issus de trois univers distincts sont entraînés dans une confrontation inévitable et mortelle, face à une menace existentielle sans précédent, plus redoutable que tout ce qu’ils ont connu jusqu’à présent.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/f2f91907-b1cc-49da-8810-05724ed50f5b.jpg",
+    "synopsis": "Dans les années 1980, John Davidson grandit avec le syndrome de Gilles de la Tourette, une pathologie encore largement méconnue. Entre incompréhension, stigmatisation et détermination, son parcours d’abord semé d'embûches se transforme en combat pour être reconnu tel qu’il est, au-delà des préjugés.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/294a5066-60c6-4de2-97ba-6a84cd9dda77.jpg",
     "seances": [
       {
-        "heure": "28/12 17:20",
-        "cinema": "Le Stockel"
+        "heure": "04/01 19:00",
+        "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "Best of 2026 - La Gradiva",
+    "annee": 2026,
+    "duree_minutes": 145,
+    "realisateurs": [
+      "Marine Atlan"
+    ],
+    "synopsis": "Un groupe de lycéens français, en voyage scolaire, sont à Naples dans le but de visiter les ruines de Pompéi, mais ils éprouvent, l'un après l'autre, le désir et la colère en découvrant des corps pétrifiés par le Vésuve en 79.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d9b1940-903d-428e-aa2f-6aa19e493187.jpg",
+    "seances": [
+      {
+        "heure": "04/01 18:30",
+        "cinema": "Palace"
       }
     ]
   },
@@ -146,24 +145,16 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2678dcee-9ae6-4952-9aad-fd56e50dbdb2.jpg",
     "seances": [
       {
-        "heure": "29/12 10:15",
+        "heure": "30/12 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "30/12 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 13:00",
         "cinema": "Galeries"
-      },
-      {
-        "heure": "29/12 13:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "29/12 13:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "30/12 13:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "30/12 13:10",
-        "cinema": "Aventure"
       },
       {
         "heure": "31/12 13:10",
@@ -202,16 +193,16 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1f6d21f4-86b6-486f-a529-31d8b477e40e.jpg",
     "seances": [
       {
-        "heure": "29/12 10:30",
+        "heure": "30/12 12:50",
         "cinema": "Galeries"
       },
       {
-        "heure": "29/12 13:45",
-        "cinema": "Vendôme"
+        "heure": "01/01 12:55",
+        "cinema": "Galeries"
       },
       {
-        "heure": "29/12 14:00",
-        "cinema": "Cineflagey"
+        "heure": "03/01 12:30",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -223,18 +214,6 @@
     "synopsis": "",
     "affiche_url": null,
     "seances": [
-      {
-        "heure": "28/12 15:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 18:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "29/12 13:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "29/12 15:40",
         "cinema": "Aventure"
@@ -278,6 +257,18 @@
       {
         "heure": "03/01 18:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 15:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 21:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "05/01 14:00",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -306,24 +297,24 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
       {
-        "heure": "28/12 21:20",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 21:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "29/12 12:45",
-        "cinema": "Palace"
-      },
-      {
         "heure": "29/12 16:30",
         "cinema": "Galeries"
       },
       {
         "heure": "29/12 18:40",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "01/01 13:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 15:20",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 16:30",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -371,14 +362,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
       {
-        "heure": "28/12 16:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 21:35",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "29/12 18:40",
         "cinema": "Palace"
       }
@@ -394,22 +377,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d2eaa71b-817b-4028-a27b-e7e09baf7a46.jpg",
     "seances": [
-      {
-        "heure": "28/12 15:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 18:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 21:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 21:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "29/12 15:15",
         "cinema": "Palace"
@@ -431,8 +398,20 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "30/12 17:10",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "30/12 18:20",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 21:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "01/01 18:20",
+        "cinema": "Galeries"
       },
       {
         "heure": "01/01 20:50",
@@ -441,6 +420,14 @@
       {
         "heure": "02/01 18:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 21:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "03/01 20:30",
+        "cinema": "Galeries"
       },
       {
         "heure": "03/01 20:50",
@@ -456,30 +443,6 @@
     "synopsis": "La famille de Gheorghius, roumano-norvégienne, profondément religieuse et conservatrice, s'installe dans un village au bout d'un fjord en Norvège. Bien que le couple élève ses cinq enfants selon les principes et les valeurs de la Bible, il tisse des liens étroits avec ses nouveaux voisins. Mais lorsqu’un jour Elia, l’aînée des enfants Gheorghiu, se présente à l’école couverte de bleus, l’alerte est donnée et la communauté villageoise se retourne complètement contre le mode d’éducation traditionnel des parents…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
     "seances": [
-      {
-        "heure": "28/12 15:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 18:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 18:05",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 18:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "29/12 13:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "29/12 15:40",
         "cinema": "Vendôme"
@@ -497,8 +460,32 @@
         "cinema": "Palace"
       },
       {
+        "heure": "30/12 17:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "31/12 17:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "01/01 15:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 17:50",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "02/01 18:40",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 16:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 13:30",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -529,18 +516,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/99d6bc9d-2036-4ddb-a9b9-216f00812572.jpg",
     "seances": [
       {
-        "heure": "28/12 15:55",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "29/12 15:55",
         "cinema": "Vendôme"
       },
@@ -559,6 +534,23 @@
       {
         "heure": "03/01 10:10",
         "cinema": "Aventure"
+      }
+    ]
+  },
+  {
+    "titre": "Jim Queen",
+    "annee": 2026,
+    "duree_minutes": 85,
+    "realisateurs": [
+      "Marco Nguyen",
+      "Nicolas Athané"
+    ],
+    "synopsis": "Et si un virus avait le pouvoir de vous rendre… hétéro ? C’est le drame terrible que vit Jim, icône sexy de la scène gay parisienne, bientôt lancé dans une quête hilarante pour guérir de cette terrible maladie. Le film a fait l’unanimité au dernier Festival de Cannes et tord avec bonheur quelques clichés sur l’homosexualité qui ont la dent dure !",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/8ce5d38a-c6c0-4ba9-8dc0-943ad7e49170.jpg",
+    "seances": [
+      {
+        "heure": "04/01 19:00",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -599,6 +591,22 @@
     ]
   },
   {
+    "titre": "L'incroyable Noël de Shaun le mouton",
+    "annee": 2023,
+    "duree_minutes": 52,
+    "realisateurs": [
+      "Steve Cox"
+    ],
+    "synopsis": "Un programme de 2 courts métrages :\nJoyeux Noël, Timmy ! (22 min)\nShaun le mouton, L’échappée de Noël (30 min)\n\nCette année, Noël devrait être parfait ! Sauf qu’avec Shaun et son troupeau d’amis rien ne se passe jamais comme prévu… Les joyeux préparatifs se transforment rapidement en une mission quasi impossible : entre les guirlandes tyroliennes, les paquets cadeaux surprises et les enfants pas vraiment sages, ça ne va pas être une mince affaire de réunir tout le monde autour du sapin. Prêts pour une course poursuite en traineau ? À vos marques, prêts, moutonnez !",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/82d4f379-602d-4cb5-b988-8b52d76cfba0.jpg",
+    "seances": [
+      {
+        "heure": "02/01 11:00",
+        "cinema": "Galeries"
+      }
+    ]
+  },
+  {
     "titre": "La Gradiva",
     "annee": 2026,
     "duree_minutes": 145,
@@ -626,39 +634,7 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/11b4ebb7-fa7a-4938-864c-bb0a4e7d2244.jpeg",
     "seances": [
       {
-        "heure": "28/12 16:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 16:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 19:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 20:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 20:50",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "29/12 12:20",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "29/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "29/12 14:55",
+        "heure": "29/12 14:45",
         "cinema": "Palace"
       },
       {
@@ -686,20 +662,60 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "30/12 20:30",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "30/12 21:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 12:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "31/12 20:45",
+        "cinema": "Galeries"
       },
       {
         "heure": "01/01 18:00",
         "cinema": "Aventure"
       },
       {
+        "heure": "01/01 20:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 12:15",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "02/01 20:45",
         "cinema": "Aventure"
       },
       {
+        "heure": "02/01 20:45",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "03/01 18:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 19:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 12:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 20:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "05/01 12:00",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -714,8 +730,12 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
     "seances": [
       {
-        "heure": "29/12 14:00",
-        "cinema": "Palace"
+        "heure": "30/12 13:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "31/12 10:00",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -729,42 +749,6 @@
     "synopsis": "1943. Les Nazis occupent la Belgique et confisquent le quotidien national Le Soir à ses propriétaires pour en faire leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir. Le même papier, le même titre, le même format, mais truffé d'articles ridiculisant l'occupant ? Ceci est la folle aventure et l'histoire vraie du faux numéro d’un vrai journal…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
-      {
-        "heure": "28/12 15:55",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 16:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 16:15",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "28/12 18:10",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 18:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 18:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 20:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "29/12 12:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "29/12 13:50",
-        "cinema": "Galeries"
-      },
       {
         "heure": "29/12 15:55",
         "cinema": "Vendôme"
@@ -786,6 +770,14 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "30/12 14:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "31/12 15:10",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "31/12 16:10",
         "cinema": "Aventure"
       },
@@ -794,8 +786,20 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "01/01 14:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 14:40",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "02/01 16:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 12:20",
+        "cinema": "Galeries"
       },
       {
         "heure": "03/01 13:00",
@@ -803,6 +807,18 @@
       },
       {
         "heure": "04/01 14:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 17:40",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 18:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "05/01 14:00",
         "cinema": "Aventure"
       }
     ]
@@ -834,16 +850,24 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
       {
-        "heure": "29/12 10:30",
-        "cinema": "Palace"
+        "heure": "29/12 14:30",
+        "cinema": "Vendôme"
       },
       {
-        "heure": "29/12 12:20",
+        "heure": "30/12 11:30",
         "cinema": "Galeries"
       },
       {
-        "heure": "29/12 14:30",
-        "cinema": "Vendôme"
+        "heure": "31/12 10:20",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 10:10",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "03/01 11:00",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -862,22 +886,6 @@
     ]
   },
   {
-    "titre": "Manhattan",
-    "annee": 1979,
-    "duree_minutes": 95,
-    "realisateurs": [
-      "Woody Allen"
-    ],
-    "synopsis": "La séduction d'un New York en noir et blanc, sur des musiques de Gershwin -et les amours névrotiques de Woody, coincé entre amante-Lolita, épouse lesbienne et désirable snobinette.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/cdbacf50-1233-4738-8583-af1819d0f723.jpeg",
-    "seances": [
-      {
-        "heure": "28/12 19:00",
-        "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
     "titre": "Mariage au goût d'orange",
     "annee": 2026,
     "duree_minutes": 115,
@@ -887,10 +895,6 @@
     "synopsis": "Mars 1978, dans les faubourgs de Nantes. C’est aujourd’hui qu’on marie Jacques, le petit dernier de la fratrie Puig. Banni de la famille, le père n’assiste pas aux noces. Les frères et sœurs sont en revanche tous et toutes là, heureux·ses de se retrouver. Entre Jacques et Martine, c’est un mariage d’amour. Mais l’amour peut-il sauver des blessures de l’enfance ?",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c04c6292-ee59-422a-819b-d13042562735.jpg",
     "seances": [
-      {
-        "heure": "28/12 18:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "29/12 16:15",
         "cinema": "Palace"
@@ -924,14 +928,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
       {
-        "heure": "28/12 20:55",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "29/12 11:00",
-        "cinema": "Palace"
-      },
-      {
         "heure": "29/12 17:20",
         "cinema": "Vendôme"
       }
@@ -948,14 +944,6 @@
     "synopsis": "À l'aube de leur dernière année de lycée, Minnie vit dans l'ombre de Callie, sa meilleure amie, solaire et populaire. Lorsque celle-ci meurt brutalement dans un accident, Minnie se retrouve sans repères. Elle se rapproche alors de Helen, la mère de Callie, pianiste classique qui lui propose de l'entraîner pour le cabaret organisé par son lycée en l'honneur de Callie. Entre deuil, nouveaux désirs, différences de classe et besoin de s'inventer loin de celle qu'elle a perdue, Mouse raconte avec délicatesse une adolescente qui apprend à devenir elle-même.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1c2ec0f5-5f27-4e30-b46a-f4d2e26ecb87.jpg",
     "seances": [
-      {
-        "heure": "28/12 17:20",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "29/12 14:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "29/12 21:30",
         "cinema": "Vendôme"
@@ -981,10 +969,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/505dcc1f-6329-4bae-bb0c-4ccf21ee776a.jpg",
     "seances": [
       {
-        "heure": "28/12 18:15",
-        "cinema": "Palace"
-      },
-      {
         "heure": "29/12 18:15",
         "cinema": "Palace"
       }
@@ -1003,6 +987,27 @@
       {
         "heure": "29/12 18:30",
         "cinema": "Cineflagey"
+      },
+      {
+        "heure": "03/01 10:00",
+        "cinema": "Galeries"
+      }
+    ]
+  },
+  {
+    "titre": "Performance",
+    "annee": 1970,
+    "duree_minutes": 106,
+    "realisateurs": [
+      "Nicolas Roeg",
+      "Donald Cammel"
+    ],
+    "synopsis": "Le magnétisme de Mick Jagger, en chanteur asexué, plus deux demoiselles équivoques et un tueur traqué, le tout sur fond d'hallucinogènes, de hippies décadents, de Gay London et de psychédélire.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/7321c914-ccf7-45d2-aaaf-5abbaa724184.jpg",
+    "seances": [
+      {
+        "heure": "04/01 21:30",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -1018,6 +1023,44 @@
     "seances": [
       {
         "heure": "01/01 18:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Premières Neiges",
+    "annee": 0,
+    "duree_minutes": 0,
+    "realisateurs": [],
+    "synopsis": "",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/21f9f8a5-c5a3-463a-a7a2-4dfb3e466f53.jpeg",
+    "seances": [
+      {
+        "heure": "31/12 11:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 10:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "03/01 10:00",
+        "cinema": "Galeries"
+      }
+    ]
+  },
+  {
+    "titre": "RKO 281",
+    "annee": 1999,
+    "duree_minutes": 87,
+    "realisateurs": [
+      "Benjamin Ross"
+    ],
+    "synopsis": "En 1939, l’enfant prodige Orson Welles quitte New York — où il a connu le succès à la radio et au théâtre — et, engagé par RKO Pictures, s’installe à Hollywood avec pour objectif de réaliser son premier film.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/99a12cd9-4283-4429-9190-06c324ee6099.jpg",
+    "seances": [
+      {
+        "heure": "04/01 20:00",
         "cinema": "Cinematek"
       }
     ]
@@ -1051,22 +1094,6 @@
       {
         "heure": "31/12 15:00",
         "cinema": "Cinematek"
-      }
-    ]
-  },
-  {
-    "titre": "Soudain (All of a Sudden)",
-    "annee": 2026,
-    "duree_minutes": 196,
-    "realisateurs": [
-      "Ryusuke Hamaguchi"
-    ],
-    "synopsis": "Directrice d’un établissement pour personnes âgées, Marie-Lou s’efforce d’instaurer une philosophie de prise en charge innovante, fondée sur l’écoute et le respect de la dignité des résidents, malgré les résistances d’une partie de son personnel. Sa rencontre avec Mari, une metteuse en scène japonaise confrontée à un cancer, va profondément infléchir son parcours. En nouant une amitié profonde et solidaire, les deux femmes unissent leurs forces dans un combat commun : rendre possible ce qui semblait impossible.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
-    "seances": [
-      {
-        "heure": "29/12 13:30",
-        "cinema": "Vendôme"
       }
     ]
   },
@@ -1137,22 +1164,6 @@
     ]
   },
   {
-    "titre": "Talking to Men Who Have Sex",
-    "annee": 2026,
-    "duree_minutes": 87,
-    "realisateurs": [
-      "Marie Mc Court"
-    ],
-    "synopsis": "Dans l’intimité de leurs chambres, une réalisatrice écoute des hommes de sa génération lui parler de sexe. À mesure qu’ils se racontent, elle cherche à saisir comment la violence peut s’immiscer dans nos sexualités, souvent sans même qu’on s’en aperçoive.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6ea964e2-d42e-41df-94ea-9a7ac219c54e.png",
-    "seances": [
-      {
-        "heure": "29/12 10:45",
-        "cinema": "Palace"
-      }
-    ]
-  },
-  {
     "titre": "The Aviator",
     "annee": 2004,
     "duree_minutes": 169,
@@ -1180,10 +1191,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c2af65a8-e6bb-4e1d-9c97-ce2c7c8df655.jpg",
     "seances": [
       {
-        "heure": "28/12 20:00",
-        "cinema": "Cinematek"
-      },
-      {
         "heure": "02/01 18:00",
         "cinema": "Cinematek"
       }
@@ -1199,10 +1206,6 @@
     "synopsis": "La première fois que le danseur de claquettes la rencontre, il lui déchire sa robe, mais il sait aussitôt qu’il veut la revoir. Les choses seraient bien plus simples s’il savait que son ami, l’avocat, s’occupe de son divorce.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9c908741-4849-4680-be3d-c02b593f7e98.jpg",
     "seances": [
-      {
-        "heure": "28/12 18:00",
-        "cinema": "Cinematek"
-      },
       {
         "heure": "31/12 18:00",
         "cinema": "Cinematek"
@@ -1222,6 +1225,10 @@
       {
         "heure": "29/12 21:30",
         "cinema": "Cinematek"
+      },
+      {
+        "heure": "04/01 19:00",
+        "cinema": "Cinematek"
       }
     ]
   },
@@ -1235,10 +1242,6 @@
     "synopsis": "Harry est le dernier pickpocket de New York. Les temps sont durs, mais un jour la chance tourne : il dérobe une mystérieuse clef USB qu’il revend à prix d’or. Mais ce précieux butin appartient à une organisation criminelle impitoyable prête à tout pour le récupérer. Harry n’a que quelques heures pour retrouver la clef, et la restituer.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
-      {
-        "heure": "29/12 12:30",
-        "cinema": "Aventure"
-      },
       {
         "heure": "30/12 16:30",
         "cinema": "Aventure"
@@ -1257,6 +1260,14 @@
       },
       {
         "heure": "03/01 16:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 17:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "05/01 12:20",
         "cinema": "Aventure"
       }
     ]
@@ -1294,18 +1305,19 @@
     ]
   },
   {
-    "titre": "The Yards",
-    "annee": 2000,
-    "duree_minutes": 115,
+    "titre": "Tokyo Godfathers",
+    "annee": 2003,
+    "duree_minutes": 93,
     "realisateurs": [
-      "James Gray"
+      "Satoshi Kon",
+      "Shôgo Furuya"
     ],
-    "synopsis": "Leo, tout juste sorti de prison, espère obtenir un job de Frank, patron de l’Electric Rail Corporation. En attendant, Willy, homme de main de Frank, utilise Leo pour saboter les concurrents - une saga maffieuse, transcendée par un formidable travail sur la lumière.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6f9c1a43-5f65-4b18-be65-6b0c0b617416.jpg",
+    "synopsis": "La veille de Noël, trois sans-abri vivant dans les rues de Tokyo découvrent un nouveau-né dans les ordures et partent à la recherche de ses parents.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a74a4ac3-ff8c-4d69-84f4-561287400100.jpg",
     "seances": [
       {
-        "heure": "28/12 18:50",
-        "cinema": "Cineflagey"
+        "heure": "03/01 18:20",
+        "cinema": "Galeries"
       }
     ]
   },
@@ -1321,6 +1333,22 @@
     "seances": [
       {
         "heure": "30/12 20:00",
+        "cinema": "Cinematek"
+      }
+    ]
+  },
+  {
+    "titre": "Vampyr",
+    "annee": 1932,
+    "duree_minutes": 71,
+    "realisateurs": [
+      "Carl Theodor Dreyer"
+    ],
+    "synopsis": "Un jeune homme, désorienté et profondément marqué par la mort d’un ami proche, se sent attiré par le surnaturel ; un jour, il suit une étrange apparition qui le conduit jusqu’à un manoir mystérieux. Le temps et l’espace semblent y être suspendus. Les deux sœurs qui habitent la demeure vivent sous le poids d’une grave maladie qui frappe l’une d’elles — un mal apparemment causé par la morsure d’un vampire.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/41005a5c-374a-49c1-8d8e-ab19ad973c17.jpg",
+    "seances": [
+      {
+        "heure": "04/01 18:00",
         "cinema": "Cinematek"
       }
     ]
@@ -1383,6 +1411,10 @@
       {
         "heure": "03/01 21:30",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 21:10",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -1396,14 +1428,6 @@
     "synopsis": "Après Banshees of Inisherin, Martin McDonagh enfonce le clou avec cette comédie noire où l’on retrouve son goût des duos mal assortis, ici incarné par les irrésistibles Sam Rockwell et John Malkovich. Quelques jours avant le coup d’État de 1973 au Chili, deux agents de la CIA se retirent sur l’île de Pâques pour méditer sur la moralité de leurs actions.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
-      {
-        "heure": "28/12 19:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "29/12 12:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "29/12 20:15",
         "cinema": "Vendôme"
@@ -1449,18 +1473,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
       {
-        "heure": "28/12 15:40",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 16:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 21:20",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "29/12 15:30",
         "cinema": "Galeries"
       },
@@ -1473,12 +1485,24 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "30/12 14:40",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "30/12 21:10",
         "cinema": "Aventure"
       },
       {
+        "heure": "31/12 15:10",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "01/01 20:40",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 11:30",
+        "cinema": "Galeries"
       },
       {
         "heure": "02/01 13:40",
@@ -1487,22 +1511,18 @@
       {
         "heure": "03/01 14:00",
         "cinema": "Aventure"
-      }
-    ]
-  },
-  {
-    "titre": "Xi meng ren sheng (The Puppetmaster)",
-    "annee": 1993,
-    "duree_minutes": 141,
-    "realisateurs": [
-      "Hou Hsiao-hsien"
-    ],
-    "synopsis": "Le maître marionnettiste Li Tien-lu évoque sa vie à Taïwan, sous occupation japonaise, durant la première moitié du XXe siècle.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/44f756c6-6672-4f3a-a783-40127e05d17c.jpg",
-    "seances": [
+      },
       {
-        "heure": "28/12 21:00",
-        "cinema": "Cinematek"
+        "heure": "03/01 14:20",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 15:10",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 21:10",
+        "cinema": "Aventure"
       }
     ]
   },
@@ -1535,8 +1555,16 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "31/12 17:40",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "01/01 15:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 17:25",
+        "cinema": "Galeries"
       },
       {
         "heure": "01/01 18:20",
@@ -1551,12 +1579,20 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "02/01 17:20",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "02/01 18:20",
         "cinema": "Aventure"
       },
       {
         "heure": "03/01 10:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 15:00",
+        "cinema": "Galeries"
       },
       {
         "heure": "03/01 15:10",
@@ -1569,6 +1605,18 @@
       {
         "heure": "04/01 12:20",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 18:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 20:20",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "05/01 13:10",
+        "cinema": "Galeries"
       }
     ]
   }

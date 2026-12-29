@@ -10,10 +10,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e6c7d843-f865-40cc-a8a9-b48b57f4b1df.jpg",
     "seances": [
       {
-        "heure": "28/12 21:30",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "29/12 21:35",
         "cinema": "Vendôme"
       }
@@ -396,7 +392,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-28367/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 5068
+      "nb_notes_spectateurs": 5069
     }
   },
   {
@@ -551,7 +547,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000004507/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.1,
-      "nb_notes_spectateurs": 55
+      "nb_notes_spectateurs": 63
     }
   },
   {
@@ -583,18 +579,6 @@
     "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6e4bf2c-d3ac-44b7-9601-5f847c59ce70.jpg",
     "seances": [
-      {
-        "heure": "28/12 15:15",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "29/12 11:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "29/12 14:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "31/12 13:50",
         "cinema": "Aventure"
@@ -769,192 +753,42 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-313265/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 1338
+      "nb_notes_spectateurs": 1365
     }
   },
   {
-    "titre": "Avengers : Doomsday",
+    "titre": "Best of 2026 - I Swear",
     "annee": 2026,
-    "duree_minutes": 150,
+    "duree_minutes": 121,
     "realisateurs": [
-      "Anthony Russo",
-      "Joe Russo"
+      "Kirk Jones"
     ],
-    "synopsis": "Dans \"Avengers: Doomsday\", des héros emblématiques issus de trois univers distincts sont entraînés dans une confrontation inévitable et mortelle, face à une menace existentielle sans précédent, plus redoutable que tout ce qu’ils ont connu jusqu’à présent.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/f2f91907-b1cc-49da-8810-05724ed50f5b.jpg",
+    "synopsis": "Dans les années 1980, John Davidson grandit avec le syndrome de Gilles de la Tourette, une pathologie encore largement méconnue. Entre incompréhension, stigmatisation et détermination, son parcours d’abord semé d'embûches se transforme en combat pour être reconnu tel qu’il est, au-delà des préjugés.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/294a5066-60c6-4de2-97ba-6a84cd9dda77.jpg",
     "seances": [
       {
-        "heure": "28/12 17:20",
-        "cinema": "Le Stockel"
+        "heure": "04/01 19:00",
+        "cinema": "Aventure"
       }
     ],
-    "allocine": {
-      "allocine_id": "269068",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-269068/critiques/presse/",
-      "note_moyenne_presse": 2.4,
-      "nb_critiques_presse": 26,
-      "critiques_presse": [
-        {
-          "titre_presse": "Dernières Nouvelles d'Alsace",
-          "note": 4.0,
-          "auteur": "Thibault Liessi",
-          "citation": "Des événements apocalyptiques que les frères Russo, eux aussi de retour après Avengers : Endgame, mettent en scène de manière assez convaincante, réussissant à tenir un casting étendu en limitant les péripéties annexes, ce qui permet à certains acteurs de tirer leur épingle du jeu (Chris Hemsworth ou Vanessa Kirby en tête)."
-        },
-        {
-          "titre_presse": "Diverto",
-          "note": 4.0,
-          "auteur": "Sébastien Delecroix",
-          "citation": "La saga qui a révolutionné le genre superhéroïque est de retour pour un épique déluge d’action."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 4.0,
-          "auteur": "Thibault Liessi",
-          "citation": "Avengers : Doomsday se révèle convaincant, même si sa fin va prêter le flanc à de nombreux débats."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "Olivier Delcroix",
-          "citation": "Anthony et Joe Russo livrent un blockbuster crépusculaire, qui offre un dernier tour de piste aux X-Men, Quatre Fantastique et Avengers face à l’inexpugnable méchant incarné par un impérial Robert Downey Jr."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 4.0,
-          "auteur": "Romain Dubois",
-          "citation": "POUR - Une ambitieuse et salutaire synthèse des univers Marvel, capable de relancer une franchise en perte de vitesse tout en renouant avec l’esprit foisonnant des comics."
-        },
-        {
-          "titre_presse": "20 Minutes",
-          "note": 3.0,
-          "auteur": "Caroline Vié",
-          "citation": "Avengers Doomsdays offre une démonstration du pouvoir du fan service tout en révélant les limites. Les fans devraient se délecter devant une œuvre conçue pour leur plaisir et on se réjouit sincèrement pour eux."
-        },
-        {
-          "titre_presse": "La Voix du Nord",
-          "note": 3.0,
-          "auteur": "Christophe Caron",
-          "citation": "À la peine ces dernières années, l’univers cinématographique Marvel tente de se relancer avec un giga-diptyque dont la première partie, « Avengers : Doomsday », oppose une kyrielle de super-héros à Doctor Doom, nouvel antagoniste. Il y a à prendre et à laisser, dans cette mission sauvetage, en attendant la suite."
-        },
-        {
-          "titre_presse": "Le Journal du Geek",
-          "note": 3.0,
-          "auteur": "Julie Hay",
-          "citation": "Prendre des risques, ça ne paie pas toujours. Avengers : Doomsday n’est pas le blockbuster miraculeux qu’on espérait. La fin du monde chez Marvel ressemble surtout à la fin d’un règne des superhéros au cinéma. Robert Downey Jr sauve ce film où règne le chaos."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 3.0,
-          "auteur": "Renaud Baronian",
-          "citation": "Si le très attendu nouveau Marvel en met plein la vue, il épuise par une surenchère de concepts et de héros présents à l’écran."
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 3.0,
-          "auteur": "Bruno Deruisseau",
-          "citation": "Le film détourne cette figure de tech mogul qu’incarnait Tony Stark et qui avait été comparée à une personnalité réel comme Elon Musk pour en faire une sortie de Magicien d’Oz, de sorcier fasciste, de variations sur le mythe de Raspoutine."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 3.0,
-          "auteur": "Andrès Godefroy",
-          "citation": "Robert Downey Jr revient en force dans la peau du célèbre Docteur Doom. Entre retrouvailles et surprises, l’intrigue ravira, à coup sûr, les fans de la première heure."
-        },
-        {
-          "titre_presse": "Critikat.com",
-          "note": 2.0,
-          "auteur": "Josué Morel",
-          "citation": "La sortie de Doomsday, qui opère dès sa première séquence une jonction directe avec le début de la vague de films de super-héros dans les années 2000 (X-Men et Spider-Man), permet de mesurer ce que le genre a perdu au fil du développement de « l’univers étendu » Marvel."
-        },
-        {
-          "titre_presse": "Ecran Large",
-          "note": 2.0,
-          "auteur": "Alexandre Janowiak",
-          "citation": "Avengers : Doomsday raconte, presque malgré lui, pourquoi le MCU doit s’auto-détruire pour espérer renaître de ses cendres. Dommage qu’il le fasse si mal."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 2.0,
-          "auteur": "Arnaud Sagnard",
-          "citation": "Très attendu, le nouveau volet de la franchise « Avengers » déçoit. En rassemblant des super-héros peu convaincants face à un nouveau méchant, le film des frères Russo s’épuise en vain perdant au passage toute substance."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 2.0,
-          "auteur": "Jacques Mandelbaum",
-          "citation": "Embouteillage de super-héros dans l’univers Marvel."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 2.0,
-          "auteur": "Chloé Caye",
-          "citation": "Un cocktail d'accumulation de caméos et d'effets spéciaux qui peine à masquer les limites d'une franchise enlisée dans ses propres mécanismes."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 2.0,
-          "auteur": "Simon Hoareau",
-          "citation": "Annoncé comme un film événement, \"Avengers : Doomsday\" devait tourner la page du multivers Marvel. Mais c’est compter sans les frères Russo qui, à défaut de faire du cinéma, préfèrent instrumentaliser la nostalgie et cultiver une esthétique algorithmique."
-        },
-        {
-          "titre_presse": "Paris Match",
-          "note": 2.0,
-          "auteur": "Christophe Carrière",
-          "citation": "« Exaspérément impressionnant ». Cela peut être pris comme un compliment tant la débauche visuelle dépasse l’entendement, mais également comme un reproche tant la surenchère d’effets spéciaux et de sons fatigue les yeux et casse la tête."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 2.0,
-          "auteur": "Augustin Pietron-Locatelli",
-          "citation": "Bien que spectaculaire et rythmé, le trente-neuvième opus de l’univers Marvel souffre d’une promo monstre qui a éventé ses principales révélations et d’un scénario bourratif."
-        },
-        {
-          "titre_presse": "Abus de Ciné",
-          "note": 1.0,
-          "auteur": "Ray Lamaj",
-          "citation": "Il n’y a tellement rien qui va dans cet objet audiovisuel, qu’on se demande quoi dire et dans quel ordre. […] \"Avengers : Doomsday\" est le pire film \"Avengers\" et l’un des pires du MCU, preuve que la fatalité finit par toucher tout le monde."
-        },
-        {
-          "titre_presse": "GQ",
-          "note": 1.0,
-          "auteur": "Adam Sanchez",
-          "citation": "Un blockbuster indigent qui concentre tous les pires aspects du MCU et les étale fièrement au visage du spectateur."
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 1.0,
-          "auteur": "Cyprien Caddeo",
-          "citation": "Pensé avant tout pour les fans les moins regardants de la franchise, le dernier-né de Marvel laisse entrevoir ce que donnerait, esthétiquement, une industrie du cinéma post-humaine, confiée à une intelligence artificielle."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 1.0,
-          "auteur": "Yaël Djender",
-          "citation": "Des retrouvailles artificielles aux effets spéciaux hideux, le nouveau blockbuster des frères Russo pousse tous les travers de cet univers partagé à son paroxysme. On a mal à notre Marvel."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 1.0,
-          "auteur": "Jérémy Piette",
-          "citation": "Marvel sort un énième opus avec ses super-héros bankable, piloté par les frères Russo, où les mondes et les époques s’entremêlent à outrance. Un crash cosmique."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 1.0,
-          "auteur": "La rédaction",
-          "citation": "Sept ans après Endgame, Marvel sacrifie son propre héritage sur l'autel du fan service et du box-office avec le retour de Robert Downey Jr. et Chris Evans."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 1.0,
-          "auteur": "Victoire Marin",
-          "citation": "CONTRE - Loin d’être un renouveau pour Marvel, Avengers Doomsday est l’ultime constat d’échec : une preuve de l’impossibilité à se renouveler quand l’appât du gain est l’unique moteur de la création."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-269068/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.0,
-      "nb_notes_spectateurs": 5065
-    }
+    "allocine": null
+  },
+  {
+    "titre": "Best of 2026 - La Gradiva",
+    "annee": 2026,
+    "duree_minutes": 145,
+    "realisateurs": [
+      "Marine Atlan"
+    ],
+    "synopsis": "Un groupe de lycéens français, en voyage scolaire, sont à Naples dans le but de visiter les ruines de Pompéi, mais ils éprouvent, l'un après l'autre, le désir et la colère en découvrant des corps pétrifiés par le Vésuve en 79.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d9b1940-903d-428e-aa2f-6aa19e493187.jpg",
+    "seances": [
+      {
+        "heure": "04/01 18:30",
+        "cinema": "Palace"
+      }
+    ],
+    "allocine": null
   },
   {
     "titre": "Billie, à la croisée des mondes",
@@ -968,24 +802,16 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2678dcee-9ae6-4952-9aad-fd56e50dbdb2.jpg",
     "seances": [
       {
-        "heure": "29/12 10:15",
+        "heure": "30/12 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "30/12 13:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 13:00",
         "cinema": "Galeries"
-      },
-      {
-        "heure": "29/12 13:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "29/12 13:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "30/12 13:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "30/12 13:10",
-        "cinema": "Aventure"
       },
       {
         "heure": "31/12 13:10",
@@ -1159,7 +985,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-312529/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 952
+      "nb_notes_spectateurs": 963
     }
   },
   {
@@ -1173,16 +999,16 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1f6d21f4-86b6-486f-a529-31d8b477e40e.jpg",
     "seances": [
       {
-        "heure": "29/12 10:30",
+        "heure": "30/12 12:50",
         "cinema": "Galeries"
       },
       {
-        "heure": "29/12 13:45",
-        "cinema": "Vendôme"
+        "heure": "01/01 12:55",
+        "cinema": "Galeries"
       },
       {
-        "heure": "29/12 14:00",
-        "cinema": "Cineflagey"
+        "heure": "03/01 12:30",
+        "cinema": "Galeries"
       }
     ],
     "allocine": {
@@ -1362,7 +1188,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-319971/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 132
+      "nb_notes_spectateurs": 145
     }
   },
   {
@@ -1373,18 +1199,6 @@
     "synopsis": "",
     "affiche_url": null,
     "seances": [
-      {
-        "heure": "28/12 15:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 18:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "29/12 13:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "29/12 15:40",
         "cinema": "Aventure"
@@ -1427,6 +1241,18 @@
       },
       {
         "heure": "03/01 18:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 15:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 21:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "05/01 14:00",
         "cinema": "Aventure"
       }
     ],
@@ -1510,24 +1336,24 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
       {
-        "heure": "28/12 21:20",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 21:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "29/12 12:45",
-        "cinema": "Palace"
-      },
-      {
         "heure": "29/12 16:30",
         "cinema": "Galeries"
       },
       {
         "heure": "29/12 18:40",
         "cinema": "Vendôme"
+      },
+      {
+        "heure": "01/01 13:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 15:20",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 16:30",
+        "cinema": "Galeries"
       }
     ],
     "allocine": {
@@ -1761,7 +1587,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000036932/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 2558
+      "nb_notes_spectateurs": 2582
     }
   },
   {
@@ -2022,7 +1848,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000017168/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 1226
+      "nb_notes_spectateurs": 1241
     }
   },
   {
@@ -2053,14 +1879,6 @@
     "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
-      {
-        "heure": "28/12 16:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 21:35",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "29/12 18:40",
         "cinema": "Palace"
@@ -2267,7 +2085,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-302095/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 1163
+      "nb_notes_spectateurs": 1189
     }
   },
   {
@@ -2280,22 +2098,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d2eaa71b-817b-4028-a27b-e7e09baf7a46.jpg",
     "seances": [
-      {
-        "heure": "28/12 15:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 18:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 21:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 21:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "29/12 15:15",
         "cinema": "Palace"
@@ -2317,8 +2119,20 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "30/12 17:10",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "30/12 18:20",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 21:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "01/01 18:20",
+        "cinema": "Galeries"
       },
       {
         "heure": "01/01 20:50",
@@ -2327,6 +2141,14 @@
       {
         "heure": "02/01 18:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 21:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "03/01 20:30",
+        "cinema": "Galeries"
       },
       {
         "heure": "03/01 20:50",
@@ -2546,7 +2368,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-324508/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 4725
+      "nb_notes_spectateurs": 5029
     }
   },
   {
@@ -2557,30 +2379,6 @@
     "synopsis": "La famille de Gheorghius, roumano-norvégienne, profondément religieuse et conservatrice, s'installe dans un village au bout d'un fjord en Norvège. Bien que le couple élève ses cinq enfants selon les principes et les valeurs de la Bible, il tisse des liens étroits avec ses nouveaux voisins. Mais lorsqu’un jour Elia, l’aînée des enfants Gheorghiu, se présente à l’école couverte de bleus, l’alerte est donnée et la communauté villageoise se retourne complètement contre le mode d’éducation traditionnel des parents…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
     "seances": [
-      {
-        "heure": "28/12 15:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 18:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 18:05",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 18:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "29/12 13:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "29/12 15:40",
         "cinema": "Vendôme"
@@ -2598,8 +2396,32 @@
         "cinema": "Palace"
       },
       {
+        "heure": "30/12 17:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "31/12 17:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "01/01 15:30",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 17:50",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "02/01 18:40",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 16:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 13:30",
+        "cinema": "Galeries"
       }
     ],
     "allocine": {
@@ -2863,7 +2685,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-188280/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 4039
+      "nb_notes_spectateurs": 4048
     }
   },
   {
@@ -2889,7 +2711,7 @@
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-21849/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 98
+      "nb_notes_spectateurs": 99
     }
   },
   {
@@ -2902,18 +2724,6 @@
     "synopsis": "Sylvester Stallone, jeune acteur fauché, écrit un scénario qu’un grand studio de cinéma veut lui acheter. Mais le comédien refuse de le vendre à moins de pouvoir jouer le rôle principal. Confronté à des refus à chaque étape, Stallone mise tout sur lui-même et s'obstine à vouloir incarner le personnage qui finira par changer le cours de sa vie à jamais – celui de Rocky Balboa.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/99d6bc9d-2036-4ddb-a9b9-216f00812572.jpg",
     "seances": [
-      {
-        "heure": "28/12 15:55",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 18:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 21:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "29/12 15:55",
         "cinema": "Vendôme"
@@ -2939,7 +2749,7 @@
       "allocine_id": "1000002678",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000002678/critiques/presse/",
       "note_moyenne_presse": 3.8,
-      "nb_critiques_presse": 35,
+      "nb_critiques_presse": 36,
       "critiques_presse": [
         {
           "titre_presse": "Abus de Ciné",
@@ -3036,6 +2846,12 @@
           "note": 4.0,
           "auteur": "Marc-Aurèle Garreau",
           "citation": "\"I Play Rocky\" est un feel-good movie imparable, une ode aux outsiders et un hommage touchant au film extraordinaire qu’il raconte."
+        },
+        {
+          "titre_presse": "Le Figaro",
+          "note": 4.0,
+          "auteur": "Etienne Sorin",
+          "citation": "\"I Play Rocky\" n’est pas un film sur un film de boxe. C’est un film sur l’amour du cinéma."
         },
         {
           "titre_presse": "Les Echos",
@@ -3154,7 +2970,209 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000002678/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 1070
+      "nb_notes_spectateurs": 1189
+    }
+  },
+  {
+    "titre": "Jim Queen",
+    "annee": 2026,
+    "duree_minutes": 85,
+    "realisateurs": [
+      "Marco Nguyen",
+      "Nicolas Athané"
+    ],
+    "synopsis": "Et si un virus avait le pouvoir de vous rendre… hétéro ? C’est le drame terrible que vit Jim, icône sexy de la scène gay parisienne, bientôt lancé dans une quête hilarante pour guérir de cette terrible maladie. Le film a fait l’unanimité au dernier Festival de Cannes et tord avec bonheur quelques clichés sur l’homosexualité qui ont la dent dure !",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/8ce5d38a-c6c0-4ba9-8dc0-943ad7e49170.jpg",
+    "seances": [
+      {
+        "heure": "04/01 19:00",
+        "cinema": "Galeries"
+      }
+    ],
+    "allocine": {
+      "allocine_id": "310112",
+      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-310112/critiques/presse/",
+      "note_moyenne_presse": 4.1,
+      "nb_critiques_presse": 29,
+      "critiques_presse": [
+        {
+          "titre_presse": "Dernières Nouvelles d'Alsace",
+          "note": 5.0,
+          "auteur": "Nathalie Chifflet",
+          "citation": "Jim Queen en fait trop, mais trop bien, méchamment satirique, férocement bien vu. Attention au virus contagieux de l’hilarité."
+        },
+        {
+          "titre_presse": "Le Dauphiné Libéré",
+          "note": 5.0,
+          "auteur": "Nathalie Chifflet",
+          "citation": "Entre Jim le musclé et Lucien le chétif, il y a comme un duo de buddy movie, cousins de corps de Laurel et Hardy."
+        },
+        {
+          "titre_presse": "Le Journal du Geek",
+          "note": 5.0,
+          "auteur": "Amandine Jonniaux",
+          "citation": "Bobbypills signe un premier long métrage qui n'a rien d'un galop d'essai. Jim Queen est drôle, politique, documenté et visuellement impeccable. On chipote sur un rythme qui accuse le coup dans son dernier tiers, mais on ressort de la salle avec l'envie d'en parler à tout le monde. C'est d'ailleurs ce qu'on a fait."
+        },
+        {
+          "titre_presse": "Libération",
+          "note": 5.0,
+          "auteur": "Marius Chapuis",
+          "citation": "Epopée d’erotic fantasy où une icône gay est subitement atteinte d’hétérosexualité, le film du génial studio français Bobbypills est drôle et survolté."
+        },
+        {
+          "titre_presse": "Mad Movies",
+          "note": 5.0,
+          "auteur": "François Cau",
+          "citation": "L'œil est caressé par la profusion visuelle de chaque plan, l'oreille chatouillée par l'acidité des dialogues, les zygomatiques secoués par une infinité de détails couillons et d'élans satiriques portés à un délicieux paroxysme."
+        },
+        {
+          "titre_presse": "Ouest France",
+          "note": 5.0,
+          "auteur": "Maxime Wettweis",
+          "citation": "Provoquant, drôle, didactique."
+        },
+        {
+          "titre_presse": "Abus de Ciné",
+          "note": 4.0,
+          "auteur": "Olivier Bachelard",
+          "citation": "Un film d’animation délirant sur le milieu queer, où tout est vrai (ou presque)."
+        },
+        {
+          "titre_presse": "Cahiers du Cinéma",
+          "note": 4.0,
+          "auteur": "Hélène Boons",
+          "citation": "(…) les mille et une nuances de rose d’un délire parodique s’imposant comme mythe, avec son lexique, sa géographie (le labyrinthe du Louvre), ses fantasmes (nazis à talonnettes compris), sa violence, sa hiérarchie et ses archétypes : drags et kiffeurs, twinks maigrelets et bears en bedaine, avec un fort tropisme parisien."
+        },
+        {
+          "titre_presse": "CinemaTeaser",
+          "note": 4.0,
+          "auteur": "Renan Cros",
+          "citation": "Un gros plaisir gonflé à bloc."
+        },
+        {
+          "titre_presse": "Ecran Large",
+          "note": 4.0,
+          "auteur": "Antoine Desrues",
+          "citation": "Un vrai film pop malin, qui fait de son mix d’influences un cri de ralliement culturel. Et puis, qu’est-ce que c’est drôle !"
+        },
+        {
+          "titre_presse": "Franceinfo Culture",
+          "note": 4.0,
+          "auteur": "Laurence Houot",
+          "citation": "Derrière son outrance réjouissante (et instructive !), le film offre aussi une tonalité plus mélancolique sur la violence et l'intolérance dont sont aujourd'hui toujours victimes les homosexuels, avec en filigrane, la menace d'un retour en arrière qui plane sur la communauté."
+        },
+        {
+          "titre_presse": "Konbini",
+          "note": 4.0,
+          "auteur": "La Rédaction",
+          "citation": "Une dynamite pop et queer qui a tout pour devenir culte. Cette comédie haute en couleur se révèle touchante, drôle, ultra référencée et pertinente."
+        },
+        {
+          "titre_presse": "L'Humanité",
+          "note": 4.0,
+          "auteur": "Cyprien Caddeo",
+          "citation": "le film assume fièrement sa charge politique, incarnée dans une confrontation finale avec une antagoniste sans équivoque, dont le patronyme renvoie autant à Christine Boutin qu'aux années sida."
+        },
+        {
+          "titre_presse": "L'Obs",
+          "note": 4.0,
+          "auteur": "Nicolas Schaller",
+          "citation": "On n’en dira pas plus sinon vous enjoindre à adopter le mantra de Jim – « Reste toi-même, les autres sont déjà pris » – et faire un triomphe à ce joyeux délire qui ne prend pas les cockrings pour des ronds de serviette."
+        },
+        {
+          "titre_presse": "La Septième Obsession",
+          "note": 4.0,
+          "auteur": "Xavier Leherpeur",
+          "citation": "John Waters n’est pas loin, et c’est le plus compliment que l’on puisse adresse à cette volcanique éruption trash et queer."
+        },
+        {
+          "titre_presse": "Le Figaro",
+          "note": 4.0,
+          "auteur": "Eric Neuhoff",
+          "citation": "Un film d’animation à mourir de rire."
+        },
+        {
+          "titre_presse": "Le Monde",
+          "note": 4.0,
+          "auteur": "J. Ma.",
+          "citation": "Tout cela s’inscrivant dans une esthétique pop et camp de la plus belle eau. Soit l’hyperbole et l’autodérision comme forme critique des normes sociales, le delirium de l’uniforme, des couleurs et du travestissement."
+        },
+        {
+          "titre_presse": "Le Parisien",
+          "note": 4.0,
+          "auteur": "Catherine Balle",
+          "citation": "Une comédie animée trash et hilarante sur des homos menacés de disparition."
+        },
+        {
+          "titre_presse": "Le Point",
+          "note": 4.0,
+          "auteur": "Marc Godin",
+          "citation": "Un des films les plus libres, hilarants et politiques de l'année."
+        },
+        {
+          "titre_presse": "Les Echos",
+          "note": 4.0,
+          "auteur": "La Rédaction",
+          "citation": "Une réflexion profonde sur le regard."
+        },
+        {
+          "titre_presse": "Les Inrockuptibles",
+          "note": 4.0,
+          "auteur": "Jean-Marc Lalanne",
+          "citation": "À ce pamphlet échauffé contre l’hétérosexualité oppressive, \"Jim Queen\" combine une satire moqueuse mais tendre des stéréotypes gays, son clanisme, sa propension à produire ses propres normes. Il sait rire contre (l’oppression) et avec (l’autodérision), militant et joueur."
+        },
+        {
+          "titre_presse": "Paris Match",
+          "note": 4.0,
+          "auteur": "Fabrice Leclerc",
+          "citation": "Jouisseur et jouissif, « Jim Queen » est la meilleure des réponses aux rétrogrades de tous poils."
+        },
+        {
+          "titre_presse": "Première",
+          "note": 4.0,
+          "auteur": "Gael Golhen",
+          "citation": "Le cœur du film, c'est autant les blagues culs de Jim que le cheminement de Lucien, jeune gay encore planqué, qui apprend à s'assumer en accompagnant son idole déchue. Et l'animation élastique, obscène et joyeusement régressive, puise avec délice dans le cartoon adulte américain et dans une tradition française qui s'assume enfin."
+        },
+        {
+          "titre_presse": "So Film",
+          "note": 4.0,
+          "auteur": "Alfred Sebald",
+          "citation": "Un film, souvent très drôle, qui se montre authentiquement émouvant."
+        },
+        {
+          "titre_presse": "Sud Ouest",
+          "note": 4.0,
+          "auteur": "Julien Rousset",
+          "citation": "Acide, pop, « Jim Queen » est évidemment une réponse toute en fantaisie et en humour à l’homophobie, mais le scénario, malin, n’épargne pas les gays. Le film se moque tendrement mais sûrement de certains conformismes et diktats."
+        },
+        {
+          "titre_presse": "Télérama",
+          "note": 4.0,
+          "auteur": "Louis Guichard",
+          "citation": "Un regard hilarant et abrasif sur la société et la sexualité."
+        },
+        {
+          "titre_presse": "Voici",
+          "note": 4.0,
+          "auteur": "La Rédaction",
+          "citation": "Gags énormes, répliques vouées à devenir cultes, esthétique colorée : imparable !"
+        },
+        {
+          "titre_presse": "Le Journal du Dimanche",
+          "note": 3.0,
+          "auteur": "Stéphanie Belpêche",
+          "citation": "Cette comédie satirique à l’esthétique de manga et pour le moins inattendue ose, provoque mais surtout s’avère très drôle par sa liberté totale !"
+        },
+        {
+          "titre_presse": "Les Fiches du Cinéma",
+          "note": 3.0,
+          "auteur": "Thomas Fouet",
+          "citation": "D’abord joyeusement camp et transgressif, ce premier long métrage d’animation s’épuise, et se disperse, hélas, sur la durée."
+        }
+      ],
+      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-310112/critiques/spectateurs/",
+      "note_moyenne_spectateurs": 4.3,
+      "nb_notes_spectateurs": 2922
     }
   },
   {
@@ -3234,8 +3252,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-274111/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 2.9,
-      "nb_notes_spectateurs": 455
+      "note_moyenne_spectateurs": 3.0,
+      "nb_notes_spectateurs": 528
     }
   },
   {
@@ -3320,7 +3338,70 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-8488/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 74890
+      "nb_notes_spectateurs": 74895
+    }
+  },
+  {
+    "titre": "L'incroyable Noël de Shaun le mouton",
+    "annee": 2023,
+    "duree_minutes": 52,
+    "realisateurs": [
+      "Steve Cox"
+    ],
+    "synopsis": "Un programme de 2 courts métrages :\nJoyeux Noël, Timmy ! (22 min)\nShaun le mouton, L’échappée de Noël (30 min)\n\nCette année, Noël devrait être parfait ! Sauf qu’avec Shaun et son troupeau d’amis rien ne se passe jamais comme prévu… Les joyeux préparatifs se transforment rapidement en une mission quasi impossible : entre les guirlandes tyroliennes, les paquets cadeaux surprises et les enfants pas vraiment sages, ça ne va pas être une mince affaire de réunir tout le monde autour du sapin. Prêts pour une course poursuite en traineau ? À vos marques, prêts, moutonnez !",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/82d4f379-602d-4cb5-b988-8b52d76cfba0.jpg",
+    "seances": [
+      {
+        "heure": "02/01 11:00",
+        "cinema": "Galeries"
+      }
+    ],
+    "allocine": {
+      "allocine_id": "308778",
+      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-308778/critiques/presse/",
+      "note_moyenne_presse": 3.8,
+      "nb_critiques_presse": 6,
+      "critiques_presse": [
+        {
+          "titre_presse": "Le Parisien",
+          "note": 5.0,
+          "auteur": "Renaud Baronian",
+          "citation": "En réunissant deux anciens courts-métrages du studio d’animation britannique Aardman, ce programme pour les plus jeunes offre, en avance et dès ce mercredi en salles, le plus drôle des films de Noël."
+        },
+        {
+          "titre_presse": "L'Obs",
+          "note": 4.0,
+          "auteur": "Xavier Leherpeur",
+          "citation": "Une recette unique composée de folies scénaristiques et de cascades visuelles jusqu’à l’ultime image de ce cartoon revigorant d’humour absurde. En complément de programme, « Joyeux Noël Timmy », où le neveu de Shaun a commandé au bonhomme rouge un tricycle. Mais sa lettre n’est pas partie… Catastrophe !"
+        },
+        {
+          "titre_presse": "Télé Loisirs",
+          "note": 4.0,
+          "auteur": "Camille Brun",
+          "citation": "Très drôle, le film égratigne le monde égoïste des influenceurs."
+        },
+        {
+          "titre_presse": "Télérama",
+          "note": 4.0,
+          "auteur": "Cécile Mury",
+          "citation": "Dans ce calendrier de l’avent coloré, rien ne manque au tableau de saison : neige, sapins, cadeaux, guirlandes, quiproquos et péripéties drôles et douces, pour enchanter les petits spectateurs."
+        },
+        {
+          "titre_presse": "Le Journal du Dimanche",
+          "note": 3.0,
+          "auteur": "Stéphanie Belpêche",
+          "citation": "Amusant, tendre et inventif."
+        },
+        {
+          "titre_presse": "Les Fiches du Cinéma",
+          "note": 3.0,
+          "auteur": "Valentine Verhague",
+          "citation": "À l’occasion de Noël, le studio Aardman sort de son chapeau de nouvelles aventures pour Shaun et sa famille. Bien qu’inégal, ce programme bénéficie, dans sa deuxième partie, d’une belle inventivité visuelle, au service d’un récit rocambolesque et ludique."
+        }
+      ],
+      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-308778/critiques/spectateurs/",
+      "note_moyenne_spectateurs": 3.4,
+      "nb_notes_spectateurs": 79
     }
   },
   {
@@ -3575,7 +3656,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-318225/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 2678
+      "nb_notes_spectateurs": 2686
     }
   },
   {
@@ -3590,39 +3671,7 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/11b4ebb7-fa7a-4938-864c-bb0a4e7d2244.jpeg",
     "seances": [
       {
-        "heure": "28/12 16:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 16:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 19:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 20:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 20:50",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 21:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "29/12 12:20",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "29/12 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "29/12 14:55",
+        "heure": "29/12 14:45",
         "cinema": "Palace"
       },
       {
@@ -3650,20 +3699,60 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "30/12 20:30",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "30/12 21:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "31/12 12:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "31/12 20:45",
+        "cinema": "Galeries"
       },
       {
         "heure": "01/01 18:00",
         "cinema": "Aventure"
       },
       {
+        "heure": "01/01 20:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 12:15",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "02/01 20:45",
         "cinema": "Aventure"
       },
       {
+        "heure": "02/01 20:45",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "03/01 18:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 19:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 12:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 20:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "05/01 12:00",
+        "cinema": "Galeries"
       }
     ],
     "allocine": {
@@ -3939,7 +4028,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000024810/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 1653
+      "nb_notes_spectateurs": 1761
     }
   },
   {
@@ -3953,8 +4042,12 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
     "seances": [
       {
-        "heure": "29/12 14:00",
-        "cinema": "Palace"
+        "heure": "30/12 13:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "31/12 10:00",
+        "cinema": "Galeries"
       }
     ],
     "allocine": null
@@ -3969,42 +4062,6 @@
     "synopsis": "1943. Les Nazis occupent la Belgique et confisquent le quotidien national Le Soir à ses propriétaires pour en faire leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir. Le même papier, le même titre, le même format, mais truffé d'articles ridiculisant l'occupant ? Ceci est la folle aventure et l'histoire vraie du faux numéro d’un vrai journal…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
-      {
-        "heure": "28/12 15:55",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 16:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "28/12 16:15",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "28/12 18:10",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 18:45",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 18:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "28/12 20:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "29/12 12:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "29/12 13:50",
-        "cinema": "Galeries"
-      },
       {
         "heure": "29/12 15:55",
         "cinema": "Vendôme"
@@ -4026,6 +4083,14 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "30/12 14:50",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "31/12 15:10",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "31/12 16:10",
         "cinema": "Aventure"
       },
@@ -4034,8 +4099,20 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "01/01 14:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 14:40",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "02/01 16:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 12:20",
+        "cinema": "Galeries"
       },
       {
         "heure": "03/01 13:00",
@@ -4043,6 +4120,18 @@
       },
       {
         "heure": "04/01 14:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 17:40",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 18:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "05/01 14:00",
         "cinema": "Aventure"
       }
     ],
@@ -4080,7 +4169,7 @@
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-239/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.5,
-      "nb_notes_spectateurs": 6757
+      "nb_notes_spectateurs": 6758
     }
   },
   {
@@ -4094,16 +4183,24 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
       {
-        "heure": "29/12 10:30",
-        "cinema": "Palace"
+        "heure": "29/12 14:30",
+        "cinema": "Vendôme"
       },
       {
-        "heure": "29/12 12:20",
+        "heure": "30/12 11:30",
         "cinema": "Galeries"
       },
       {
-        "heure": "29/12 14:30",
-        "cinema": "Vendôme"
+        "heure": "31/12 10:20",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 10:10",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "03/01 11:00",
+        "cinema": "Galeries"
       }
     ],
     "allocine": {
@@ -4176,75 +4273,6 @@
     "allocine": null
   },
   {
-    "titre": "Manhattan",
-    "annee": 1979,
-    "duree_minutes": 95,
-    "realisateurs": [
-      "Woody Allen"
-    ],
-    "synopsis": "La séduction d'un New York en noir et blanc, sur des musiques de Gershwin -et les amours névrotiques de Woody, coincé entre amante-Lolita, épouse lesbienne et désirable snobinette.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/cdbacf50-1233-4738-8583-af1819d0f723.jpeg",
-    "seances": [
-      {
-        "heure": "28/12 19:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1617",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1617/critiques/presse/",
-      "note_moyenne_presse": 4.6,
-      "nb_critiques_presse": 7,
-      "critiques_presse": [
-        {
-          "titre_presse": "Le Figaro",
-          "note": 5.0,
-          "auteur": "La rédaction",
-          "citation": "Voir la critique sur www.lefigaro.fr"
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 5.0,
-          "auteur": "Jean De Baroncelli",
-          "citation": "La mise en scène est d'une simplicité, d'une efficacité exemplaire. La photo est très belle. (…) L'interprétation parfaite. Le Monde, 15 mai 79"
-        },
-        {
-          "titre_presse": "Positif",
-          "note": 5.0,
-          "auteur": "Robert Benayoun",
-          "citation": "Woody Allen, le Philosophe sauvage, ronge jusqu'à la poussière l'os des civilisations en ménopause. Positif 222, septembre 79"
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 5.0,
-          "auteur": "Frédéric Mairy",
-          "citation": "\"Il adorait New York.\" Et on adore Manhattan. Point."
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 4.0,
-          "auteur": "Danièle Dubroux",
-          "citation": "Fiction pure du réel oublié et content de l'être, dérivant sur un flot de discours, il faut dire la modernité de ce cinéma-là. Cahiers du cinéma 302, juillet-août 79"
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 4.0,
-          "auteur": "Gilbert Rochu",
-          "citation": "Woody Allen délaisse peu à peu le burlesque et le pastiche, pour un scénario plus cohérent, un humour toujours plus noir. Libération, 5 décembre 79"
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 4.0,
-          "auteur": "Alain Remond",
-          "citation": "Woody Allen nous est devenu indispensable : comment se passer de son regard à la fois lucide, cynique, tendre et amusé sur nos petits problèmes et nos grandes questions ? Télérama, 23 mai 79"
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1617/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 8196
-    }
-  },
-  {
     "titre": "Mariage au goût d'orange",
     "annee": 2026,
     "duree_minutes": 115,
@@ -4254,10 +4282,6 @@
     "synopsis": "Mars 1978, dans les faubourgs de Nantes. C’est aujourd’hui qu’on marie Jacques, le petit dernier de la fratrie Puig. Banni de la famille, le père n’assiste pas aux noces. Les frères et sœurs sont en revanche tous et toutes là, heureux·ses de se retrouver. Entre Jacques et Martine, c’est un mariage d’amour. Mais l’amour peut-il sauver des blessures de l’enfance ?",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c04c6292-ee59-422a-819b-d13042562735.jpg",
     "seances": [
-      {
-        "heure": "28/12 18:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "29/12 16:15",
         "cinema": "Palace"
@@ -4494,7 +4518,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000033622/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.2,
-      "nb_notes_spectateurs": 1219
+      "nb_notes_spectateurs": 1253
     }
   },
   {
@@ -4714,14 +4738,6 @@
     "synopsis": "Couronné d’un Grand Prix au dernier Festival de Cannes, Minotaur entremêle le récit d’un adultère bourgeois à celui de la décadence des oligarques à l’aube de la guerre en Ukraine. Le dissident russe Zviaguintsev signe un film glaçant, à la mise en scène millimétrée, et dresse un constat terrible sur notre époque.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
-      {
-        "heure": "28/12 20:55",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "29/12 11:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "29/12 17:20",
         "cinema": "Vendôme"
@@ -4964,7 +4980,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000022205/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 1719
+      "nb_notes_spectateurs": 1720
     }
   },
   {
@@ -4978,14 +4994,6 @@
     "synopsis": "À l'aube de leur dernière année de lycée, Minnie vit dans l'ombre de Callie, sa meilleure amie, solaire et populaire. Lorsque celle-ci meurt brutalement dans un accident, Minnie se retrouve sans repères. Elle se rapproche alors de Helen, la mère de Callie, pianiste classique qui lui propose de l'entraîner pour le cabaret organisé par son lycée en l'honneur de Callie. Entre deuil, nouveaux désirs, différences de classe et besoin de s'inventer loin de celle qu'elle a perdue, Mouse raconte avec délicatesse une adolescente qui apprend à devenir elle-même.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1c2ec0f5-5f27-4e30-b46a-f4d2e26ecb87.jpg",
     "seances": [
-      {
-        "heure": "28/12 17:20",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "29/12 14:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "29/12 21:30",
         "cinema": "Vendôme"
@@ -5020,10 +5028,6 @@
     "synopsis": "Deux pré-adolescents ont vécu un événement surnaturel, qui plus tard influence leurs vies. L’un devient un prostitué se lançant dans une vie d’aventures sexuelles, tandis que l’autre se recule dans le fantasme d’un enlèvement extraterrestre. Le style brutal de sincérité d’Araki, dans un film bouleversant qui traite de front l’impact considérable dont les gens apprennent à gérer un passé douloureux et les défenses qu’ils ont construites pour protéger des secrets potentiellement dévastateurs.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/505dcc1f-6329-4bae-bb0c-4ccf21ee776a.jpg",
     "seances": [
-      {
-        "heure": "28/12 18:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "29/12 18:15",
         "cinema": "Palace"
@@ -5176,7 +5180,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-59125/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 6272
+      "nb_notes_spectateurs": 6279
     }
   },
   {
@@ -5192,6 +5196,10 @@
       {
         "heure": "29/12 18:30",
         "cinema": "Cineflagey"
+      },
+      {
+        "heure": "03/01 10:00",
+        "cinema": "Galeries"
       }
     ],
     "allocine": {
@@ -5461,7 +5469,34 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000014559/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 2908
+      "nb_notes_spectateurs": 2949
+    }
+  },
+  {
+    "titre": "Performance",
+    "annee": 1970,
+    "duree_minutes": 106,
+    "realisateurs": [
+      "Nicolas Roeg",
+      "Donald Cammel"
+    ],
+    "synopsis": "Le magnétisme de Mick Jagger, en chanteur asexué, plus deux demoiselles équivoques et un tueur traqué, le tout sur fond d'hallucinogènes, de hippies décadents, de Gay London et de psychédélire.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/7321c914-ccf7-45d2-aaaf-5abbaa724184.jpg",
+    "seances": [
+      {
+        "heure": "04/01 21:30",
+        "cinema": "Cinematek"
+      }
+    ],
+    "allocine": {
+      "allocine_id": "131519",
+      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-131519/critiques/presse/",
+      "note_moyenne_presse": null,
+      "nb_critiques_presse": 0,
+      "critiques_presse": [],
+      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-131519/critiques/spectateurs/",
+      "note_moyenne_spectateurs": null,
+      "nb_notes_spectateurs": null
     }
   },
   {
@@ -5480,6 +5515,204 @@
       }
     ],
     "allocine": null
+  },
+  {
+    "titre": "Premières Neiges",
+    "annee": 0,
+    "duree_minutes": 0,
+    "realisateurs": [],
+    "synopsis": "",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/21f9f8a5-c5a3-463a-a7a2-4dfb3e466f53.jpeg",
+    "seances": [
+      {
+        "heure": "31/12 11:45",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "02/01 10:00",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "03/01 10:00",
+        "cinema": "Galeries"
+      }
+    ],
+    "allocine": {
+      "allocine_id": "135863",
+      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-135863/critiques/presse/",
+      "note_moyenne_presse": 3.4,
+      "nb_critiques_presse": 18,
+      "critiques_presse": [
+        {
+          "titre_presse": "Cahiers du Cinéma",
+          "note": 4.0,
+          "auteur": "Jean-Michel Frodon",
+          "citation": "Premières Neiges, premier film, ne manque ni de force ni d'ambition."
+        },
+        {
+          "titre_presse": "La Croix",
+          "note": 4.0,
+          "auteur": "Sophie Conrard",
+          "citation": "Une oeuvre subtile, mise en scène avec une émotion contenue."
+        },
+        {
+          "titre_presse": "Le Figaroscope",
+          "note": 4.0,
+          "auteur": "Olivier Delcroix",
+          "citation": "Avec virtuosité, tendresse et force, la jeune cinéaste Aida Begic orchestre une chronique intimiste (...)."
+        },
+        {
+          "titre_presse": "Le Monde",
+          "note": 4.0,
+          "auteur": "Thomas Sotinel",
+          "citation": "(...) Description minutieuse et poétique (...) Au-delà de sa gravité naturelle (...) le film conserve sa profonde humanité."
+        },
+        {
+          "titre_presse": "Les Inrockuptibles",
+          "note": 4.0,
+          "auteur": "Léo Soesanto",
+          "citation": "L'approche est celle de la chronique documentaire, aux accents parfois kiarostamiens, servie par une très belle photo fanée et un casting qui sait faire vivre cette communauté isolée..."
+        },
+        {
+          "titre_presse": "Libération",
+          "note": 4.0,
+          "auteur": "Eric Loret",
+          "citation": "Les actrices sont formidables (...) et le scénario parvient à faire passer tranche de vie et message politique sans être ni démonstratif ni misérabilisme."
+        },
+        {
+          "titre_presse": "Ouest France",
+          "note": 4.0,
+          "auteur": "La Rédaction",
+          "citation": "Avec pudeur et rigueur, dans le dénuement et le dépouillement, une forte leçon de vie et d'espoir aux côtés de femmes qui doivent faire leur deuil."
+        },
+        {
+          "titre_presse": "Positif",
+          "note": 4.0,
+          "auteur": "Dominique Martinez",
+          "citation": "Pas de deuil éploré ou de colère tonitruante pour ce récit post-guerre construit sur sept jours et rythmé par la bataille du quotidien."
+        },
+        {
+          "titre_presse": "TéléCinéObs",
+          "note": 4.0,
+          "auteur": "Marie-Elisabeth Rouchy",
+          "citation": "Beauté de la mise en scène, justesse de l'interprétation, force du propos, le film a remporté le grand prix du jury de la Semaine de la Critique à Cannes. Une récompense largement justifiée."
+        },
+        {
+          "titre_presse": "Télérama",
+          "note": 4.0,
+          "auteur": "Mathilde Blottière",
+          "citation": "Conte funeste et réaliste, très sobre, Premières neiges est surtout un film humaniste sur la dignité, qui plie mais ne rompt pas."
+        },
+        {
+          "titre_presse": "aVoir-aLire.com",
+          "note": 4.0,
+          "auteur": "Virgile Dumez",
+          "citation": "Poignant sans être mélodramatique, ce premier film d'une jeune réalisatrice bosniaque évoque avec sensibilité le destin de femmes blessées par la terrible guerre yougoslave. Simple et juste."
+        },
+        {
+          "titre_presse": "Ciné Live",
+          "note": 3.0,
+          "auteur": "Véronique Trouillet",
+          "citation": "Voir le site cinelive.com"
+        },
+        {
+          "titre_presse": "Elle",
+          "note": 3.0,
+          "auteur": "Philippe Trétiack",
+          "citation": "Premier film attachant, pudique et grave, d'ou il ressort que les déchirements de la famille (...) creusent des fossés aux allures des tombes."
+        },
+        {
+          "titre_presse": "Paris Match",
+          "note": 3.0,
+          "auteur": "Alain Spira",
+          "citation": "Des images souvent très belles rachètent une narration pas toujours tenue. Mais (...) ce premier film va (...) modifier le paysage cinématographique en y ajoutant une nouvelle cinéaste."
+        },
+        {
+          "titre_presse": "Studio Magazine",
+          "note": 3.0,
+          "auteur": "Béatrice Toulon",
+          "citation": "Voir le site http://www.studiomag.com"
+        },
+        {
+          "titre_presse": "L'Express",
+          "note": 2.0,
+          "auteur": "La rédaction",
+          "citation": "Voir sur le site www.lexpress.fr"
+        },
+        {
+          "titre_presse": "MCinéma.com",
+          "note": 2.0,
+          "auteur": "Olivier Pélisson",
+          "citation": "(...) Le film fait du sur-place et peine à résister à l'image (...) Mais on gage de retrouver revigorées les prochaines nouvelles de la cinéaste bosniaque."
+        },
+        {
+          "titre_presse": "Première",
+          "note": 2.0,
+          "auteur": "Isabelle Danel",
+          "citation": "Ce premier long métrage possède une force documentaire fulgurante dans sa première partie (...) Dommage que la suite (...) ne soit pas de la même eau (...)"
+        }
+      ],
+      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-135863/critiques/spectateurs/",
+      "note_moyenne_spectateurs": 3.1,
+      "nb_notes_spectateurs": 31
+    }
+  },
+  {
+    "titre": "RKO 281",
+    "annee": 1999,
+    "duree_minutes": 87,
+    "realisateurs": [
+      "Benjamin Ross"
+    ],
+    "synopsis": "En 1939, l’enfant prodige Orson Welles quitte New York — où il a connu le succès à la radio et au théâtre — et, engagé par RKO Pictures, s’installe à Hollywood avec pour objectif de réaliser son premier film.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/99a12cd9-4283-4429-9190-06c324ee6099.jpg",
+    "seances": [
+      {
+        "heure": "04/01 20:00",
+        "cinema": "Cinematek"
+      }
+    ],
+    "allocine": {
+      "allocine_id": "26853",
+      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-26853/critiques/presse/",
+      "note_moyenne_presse": 2.8,
+      "nb_critiques_presse": 5,
+      "critiques_presse": [
+        {
+          "titre_presse": "Le Figaro Magazine",
+          "note": 4.0,
+          "auteur": "V.L.",
+          "citation": "Par le biais de ce tournage mythique, Ross dépeint avec habileté et beaux décors le cinéma américain des années 40."
+        },
+        {
+          "titre_presse": "Le Monde",
+          "note": 3.0,
+          "auteur": "Samuel Blumenfeld",
+          "citation": "La documentation irréprochable (...) masque malheureusement un côté un peu trop hagiographique. L´ambition dévorante de Welles, sa maladresse dans les relations humaines et son arrogance de jeune génie ne sont jamais abordées."
+        },
+        {
+          "titre_presse": "Repérages",
+          "note": 3.0,
+          "auteur": "Teddy Roudaut",
+          "citation": "(...) ceux qui ignoraient tout de la vie d'Orson Welles apprendront peut-être quelque chose, les autres bailleront aux alouettes."
+        },
+        {
+          "titre_presse": "Aden",
+          "note": 2.0,
+          "auteur": "Philippe Piazzo",
+          "citation": "L'intérêt ici se réduit malheureusement au sujet, traité avec peu de passion et beaucoup d'application. Avec, en prime, un acteur presque transparent pour incarner la monstruosité créatrice de Welles, alors âgé de 25 ans."
+        },
+        {
+          "titre_presse": "Télérama",
+          "note": 2.0,
+          "auteur": "Frédéric Strauss",
+          "citation": "(...) le film ne démêle rien, se contentant d'un fatras d'images d'Epinal : le réalisateur visionnaire mais capricieux, le génie tyrannique mais sensible..."
+        }
+      ],
+      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-26853/critiques/spectateurs/",
+      "note_moyenne_spectateurs": 2.9,
+      "nb_notes_spectateurs": 66
+    }
   },
   {
     "titre": "Shana",
@@ -5649,7 +5882,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000022114/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.3,
-      "nb_notes_spectateurs": 704
+      "nb_notes_spectateurs": 710
     }
   },
   {
@@ -5707,255 +5940,6 @@
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-26186/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
       "nb_notes_spectateurs": 13481
-    }
-  },
-  {
-    "titre": "Soudain (All of a Sudden)",
-    "annee": 2026,
-    "duree_minutes": 196,
-    "realisateurs": [
-      "Ryusuke Hamaguchi"
-    ],
-    "synopsis": "Directrice d’un établissement pour personnes âgées, Marie-Lou s’efforce d’instaurer une philosophie de prise en charge innovante, fondée sur l’écoute et le respect de la dignité des résidents, malgré les résistances d’une partie de son personnel. Sa rencontre avec Mari, une metteuse en scène japonaise confrontée à un cancer, va profondément infléchir son parcours. En nouant une amitié profonde et solidaire, les deux femmes unissent leurs forces dans un combat commun : rendre possible ce qui semblait impossible.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
-    "seances": [
-      {
-        "heure": "29/12 13:30",
-        "cinema": "Vendôme"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000024105",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000024105/critiques/presse/",
-      "note_moyenne_presse": 4.3,
-      "nb_critiques_presse": 37,
-      "critiques_presse": [
-        {
-          "titre_presse": "20 Minutes",
-          "note": 5.0,
-          "auteur": "Caroline Vié",
-          "citation": "Ce film léger et grave fascine par son humanité teintée de poésie."
-        },
-        {
-          "titre_presse": "Bande à part",
-          "note": 5.0,
-          "auteur": "Anne-Claire Cieutat",
-          "citation": "Un chef d’œuvre d’une sensibilité et d’une délicatesse absolues."
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 5.0,
-          "auteur": "Fernando Ganzo Cuesta",
-          "citation": "Certains diront que c’est trop long, trop bavard, trop théorique. C’est ne pas voir ce qui fait la beauté du film, toute sa singularité, sa vitalité sensible, l’émotion qu’il parvient à créer en permanence sans jouer pourtant la carte du mélodrame que le scénario lui tend (un cancer incurable) : à part Manoel de Oliveira, on pense à peu de cinéastes capables de trouver un équilibre semblable."
-        },
-        {
-          "titre_presse": "CinemaTeaser",
-          "note": 5.0,
-          "auteur": "Aurélien Allin",
-          "citation": "Ryusuke Hamaguchi réussit là où Kore-eda et Kurosawa avaient échoué : son film en France convainc. Et plus que ça : SOUDAIN est un prodige de cinéma."
-        },
-        {
-          "titre_presse": "Dernières Nouvelles d'Alsace",
-          "note": 5.0,
-          "auteur": "Thibault Liessi",
-          "citation": "Un coup de maître signé Ryūsuke Hamaguchi."
-        },
-        {
-          "titre_presse": "Ecran Large",
-          "note": 5.0,
-          "auteur": "Antoine Desrues",
-          "citation": "Tout simplement l’un des meilleurs films de l’année, et l’apothéose d’un des plus grands cinéastes en activité."
-        },
-        {
-          "titre_presse": "La Croix",
-          "note": 5.0,
-          "auteur": "Céline Rouden",
-          "citation": "Auréolé d’un double prix d’interprétation pour ses actrices au Festival de Cannes, le nouveau film du Japonais Ryusuke Hamaguchi nous entraine dans une Ehpad parisien où l’on pratique l’écoute et la bienveillance et nous emporte très loin dans l’émotion pure."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 5.0,
-          "auteur": "Thibault Liessi",
-          "citation": "Un film-somme et une grande odyssée intime."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 5.0,
-          "auteur": "Jean-François Rauger",
-          "citation": "Tout en creusant ses obsessions (Drive My Car était déjà un grand film sur le langage) et en déplaçant les enjeux de son cinéma, Ryusuke Hamaguchi apparaît comme un des rares cinéastes à trouver ce qui, dans un monde dont la réalité est sans cesse soulignée par sa familiarité, relève de la pensée abstraite, exigeante et excitante. Chef-d'oeuvre."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 5.0,
-          "auteur": "La Rédaction",
-          "citation": "Un chef-d’œuvre d’humanisme et de profondeur auquel on aurait bien donné une Palme d’or à Cannes et qui a remporté un prix d’interprétation pour ses deux actrices exceptionnelles."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 5.0,
-          "auteur": "Olivier De Bruyn",
-          "citation": "Un des sommets de l'année cinéma."
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 5.0,
-          "auteur": "Olivier Joyard",
-          "citation": "On ressort de l’expérience délesté·e de quelques tensions parasites, comme si Hamaguchi s’était personnellement occupé de nos tissus douloureux. Un véritable film-care, à embrasser sans hésiter."
-        },
-        {
-          "titre_presse": "Télé 2 semaines",
-          "note": 5.0,
-          "auteur": "F.-X.T.",
-          "citation": "Tout impressionne dans ce film qui ne ressemble à aucun autre."
-        },
-        {
-          "titre_presse": "Télé Loisirs",
-          "note": 5.0,
-          "auteur": "F.-X.T.",
-          "citation": "Tout impressionne dans ce film qui ne ressemble à aucun autre, et en premier lieu les interprétations magnifiques de Virginie Efira et de Tao Okamoto (...)."
-        },
-        {
-          "titre_presse": "Voici",
-          "note": 5.0,
-          "auteur": "La Rédaction",
-          "citation": "Un très grand film, à ne rater sous aucun prétexte."
-        },
-        {
-          "titre_presse": "Abus de Ciné",
-          "note": 4.0,
-          "auteur": "Christophe Brangé",
-          "citation": "On en ressort le cœur déchiré, abasourdi par une telle maîtrise cinématographique."
-        },
-        {
-          "titre_presse": "Critikat.com",
-          "note": 4.0,
-          "auteur": "Luca Mongai",
-          "citation": "Soudain finit par dessiner un horizon proprement utopique : il s'agit d'inventer pour les personnages, plan après plan, un cadre à habiter ensemble."
-        },
-        {
-          "titre_presse": "Femme Actuelle",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Virginie Efira et Tao Okamoto ont partagé le prix d'interprétation à Cannes. Mais la prestation la plus étonnante vient de Kodai Kurosaki, confondant de vérité."
-        },
-        {
-          "titre_presse": "Franceinfo Culture",
-          "note": 4.0,
-          "auteur": "Laurence Houot",
-          "citation": "Par ces moments de grâce cinématographique, plus que dans les dialogues un peu scolaires et roboratifs, \"Soudain\" offre une réflexion métaphysique qui transmet un message profondément humaniste."
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 4.0,
-          "auteur": "Michaël Mélinard",
-          "citation": "Beau et intrigant."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 4.0,
-          "auteur": "Nicolas Schaller",
-          "citation": "Ce film devrait être remboursé par la Sécurité sociale. Mieux, il donne enfin du sens à cette si sotte expression."
-        },
-        {
-          "titre_presse": "La Septième Obsession",
-          "note": 4.0,
-          "auteur": "David Ezan",
-          "citation": "Voilà sans doute la part magique d’un film tourné tout entier vers le futur, dont chaque minute est comme volée à l’angoisse des temps présents."
-        },
-        {
-          "titre_presse": "La Voix du Nord",
-          "note": 4.0,
-          "auteur": "Christophe Caron",
-          "citation": "On a le droit de regarder sa montre, d’être par exemple désarçonné par cet exposé inopiné sur le capitalisme nuisible, mais on sera aussitôt happé par des fulgurances rivalisant de beauté et de douceur. Aussi pure que le cristal, l’amitié entre ces deux femmes tend vers un seul message : prenons soin les uns des autres."
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 4.0,
-          "auteur": "Barbara Théate",
-          "citation": "Sans jamais verser dans le pathos, cette chronique quasi philosophique aborde des thèmes aussi graves que douloureux (la fin de vie, la maladie, le deuil) avec une humanité jamais feinte et franchement réconfortante."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 4.0,
-          "auteur": "Nicolas Marcadé",
-          "citation": "À Paris, Ryûsuke Hamaguchi invente la possibilité d’un film à la radicalité caressante, à la douceur extrémiste - un attentat contre le spectateur prenant la forme d’un massage de pieds. À prendre ou à laisser, mais assurément à expérimenter."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 4.0,
-          "auteur": "Sandra Onana",
-          "citation": "Un mélodrame thérapeutique qui révèle une profonde mélancolie."
-        },
-        {
-          "titre_presse": "Marie Claire",
-          "note": 4.0,
-          "auteur": "Emily Barnett",
-          "citation": "Un conte enveloppant et salutaire."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 4.0,
-          "auteur": "Thierry Chèze",
-          "citation": "Primé à Cannes via ses deux magistrales interprètes, le nouveau film du réalisateur de « Drive My Car » parle de fin de vie avec une poésie lumineuse renversante."
-        },
-        {
-          "titre_presse": "Paris Match",
-          "note": 4.0,
-          "auteur": "Yannick Vely",
-          "citation": "Ryusuke Hamaguchi réussit avec brio son passage par le cinéma français avec un film poétique et puissant."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 4.0,
-          "auteur": "Thomas Baurez",
-          "citation": "Pour arriver à cet hédonisme sénior absolument revigorant, il aura fallu intégrer la logique d’un film à cheval entre Lelouch et Bourdieu où les bons sentiments se lovent dans une conscience politique aigüe du monde. Surprenant on vous dit."
-        },
-        {
-          "titre_presse": "Sud Ouest",
-          "note": 4.0,
-          "auteur": "Julien Rousset",
-          "citation": "Un film exigeant et profond sur l’art de prendre soin des autres."
-        },
-        {
-          "titre_presse": "Télé 7 Jours",
-          "note": 4.0,
-          "auteur": "François Léger",
-          "citation": "\"Soudain\" est un film ample et chaleureux, un éloge de la bienveillance jamais mièvre, capable de vous toucher en plein cœur."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 4.0,
-          "auteur": "Jacques Morice",
-          "citation": "Le réalisateur japonais nous offre un film hors norme poignant, loin de tout mélodrame car tourné vers la vie."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 4.0,
-          "auteur": "Gérard Crespo",
-          "citation": "Une œuvre digne dans tous les sens du terme, qui transcende son sujet sociétal par une réflexion subtile et une mise en scène à la fois lyrique et sobre, maîtrisée de bout en bout."
-        },
-        {
-          "titre_presse": "La Tribune Dimanche",
-          "note": 3.0,
-          "auteur": "Charlotte Langrand",
-          "citation": "Un dialogue intense, ponctué de moments de grande beauté, qui donne à réfléchir sur la mort et sur ce qu’il restera de notre passage sur terre."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 3.0,
-          "auteur": "Françoise Dargent",
-          "citation": "Le film de Ryusuke Hamaguchi (Drive My Car) n’échappe pas ainsi à un certain didactisme qui peut se révéler fastidieux quand on assiste plusieurs fois à une séquence de massages de pieds collectifs ou à un cours sur tableau Velleda expliquant les méfaits du capitalisme."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 3.0,
-          "auteur": "Catherine Balle",
-          "citation": "Au milieu de ces démonstrations, le réalisateur glisse quelques scènes magiques. Comme cette séance de massages de pieds qui vire à la « partouze » podale. C’est drôle, très beau. Et enfin, le film s’adresse à nos sensations et à nos émotions. Dommage que « Soudain », sur 3h15, ne compte pas davantage de moments comme celui-ci, pleins de « cinématude »."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000024105/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 2049
     }
   },
   {
@@ -6038,7 +6022,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-25802/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.5,
-      "nb_notes_spectateurs": 84010
+      "nb_notes_spectateurs": 84020
     }
   },
   {
@@ -6097,7 +6081,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-25803/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.4,
-      "nb_notes_spectateurs": 79183
+      "nb_notes_spectateurs": 79189
     }
   },
   {
@@ -6131,32 +6115,6 @@
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-46946/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
       "nb_notes_spectateurs": 158
-    }
-  },
-  {
-    "titre": "Talking to Men Who Have Sex",
-    "annee": 2026,
-    "duree_minutes": 87,
-    "realisateurs": [
-      "Marie Mc Court"
-    ],
-    "synopsis": "Dans l’intimité de leurs chambres, une réalisatrice écoute des hommes de sa génération lui parler de sexe. À mesure qu’ils se racontent, elle cherche à saisir comment la violence peut s’immiscer dans nos sexualités, souvent sans même qu’on s’en aperçoive.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6ea964e2-d42e-41df-94ea-9a7ac219c54e.png",
-    "seances": [
-      {
-        "heure": "29/12 10:45",
-        "cinema": "Palace"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000054913",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000054913/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000054913/critiques/spectateurs/",
-      "note_moyenne_spectateurs": null,
-      "nb_notes_spectateurs": null
     }
   },
   {
@@ -6372,10 +6330,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c2af65a8-e6bb-4e1d-9c97-ce2c7c8df655.jpg",
     "seances": [
       {
-        "heure": "28/12 20:00",
-        "cinema": "Cinematek"
-      },
-      {
         "heure": "02/01 18:00",
         "cinema": "Cinematek"
       }
@@ -6392,10 +6346,6 @@
     "synopsis": "La première fois que le danseur de claquettes la rencontre, il lui déchire sa robe, mais il sait aussitôt qu’il veut la revoir. Les choses seraient bien plus simples s’il savait que son ami, l’avocat, s’occupe de son divorce.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9c908741-4849-4680-be3d-c02b593f7e98.jpg",
     "seances": [
-      {
-        "heure": "28/12 18:00",
-        "cinema": "Cinematek"
-      },
       {
         "heure": "31/12 18:00",
         "cinema": "Cinematek"
@@ -6424,6 +6374,10 @@
     "seances": [
       {
         "heure": "29/12 21:30",
+        "cinema": "Cinematek"
+      },
+      {
+        "heure": "04/01 19:00",
         "cinema": "Cinematek"
       }
     ],
@@ -6466,7 +6420,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-2402/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 39628
+      "nb_notes_spectateurs": 39632
     }
   },
   {
@@ -6479,10 +6433,6 @@
     "synopsis": "Harry est le dernier pickpocket de New York. Les temps sont durs, mais un jour la chance tourne : il dérobe une mystérieuse clef USB qu’il revend à prix d’or. Mais ce précieux butin appartient à une organisation criminelle impitoyable prête à tout pour le récupérer. Harry n’a que quelques heures pour retrouver la clef, et la restituer.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
-      {
-        "heure": "29/12 12:30",
-        "cinema": "Aventure"
-      },
       {
         "heure": "30/12 16:30",
         "cinema": "Aventure"
@@ -6501,6 +6451,14 @@
       },
       {
         "heure": "03/01 16:30",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 17:10",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "05/01 12:20",
         "cinema": "Aventure"
       }
     ],
@@ -6538,7 +6496,7 @@
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-3510/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.0,
-      "nb_notes_spectateurs": 138
+      "nb_notes_spectateurs": 139
     }
   },
   {
@@ -6721,190 +6679,34 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-3942/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 31408
+      "nb_notes_spectateurs": 31409
     }
   },
   {
-    "titre": "The Yards",
-    "annee": 2000,
-    "duree_minutes": 115,
+    "titre": "Tokyo Godfathers",
+    "annee": 2003,
+    "duree_minutes": 93,
     "realisateurs": [
-      "James Gray"
+      "Satoshi Kon",
+      "Shôgo Furuya"
     ],
-    "synopsis": "Leo, tout juste sorti de prison, espère obtenir un job de Frank, patron de l’Electric Rail Corporation. En attendant, Willy, homme de main de Frank, utilise Leo pour saboter les concurrents - une saga maffieuse, transcendée par un formidable travail sur la lumière.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/6f9c1a43-5f65-4b18-be65-6b0c0b617416.jpg",
+    "synopsis": "La veille de Noël, trois sans-abri vivant dans les rues de Tokyo découvrent un nouveau-né dans les ordures et partent à la recherche de ses parents.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a74a4ac3-ff8c-4d69-84f4-561287400100.jpg",
     "seances": [
       {
-        "heure": "28/12 18:50",
-        "cinema": "Cineflagey"
+        "heure": "03/01 18:20",
+        "cinema": "Galeries"
       }
     ],
     "allocine": {
-      "allocine_id": "25444",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-25444/critiques/presse/",
-      "note_moyenne_presse": 4.1,
-      "nb_critiques_presse": 26,
-      "critiques_presse": [
-        {
-          "titre_presse": "Chronic'art.com",
-          "note": 5.0,
-          "auteur": "Yann Gonzalez",
-          "citation": "Si cette accumulation d'épreuves pourra paraître excessive à certains, elle s'inscrit avec une sombre radicalité dans un désir de dramaturgie pure, débarrassée pour une fois de respirations consensuelles tout juste bonnes à altérer le cycle du malheur."
-        },
-        {
-          "titre_presse": "Cinopsis.com",
-          "note": 5.0,
-          "auteur": "Sylvie Jacquy",
-          "citation": "A l'heure des polars survitaminés, The Yards s'offre le luxe de la lenteur et d'un seul coup de feu comme pour se détacher des plaisirs associés aux films du genre."
-        },
-        {
-          "titre_presse": "Cplanet.com",
-          "note": 5.0,
-          "auteur": "Jean-Luc Brunet et Olivier Pélisson",
-          "citation": "Une galerie de personnages et de performances (non ostentatoires) somptueuse. James Gray nous offre avec son second film d'une maîtrise assez incroyable, un très beau moment de cinéma noir. On en redemande."
-        },
-        {
-          "titre_presse": "FHM",
-          "note": 5.0,
-          "auteur": "Laurent Djian",
-          "citation": "Après l'âpre Little Odessa, James Gray revient avec un polar très haut de gamme, hommage aux plus grands Coppola."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 5.0,
-          "auteur": "Jacques Mandelbaum",
-          "citation": "(...) œuvre à la beauté secrète et à l´envoûtement lancinant (...)"
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 5.0,
-          "auteur": "Olivier De Bruyn",
-          "citation": "Voir la critique sur www.lepoint.fr"
-        },
-        {
-          "titre_presse": "Positif",
-          "note": 5.0,
-          "auteur": "Christian Viviani",
-          "citation": "La construction opératique de l'intrigue, l'influence picturale des cadrages et un extraordinaire casting (...) font de The Yards un des meilleurs films de l'année."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 5.0,
-          "auteur": "Jean-Jacques Bernard",
-          "citation": "Dieu, que le noir est lumineux quand il est bien filmé !"
-        },
-        {
-          "titre_presse": "Aden",
-          "note": 4.0,
-          "auteur": "Philippe Piazzo",
-          "citation": "(...) James Gray se coule dans une forme ultraclassique de film noir, élégant, baigné d'ombres et de crimes feutrés pour mettre à jour ce qui l'intéresse le plus : la violence des rapports familiaux."
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 4.0,
-          "auteur": "Clélia Cohen",
-          "citation": "Comme souvent a ici son importance, le déjà vu étant justement une donnée avec laquelle le film joue, qui enferme ses personnages archétypaux dans une mise en scène carcérale. Ce qui est sans issue pour eux résonne en nous comme une proposition de fidélité de la part de ce beau film familier."
-        },
-        {
-          "titre_presse": "L'Express",
-          "note": 4.0,
-          "auteur": "Jean-Pierre Dufreigne",
-          "citation": "Voir la critique sur www.lexpress.fr"
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 4.0,
-          "auteur": "Vincent Ostria",
-          "citation": "Un bel exercice de style, qui reste très en deçà du premier film mélancolique de James Gray."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "Claude Baignères",
-          "citation": "Voir la critique sur www.lefigaro.fr"
-        },
-        {
-          "titre_presse": "Le Figaro Magazine",
-          "note": 4.0,
-          "auteur": "L.H.",
-          "citation": "La mise en scène est parfaitement maîtrisée, les interprétations sensibles laissent une large place à l'émotion : c'est du grand art."
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 4.0,
-          "auteur": "Stéphanie Belpêche",
-          "citation": "James Gray peint un monde noir, pourri, sans échappatoire possible. James Caan se la joue façon Parrain. Mais la palme revient à Joaquin Phoenix, tout simplement sublime."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 4.0,
-          "auteur": "Pierre Vavasseur",
-          "citation": "(...) une oeuvre qui devrait rester comme l'un des meilleurs films noirs de ces trente dernières années. Il est précis, carré, coupant, costaud. Si c'était un costume, il serait d'une coupe très classique mais cette élégance n'a d'égale que son efficacité."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 4.0,
-          "auteur": "Annie Coppermann",
-          "citation": "Présenté dans des tons sombres, ocres, bruns, qui, dit son auteur, nourri au cinéma européen (...) ce film était peut-être trop ambitieux pour être totalement réussi. A moins qu'il ne soit trop exigeant, et donc austère, pour nos habitudes avides d'un peu plus de spectaculaire..."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 4.0,
-          "auteur": "Olivier Séguret",
-          "citation": "Avec cette capacité brillante qui lui fait affronter le pire en même temps qu'il l'effleure, c'est un modèle de mise en scène que Gray semble construire."
-        },
-        {
-          "titre_presse": "Studio Magazine",
-          "note": 4.0,
-          "auteur": "Jean-Pierre Lavoignat",
-          "citation": "Voir la critique sur www.studiomag.com"
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 4.0,
-          "auteur": "Jacques Morice",
-          "citation": "D'emblée, quelque chose nous dit que The Yards, grand oublié de Cannes, sera un film somptueux. L'un de ceux, plus rares qu'on ne le dit, capables de réconcilier les modernes et les anciens, les américanophiles et, mettons, les amateurs de Visconti."
-        },
-        {
-          "titre_presse": "Urbuz",
-          "note": 4.0,
-          "auteur": "Jean-Philippe Tessé",
-          "citation": "Avec The Yards, James Gray entreprend avec brio une double quête des origines, interroge avec une profonde gravité le rapport à la famille (...), et redonne au cinéma américain ses lettres de noblesse qu'il avait, un temps, semblé perdre."
-        },
-        {
-          "titre_presse": "Ciné Live",
-          "note": 3.0,
-          "auteur": "Philippe Paumier",
-          "citation": "Voir la critique sur www.cinelive.fr"
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 3.0,
-          "auteur": "Pascal Mérigeau",
-          "citation": "La construction même fait courir au film le risque de la dispersion et la confusion et, si la sérénité de la mise en scène accuse le flamboiement des passions, le film semble parfois manquer un peu de nerf."
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 3.0,
-          "auteur": "Serge Kaganski",
-          "citation": "The Yards n'est certainement pas terrassant d'originalité et si James Gray n'est pas Scorsese ou Ferrara, il rejoue certaines gammes connues du cinéma américain avec suffisamment d'élégance et de doigté pour qu'on tende l'oreille."
-        },
-        {
-          "titre_presse": "Repérages",
-          "note": 3.0,
-          "auteur": "Sébastien Ors & Julien Welter",
-          "citation": "On pourra trouver surfaite ou artificielle cette approche atypique d'un milieu qui n'est certes pas aussi romantique dans la réalité (...). Il reste que cette approche funéraire réussit l'exploit de filmer New York sous un jour étrange (...)"
-        },
-        {
-          "titre_presse": "Fluctuat.net",
-          "note": 2.0,
-          "auteur": "Anthony Dufraisse",
-          "citation": "(...) il n'y a aucune progression dans ce film esthétiquement abouti (...) mais vide. Ce vide tient sans doute à une symbolique surchargée. Aussi paradoxal que cela puisse paraître, gagner en complexité n'est pas, loin de là, un gage de réussite."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-25444/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 4803
+      "allocine_id": "55142",
+      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-55142/critiques/presse/",
+      "note_moyenne_presse": null,
+      "nb_critiques_presse": 0,
+      "critiques_presse": [],
+      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-55142/critiques/spectateurs/",
+      "note_moyenne_spectateurs": 4.0,
+      "nb_notes_spectateurs": 1465
     }
   },
   {
@@ -6923,6 +6725,32 @@
       }
     ],
     "allocine": null
+  },
+  {
+    "titre": "Vampyr",
+    "annee": 1932,
+    "duree_minutes": 71,
+    "realisateurs": [
+      "Carl Theodor Dreyer"
+    ],
+    "synopsis": "Un jeune homme, désorienté et profondément marqué par la mort d’un ami proche, se sent attiré par le surnaturel ; un jour, il suit une étrange apparition qui le conduit jusqu’à un manoir mystérieux. Le temps et l’espace semblent y être suspendus. Les deux sœurs qui habitent la demeure vivent sous le poids d’une grave maladie qui frappe l’une d’elles — un mal apparemment causé par la morsure d’un vampire.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/41005a5c-374a-49c1-8d8e-ab19ad973c17.jpg",
+    "seances": [
+      {
+        "heure": "04/01 18:00",
+        "cinema": "Cinematek"
+      }
+    ],
+    "allocine": {
+      "allocine_id": "1000034213",
+      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000034213/critiques/presse/",
+      "note_moyenne_presse": null,
+      "nb_critiques_presse": 0,
+      "critiques_presse": [],
+      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000034213/critiques/spectateurs/",
+      "note_moyenne_spectateurs": null,
+      "nb_notes_spectateurs": null
+    }
   },
   {
     "titre": "Victorin-Hippolyte Jasset",
@@ -6992,6 +6820,10 @@
       {
         "heure": "03/01 21:30",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 21:10",
+        "cinema": "Aventure"
       }
     ],
     "allocine": {
@@ -7015,14 +6847,6 @@
     "synopsis": "Après Banshees of Inisherin, Martin McDonagh enfonce le clou avec cette comédie noire où l’on retrouve son goût des duos mal assortis, ici incarné par les irrésistibles Sam Rockwell et John Malkovich. Quelques jours avant le coup d’État de 1973 au Chili, deux agents de la CIA se retirent sur l’île de Pâques pour méditer sur la moralité de leurs actions.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
-      {
-        "heure": "28/12 19:45",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "29/12 12:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "29/12 20:15",
         "cinema": "Vendôme"
@@ -7269,7 +7093,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-298024/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 3030
+      "nb_notes_spectateurs": 3032
     }
   },
   {
@@ -7283,18 +7107,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
       {
-        "heure": "28/12 15:40",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "28/12 16:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "28/12 21:20",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "29/12 15:30",
         "cinema": "Galeries"
       },
@@ -7307,12 +7119,24 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "30/12 14:40",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "30/12 21:10",
         "cinema": "Aventure"
       },
       {
+        "heure": "31/12 15:10",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "01/01 20:40",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "02/01 11:30",
+        "cinema": "Galeries"
       },
       {
         "heure": "02/01 13:40",
@@ -7321,13 +7145,25 @@
       {
         "heure": "03/01 14:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 14:20",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 15:10",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "04/01 21:10",
+        "cinema": "Aventure"
       }
     ],
     "allocine": {
       "allocine_id": "296439",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-296439/critiques/presse/",
       "note_moyenne_presse": 4.2,
-      "nb_critiques_presse": 29,
+      "nb_critiques_presse": 30,
       "critiques_presse": [
         {
           "titre_presse": "20 Minutes",
@@ -7364,6 +7200,12 @@
           "note": 5.0,
           "auteur": "Olivier Delcroix et Constance Jamet",
           "citation": "Dernier-né du studio Laika, ce conte crépusculaire en stop motion repousse les limites des récits pour enfants. Et constitue une prouesse technique renversante."
+        },
+        {
+          "titre_presse": "Mad Movies",
+          "note": 5.0,
+          "auteur": "Alexandre Poncet",
+          "citation": "Objectivement, jamais un long-métrage en stop motion n’était allé aussi loin, sur le plan technique, bien sûr, mais également en matière de sentiment d’immersion et d’authenticité de performance. Le prodige est indescriptible, l’émotion bien réelle (...)."
         },
         {
           "titre_presse": "Rolling Stone",
@@ -7506,25 +7348,8 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-296439/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.4,
-      "nb_notes_spectateurs": 984
+      "nb_notes_spectateurs": 1007
     }
-  },
-  {
-    "titre": "Xi meng ren sheng (The Puppetmaster)",
-    "annee": 1993,
-    "duree_minutes": 141,
-    "realisateurs": [
-      "Hou Hsiao-hsien"
-    ],
-    "synopsis": "Le maître marionnettiste Li Tien-lu évoque sa vie à Taïwan, sous occupation japonaise, durant la première moitié du XXe siècle.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/44f756c6-6672-4f3a-a783-40127e05d17c.jpg",
-    "seances": [
-      {
-        "heure": "28/12 21:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": null
   },
   {
     "titre": "You Can See Everything",
@@ -7555,8 +7380,16 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "31/12 17:40",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "01/01 15:10",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "01/01 17:25",
+        "cinema": "Galeries"
       },
       {
         "heure": "01/01 18:20",
@@ -7571,12 +7404,20 @@
         "cinema": "Aventure"
       },
       {
+        "heure": "02/01 17:20",
+        "cinema": "Galeries"
+      },
+      {
         "heure": "02/01 18:20",
         "cinema": "Aventure"
       },
       {
         "heure": "03/01 10:00",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "03/01 15:00",
+        "cinema": "Galeries"
       },
       {
         "heure": "03/01 15:10",
@@ -7589,6 +7430,18 @@
       {
         "heure": "04/01 12:20",
         "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 18:00",
+        "cinema": "Aventure"
+      },
+      {
+        "heure": "04/01 20:20",
+        "cinema": "Galeries"
+      },
+      {
+        "heure": "05/01 13:10",
+        "cinema": "Galeries"
       }
     ],
     "allocine": {

@@ -124,9 +124,28 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000004507/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.2,
-      "nb_notes_spectateurs": 75
+      "note_moyenne_spectateurs": 3.1,
+      "nb_notes_spectateurs": 84
     }
+  },
+  {
+    "titre": "Antoine Castille",
+    "annee": 0,
+    "duree_minutes": 44,
+    "realisateurs": [
+      "Antoine Castille",
+      "Joseph-Maurice Remouchamps",
+      "Maurice Lameire"
+    ],
+    "synopsis": "Documentant gestes du travail ou fêtes locales avant Henri Storck, et parfois en compagnie de son collègue Joseph-Maurice Remouchamps, Antoine Castille a livré une œuvre d’ethnographie locale remarquable. Castille fut aussi le caméraman du pédagogue Ovide Decroly et du fameux film de Charles de Keukeleire Combat de boxe. Une œuvre à (re)découvrir absolument. ",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b8affe0f-65d3-4afd-b492-cfd9114c5da8.png",
+    "seances": [
+      {
+        "heure": "07/01 20:00",
+        "cinema": "Cinematek"
+      }
+    ],
+    "allocine": null
   },
   {
     "titre": "Astérix : Le Royaume de Nubie",
@@ -138,10 +157,6 @@
     "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6e4bf2c-d3ac-44b7-9601-5f847c59ce70.jpg",
     "seances": [
-      {
-        "heure": "01/01 13:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "01/01 16:00",
         "cinema": "Le Stockel"
@@ -324,191 +339,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-313265/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 1442
-    }
-  },
-  {
-    "titre": "Avengers : Doomsday",
-    "annee": 2026,
-    "duree_minutes": 150,
-    "realisateurs": [
-      "Anthony Russo",
-      "Joe Russo"
-    ],
-    "synopsis": "Dans \"Avengers: Doomsday\", des héros emblématiques issus de trois univers distincts sont entraînés dans une confrontation inévitable et mortelle, face à une menace existentielle sans précédent, plus redoutable que tout ce qu’ils ont connu jusqu’à présent.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/f2f91907-b1cc-49da-8810-05724ed50f5b.jpg",
-    "seances": [
-      {
-        "heure": "31/12 14:00",
-        "cinema": "Le Stockel"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "269068",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-269068/critiques/presse/",
-      "note_moyenne_presse": 2.4,
-      "nb_critiques_presse": 26,
-      "critiques_presse": [
-        {
-          "titre_presse": "Dernières Nouvelles d'Alsace",
-          "note": 4.0,
-          "auteur": "Thibault Liessi",
-          "citation": "Des événements apocalyptiques que les frères Russo, eux aussi de retour après Avengers : Endgame, mettent en scène de manière assez convaincante, réussissant à tenir un casting étendu en limitant les péripéties annexes, ce qui permet à certains acteurs de tirer leur épingle du jeu (Chris Hemsworth ou Vanessa Kirby en tête)."
-        },
-        {
-          "titre_presse": "Diverto",
-          "note": 4.0,
-          "auteur": "Sébastien Delecroix",
-          "citation": "La saga qui a révolutionné le genre superhéroïque est de retour pour un épique déluge d’action."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 4.0,
-          "auteur": "Thibault Liessi",
-          "citation": "Avengers : Doomsday se révèle convaincant, même si sa fin va prêter le flanc à de nombreux débats."
-        },
-        {
-          "titre_presse": "Le Figaro",
-          "note": 4.0,
-          "auteur": "Olivier Delcroix",
-          "citation": "Anthony et Joe Russo livrent un blockbuster crépusculaire, qui offre un dernier tour de piste aux X-Men, Quatre Fantastique et Avengers face à l’inexpugnable méchant incarné par un impérial Robert Downey Jr."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 4.0,
-          "auteur": "Romain Dubois",
-          "citation": "POUR - Une ambitieuse et salutaire synthèse des univers Marvel, capable de relancer une franchise en perte de vitesse tout en renouant avec l’esprit foisonnant des comics."
-        },
-        {
-          "titre_presse": "20 Minutes",
-          "note": 3.0,
-          "auteur": "Caroline Vié",
-          "citation": "Avengers Doomsdays offre une démonstration du pouvoir du fan service tout en révélant les limites. Les fans devraient se délecter devant une œuvre conçue pour leur plaisir et on se réjouit sincèrement pour eux."
-        },
-        {
-          "titre_presse": "La Voix du Nord",
-          "note": 3.0,
-          "auteur": "Christophe Caron",
-          "citation": "À la peine ces dernières années, l’univers cinématographique Marvel tente de se relancer avec un giga-diptyque dont la première partie, « Avengers : Doomsday », oppose une kyrielle de super-héros à Doctor Doom, nouvel antagoniste. Il y a à prendre et à laisser, dans cette mission sauvetage, en attendant la suite."
-        },
-        {
-          "titre_presse": "Le Journal du Geek",
-          "note": 3.0,
-          "auteur": "Julie Hay",
-          "citation": "Prendre des risques, ça ne paie pas toujours. Avengers : Doomsday n’est pas le blockbuster miraculeux qu’on espérait. La fin du monde chez Marvel ressemble surtout à la fin d’un règne des superhéros au cinéma. Robert Downey Jr sauve ce film où règne le chaos."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 3.0,
-          "auteur": "Renaud Baronian",
-          "citation": "Si le très attendu nouveau Marvel en met plein la vue, il épuise par une surenchère de concepts et de héros présents à l’écran."
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 3.0,
-          "auteur": "Bruno Deruisseau",
-          "citation": "Le film détourne cette figure de tech mogul qu’incarnait Tony Stark et qui avait été comparée à une personnalité réel comme Elon Musk pour en faire une sortie de Magicien d’Oz, de sorcier fasciste, de variations sur le mythe de Raspoutine."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 3.0,
-          "auteur": "Andrès Godefroy",
-          "citation": "Robert Downey Jr revient en force dans la peau du célèbre Docteur Doom. Entre retrouvailles et surprises, l’intrigue ravira, à coup sûr, les fans de la première heure."
-        },
-        {
-          "titre_presse": "Critikat.com",
-          "note": 2.0,
-          "auteur": "Josué Morel",
-          "citation": "La sortie de Doomsday, qui opère dès sa première séquence une jonction directe avec le début de la vague de films de super-héros dans les années 2000 (X-Men et Spider-Man), permet de mesurer ce que le genre a perdu au fil du développement de « l’univers étendu » Marvel."
-        },
-        {
-          "titre_presse": "Ecran Large",
-          "note": 2.0,
-          "auteur": "Alexandre Janowiak",
-          "citation": "Avengers : Doomsday raconte, presque malgré lui, pourquoi le MCU doit s’auto-détruire pour espérer renaître de ses cendres. Dommage qu’il le fasse si mal."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 2.0,
-          "auteur": "Arnaud Sagnard",
-          "citation": "Très attendu, le nouveau volet de la franchise « Avengers » déçoit. En rassemblant des super-héros peu convaincants face à un nouveau méchant, le film des frères Russo s’épuise en vain perdant au passage toute substance."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 2.0,
-          "auteur": "Jacques Mandelbaum",
-          "citation": "Embouteillage de super-héros dans l’univers Marvel."
-        },
-        {
-          "titre_presse": "Les Echos",
-          "note": 2.0,
-          "auteur": "Chloé Caye",
-          "citation": "Un cocktail d'accumulation de caméos et d'effets spéciaux qui peine à masquer les limites d'une franchise enlisée dans ses propres mécanismes."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 2.0,
-          "auteur": "Simon Hoareau",
-          "citation": "Annoncé comme un film événement, \"Avengers : Doomsday\" devait tourner la page du multivers Marvel. Mais c’est compter sans les frères Russo qui, à défaut de faire du cinéma, préfèrent instrumentaliser la nostalgie et cultiver une esthétique algorithmique."
-        },
-        {
-          "titre_presse": "Paris Match",
-          "note": 2.0,
-          "auteur": "Christophe Carrière",
-          "citation": "« Exaspérément impressionnant ». Cela peut être pris comme un compliment tant la débauche visuelle dépasse l’entendement, mais également comme un reproche tant la surenchère d’effets spéciaux et de sons fatigue les yeux et casse la tête."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 2.0,
-          "auteur": "Augustin Pietron-Locatelli",
-          "citation": "Bien que spectaculaire et rythmé, le trente-neuvième opus de l’univers Marvel souffre d’une promo monstre qui a éventé ses principales révélations et d’un scénario bourratif."
-        },
-        {
-          "titre_presse": "Abus de Ciné",
-          "note": 1.0,
-          "auteur": "Ray Lamaj",
-          "citation": "Il n’y a tellement rien qui va dans cet objet audiovisuel, qu’on se demande quoi dire et dans quel ordre. […] \"Avengers : Doomsday\" est le pire film \"Avengers\" et l’un des pires du MCU, preuve que la fatalité finit par toucher tout le monde."
-        },
-        {
-          "titre_presse": "GQ",
-          "note": 1.0,
-          "auteur": "Adam Sanchez",
-          "citation": "Un blockbuster indigent qui concentre tous les pires aspects du MCU et les étale fièrement au visage du spectateur."
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 1.0,
-          "auteur": "Cyprien Caddeo",
-          "citation": "Pensé avant tout pour les fans les moins regardants de la franchise, le dernier-né de Marvel laisse entrevoir ce que donnerait, esthétiquement, une industrie du cinéma post-humaine, confiée à une intelligence artificielle."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 1.0,
-          "auteur": "Yaël Djender",
-          "citation": "Des retrouvailles artificielles aux effets spéciaux hideux, le nouveau blockbuster des frères Russo pousse tous les travers de cet univers partagé à son paroxysme. On a mal à notre Marvel."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 1.0,
-          "auteur": "Jérémy Piette",
-          "citation": "Marvel sort un énième opus avec ses super-héros bankable, piloté par les frères Russo, où les mondes et les époques s’entremêlent à outrance. Un crash cosmique."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 1.0,
-          "auteur": "La rédaction",
-          "citation": "Sept ans après Endgame, Marvel sacrifie son propre héritage sur l'autel du fan service et du box-office avec le retour de Robert Downey Jr. et Chris Evans."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 1.0,
-          "auteur": "Victoire Marin",
-          "citation": "CONTRE - Loin d’être un renouveau pour Marvel, Avengers Doomsday est l’ultime constat d’échec : une preuve de l’impossibilité à se renouveler quand l’appât du gain est l’unique moteur de la création."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-269068/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.0,
-      "nb_notes_spectateurs": 5595
+      "nb_notes_spectateurs": 1475
     }
   },
   {
@@ -691,8 +522,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-269068/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.0,
-      "nb_notes_spectateurs": 5595
+      "note_moyenne_spectateurs": 2.9,
+      "nb_notes_spectateurs": 5689
     }
   },
   {
@@ -708,6 +539,23 @@
       {
         "heure": "05/01 18:45",
         "cinema": "Vendôme"
+      }
+    ],
+    "allocine": null
+  },
+  {
+    "titre": "Best of 2026 - Hamnet",
+    "annee": 2026,
+    "duree_minutes": 126,
+    "realisateurs": [
+      "Chloé Zhao"
+    ],
+    "synopsis": "En 1596, William Shakespeare et sa femme Agnes doivent faire face à la mort de leur fils Hamnet, à seulement 11 ans.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b44b48fa-48fb-475b-926f-a867d8dff082.jpg",
+    "seances": [
+      {
+        "heure": "07/01 18:30",
+        "cinema": "Galeries"
       }
     ],
     "allocine": null
@@ -764,6 +612,23 @@
     "allocine": null
   },
   {
+    "titre": "Best of 2026 - Teenage Sex and Death at Camp Miasma",
+    "annee": 2026,
+    "duree_minutes": 0,
+    "realisateurs": [
+      "Jane Schoenbrun"
+    ],
+    "synopsis": "Jane Schoenbrun, cinéaste queer propulsée icône de la communauté LGBTQIA+, passe la vitesse supérieure avec ce film meta et déjanté. Une jeune cinéaste est embauchée pour réaliser la suite d’une franchise de slasher et tente de retrouver sa star originelle. S'ensuit un glissement dans un univers fantasmagorique sanglant dans lequel peur et sexualité marchent main dans la main, pour notre plus grand plaisir.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/25e423d7-5f5d-4e8f-8f14-b258b80ebf96.jpg",
+    "seances": [
+      {
+        "heure": "07/01 20:45",
+        "cinema": "Cinema RITCS"
+      }
+    ],
+    "allocine": null
+  },
+  {
     "titre": "Billie, à la croisée des mondes",
     "annee": 2026,
     "duree_minutes": 109,
@@ -774,22 +639,6 @@
     "synopsis": "Dans \"Billie, à la croisée des mondes\" Billie, une adolescente impulsive et anticonformiste, découvre qu’elle possède de mystérieux pouvoirs magiques. Lorsque ceux-ci se libèrent de façon inattendue, elle est entraînée dans une aventure spectaculaire qui l’emmène de sa banlieue jusqu’à Hexe, un vaste monde peuplé de sorcières. Billie est alors contrainte de faire équipe avec sa mère prudente, Alice. En perçant des secrets de famille longtemps enfouis, elles découvrent des révélations qui pourraient changer à jamais le monde des sorcières.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2678dcee-9ae6-4952-9aad-fd56e50dbdb2.jpg",
     "seances": [
-      {
-        "heure": "01/01 13:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "01/01 13:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "01/01 13:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "01/01 13:45",
-        "cinema": "Le Stockel"
-      },
       {
         "heure": "02/01 13:00",
         "cinema": "Vendôme"
@@ -958,7 +807,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-312529/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 1033
+      "nb_notes_spectateurs": 1058
     }
   },
   {
@@ -971,22 +820,6 @@
     "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1f6d21f4-86b6-486f-a529-31d8b477e40e.jpg",
     "seances": [
-      {
-        "heure": "31/12 14:00",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "31/12 16:20",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "01/01 12:55",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "01/01 13:40",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "02/01 13:40",
         "cinema": "Vendôme"
@@ -1173,7 +1006,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-319971/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 154
+      "nb_notes_spectateurs": 159
     }
   },
   {
@@ -1338,10 +1171,6 @@
     "affiche_url": null,
     "seances": [
       {
-        "heure": "31/12 15:30",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "01/01 15:30",
         "cinema": "Aventure"
       },
@@ -1402,14 +1231,6 @@
     "synopsis": "Un organisateur de soirées new-yorkais, adepte de la fête, voit son mode de vie trépidant bouleversé par l'arrivée d'un fils de 10 ans dont il ignorait l'existence.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
-      {
-        "heure": "01/01 13:00",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "01/01 13:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "01/01 18:00",
         "cinema": "Vendôme"
@@ -1686,7 +1507,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000036932/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 2613
+      "nb_notes_spectateurs": 2625
     }
   },
   {
@@ -1963,26 +1784,8 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000017168/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 1258
+      "nb_notes_spectateurs": 1259
     }
-  },
-  {
-    "titre": "Desmetcolor IV",
-    "annee": 0,
-    "duree_minutes": 89,
-    "realisateurs": [
-      "Mario Caserini",
-      "Mario Almirante"
-    ],
-    "synopsis": "Dans La statua di carne, un comte tombe amoureux d’une femme qui ressemble à sa fiancée décédée. Ce mélodrame italien à la fois réaliste et hyperbolique met en scène Italia Almirante-Manzini dans un double rôle. Le film est accompagné d’autres restaurations en couleurs du laboratoire Desmet : courtes fictions historiques et comiques italiennes, film de voyage colonial et petit générique de fin. ",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9cdd6507-8f89-4bf1-aaaa-811d73859e96.png",
-    "seances": [
-      {
-        "heure": "31/12 16:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": null
   },
   {
     "titre": "Du Fioul dans les artères",
@@ -1994,10 +1797,6 @@
     "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
-      {
-        "heure": "31/12 16:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "01/01 19:00",
         "cinema": "Palace"
@@ -2224,7 +2023,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-302095/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 1240
+      "nb_notes_spectateurs": 1248
     }
   },
   {
@@ -2237,14 +2036,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d2eaa71b-817b-4028-a27b-e7e09baf7a46.jpg",
     "seances": [
-      {
-        "heure": "31/12 17:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "31/12 21:00",
-        "cinema": "Galeries"
-      },
       {
         "heure": "01/01 18:20",
         "cinema": "Galeries"
@@ -2297,8 +2088,8 @@
     "allocine": {
       "allocine_id": "324508",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-324508/critiques/presse/",
-      "note_moyenne_presse": 3.9,
-      "nb_critiques_presse": 34,
+      "note_moyenne_presse": 4.0,
+      "nb_critiques_presse": 35,
       "critiques_presse": [
         {
           "titre_presse": "Dernières Nouvelles d'Alsace",
@@ -2359,6 +2150,12 @@
           "note": 5.0,
           "auteur": "Cédric Delelée",
           "citation": "Denis Villeneuve conclut sa relecture de Frank Herbert par une odyssée guerrière d’une puissance de feu dévastatrice emportée par un souffle romanesque sans pareil. De l’art de faire d’un blockbuster un classique du cinéma de SF... et du cinéma tout court."
+        },
+        {
+          "titre_presse": "Positif",
+          "note": 5.0,
+          "auteur": "Jean-Dominique Nuttens",
+          "citation": "D’abord prévue pour être un diptyque, l’adaptation de la plus célèbre saga littéraire de science-fiction est devenue une trilogie grâce à son triomphe public. Ce nouvel et dernier opus donne sa pleine cohérence à une épopée futuriste, sensible, sombre et splendide qui nous parle d’aujourd’hui."
         },
         {
           "titre_presse": "Télé 7 Jours",
@@ -2507,7 +2304,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-324508/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 5612
+      "nb_notes_spectateurs": 5790
     }
   },
   {
@@ -2518,18 +2315,6 @@
     "synopsis": "La famille de Gheorghius, roumano-norvégienne, profondément religieuse et conservatrice, s'installe dans un village au bout d'un fjord en Norvège. Bien que le couple élève ses cinq enfants selon les principes et les valeurs de la Bible, il tisse des liens étroits avec ses nouveaux voisins. Mais lorsqu’un jour Elia, l’aînée des enfants Gheorghiu, se présente à l’école couverte de bleus, l’alerte est donnée et la communauté villageoise se retourne complètement contre le mode d’éducation traditionnel des parents…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
     "seances": [
-      {
-        "heure": "31/12 15:40",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "31/12 17:50",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "31/12 18:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "01/01 15:00",
         "cinema": "Cineflagey"
@@ -2860,7 +2645,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-188280/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 4060
+      "nb_notes_spectateurs": 4072
     }
   },
   {
@@ -3149,7 +2934,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000002678/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 1557
+      "nb_notes_spectateurs": 1639
     }
   },
   {
@@ -3502,7 +3287,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-310112/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 2932
+      "nb_notes_spectateurs": 2934
     }
   },
   {
@@ -3589,7 +3374,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-274111/critiques/spectateurs/",
       "note_moyenne_spectateurs": 2.9,
-      "nb_notes_spectateurs": 751
+      "nb_notes_spectateurs": 797
     }
   },
   {
@@ -3676,7 +3461,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-274111/critiques/spectateurs/",
       "note_moyenne_spectateurs": 2.9,
-      "nb_notes_spectateurs": 751
+      "nb_notes_spectateurs": 797
     }
   },
   {
@@ -3689,10 +3474,6 @@
     "synopsis": "Un paléontologue pragmatique visite un parc à thème presque complet sur une île d'Amérique centrale et est chargé de protéger un couple d'enfants après qu'une panne d'électricité a entraîné la fuite des dinosaures clonés du parc.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a187d625-8634-4231-93e3-83d6e5f9ce2f.jpeg",
     "seances": [
-      {
-        "heure": "31/12 17:15",
-        "cinema": "Cinematek"
-      },
       {
         "heure": "03/01 19:15",
         "cinema": "Cinematek"
@@ -3761,7 +3542,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-8488/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 74905
+      "nb_notes_spectateurs": 74909
     }
   },
   {
@@ -3837,10 +3618,6 @@
     "synopsis": "Un groupe de lycéens français, en voyage scolaire, sont à Naples dans le but de visiter les ruines de Pompéi, mais ils éprouvent, l'un après l'autre, le désir et la colère en découvrant des corps pétrifiés par le Vésuve en 79.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b784e532-f313-4e4b-ba00-a4dd7fea2c42.jpg",
     "seances": [
-      {
-        "heure": "31/12 17:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "01/01 17:45",
         "cinema": "Cineflagey"
@@ -4099,7 +3876,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-318225/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 2721
+      "nb_notes_spectateurs": 2728
     }
   },
   {
@@ -4113,22 +3890,6 @@
     "synopsis": "Espagne, 1932, 1937, 2017. À trois époques différentes, trois hommes vivent leur homosexualité dans une société qui ne leur laisse pas toujours la même liberté. Leurs histoires se répondent à travers le temps, liées par la douleur, le désir et la mémoire. Inspiré d’une œuvre inachevée de Federico García Lorca, le film en prolonge l’univers dans une fresque queer, romanesque et poétique où les époques se confondent et les amours que l’Histoire a voulu effacer continuent de résonner. Un film incontournable de Los Javis, figures majeures du cinéma queer espagnol contemporain.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/11b4ebb7-fa7a-4938-864c-bb0a4e7d2244.jpeg",
     "seances": [
-      {
-        "heure": "31/12 14:15",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "31/12 15:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "31/12 20:45",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "01/01 13:00",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "01/01 15:00",
         "cinema": "Palace"
@@ -4152,6 +3913,10 @@
       {
         "heure": "01/01 20:45",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "01/01 20:50",
+        "cinema": "Palace"
       },
       {
         "heure": "02/01 12:15",
@@ -4535,7 +4300,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000024810/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 1929
+      "nb_notes_spectateurs": 2017
     }
   },
   {
@@ -4548,10 +4313,6 @@
     "synopsis": "Le Corset raconte l’enfance de Christophe, 11 ans, qui grandit dans une ferme de Beauce ; enfance marquée par les difficultés agricoles et l’autorité d’un père taiseux. Sujet à de constantes chutes à cause de sa scoliose, il est contraint de porter un corset orthopédique, véritable carcan qui entrave son corps autant que son quotidien. Entre incompréhension familiale et solitude, le jeune garçon développe un imaginaire puissant : s’il ne peut plus pencher, c’est le monde autour de lui qu’il fait basculer. À travers la musique, la découverte de l’orgue et sa rencontre avec Clara, Christophe apprivoise peu à peu sa différence et trouve un nouvel élan.  \n\nPorté par une animation traditionnelle à l’aquarelle et à l’encre de Chine, le film mêle poésie, réalisme et émotion dans un récit intime et universel, ponctué de pointes d’humour délicates et inattendues. Le film est un classique instantané qui épate par l’intelligence de sa narration, la finesse de ses personnages et son visuel d’une beauté rare.   ",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/5da452fd-3048-41fb-83b3-0c4894821ec2.jpg",
     "seances": [
-      {
-        "heure": "31/12 14:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "02/01 14:00",
         "cinema": "Palace"
@@ -4573,26 +4334,6 @@
     "synopsis": "1943. Les Nazis occupent la Belgique et confisquent le quotidien national Le Soir à ses propriétaires pour en faire leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir. Le même papier, le même titre, le même format, mais truffé d'articles ridiculisant l'occupant ? Ceci est la folle aventure et l'histoire vraie du faux numéro d’un vrai journal…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
-      {
-        "heure": "31/12 15:10",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "31/12 16:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "31/12 16:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "31/12 18:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "01/01 13:00",
-        "cinema": "Aventure"
-      },
       {
         "heure": "01/01 14:45",
         "cinema": "Galeries"
@@ -4734,6 +4475,10 @@
       {
         "heure": "02/01 19:30",
         "cinema": "Cinematek"
+      },
+      {
+        "heure": "07/01 19:00",
+        "cinema": "Cinematek"
       }
     ],
     "allocine": {
@@ -4744,7 +4489,7 @@
       "critiques_presse": [],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-239/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.5,
-      "nb_notes_spectateurs": 6760
+      "nb_notes_spectateurs": 6761
     }
   },
   {
@@ -4757,14 +4502,6 @@
     "synopsis": "À l’approche des fêtes et au cœur de l’hiver, Ernest et Célestine nous entraînent dans une série d’aventures tendres, drôles et poétiques. Entre paysages enneigés, préparatifs de Noël, rencontres inattendues et moments de partage, les deux inséparables amis découvrent que la magie de cette saison se cache souvent dans les petites choses du quotidien. Au fil de six histoires pleines de douceur, ils célèbrent l’amitié, la solidarité et l’émerveillement.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
-      {
-        "heure": "31/12 14:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "01/01 13:10",
-        "cinema": "Palace"
-      },
       {
         "heure": "01/01 15:35",
         "cinema": "Vendôme"
@@ -4845,7 +4582,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000041096/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.0,
-      "nb_notes_spectateurs": 40
+      "nb_notes_spectateurs": 41
     }
   },
   {
@@ -5331,7 +5068,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000022205/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 1727
+      "nb_notes_spectateurs": 1729
     }
   },
   {
@@ -5383,10 +5120,6 @@
     "synopsis": "Deux pré-adolescents ont vécu un événement surnaturel, qui plus tard influence leurs vies. L’un devient un prostitué se lançant dans une vie d’aventures sexuelles, tandis que l’autre se recule dans le fantasme d’un enlèvement extraterrestre. Le style brutal de sincérité d’Araki, dans un film bouleversant qui traite de front l’impact considérable dont les gens apprennent à gérer un passé douloureux et les défenses qu’ils ont construites pour protéger des secrets potentiellement dévastateurs.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/505dcc1f-6329-4bae-bb0c-4ccf21ee776a.jpg",
     "seances": [
-      {
-        "heure": "01/01 13:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "02/01 11:00",
         "cinema": "Palace"
@@ -5551,7 +5284,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-59125/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.0,
-      "nb_notes_spectateurs": 6294
+      "nb_notes_spectateurs": 6296
     }
   },
   {
@@ -5836,7 +5569,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000014559/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 3032
+      "nb_notes_spectateurs": 3053
     }
   },
   {
@@ -6092,14 +5825,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d38e0cb9-0872-4e14-a49a-917752ed054b.jpeg",
     "seances": [
       {
-        "heure": "01/01 13:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "01/01 13:00",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "02/01 12:20",
         "cinema": "Aventure"
       },
@@ -6129,63 +5854,6 @@
       }
     ],
     "allocine": null
-  },
-  {
-    "titre": "Some Like It Hot",
-    "annee": 1959,
-    "duree_minutes": 121,
-    "realisateurs": [
-      "Billy Wilder"
-    ],
-    "synopsis": "Après que deux musiciens masculins ont été témoins d'une attaque de la mafia, ils fuient l'État à bord d'un groupe entièrement féminin déguisé en femme, mais d'autres complications surviennent.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/4653a982-3faa-4d8b-ab5e-f04cf006a7ae.jpg",
-    "seances": [
-      {
-        "heure": "31/12 15:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "26186",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-26186/critiques/presse/",
-      "note_moyenne_presse": 3.2,
-      "nb_critiques_presse": 5,
-      "critiques_presse": [
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 5.0,
-          "auteur": "Jacques Doniol-Valcroze",
-          "citation": "J’ai trouvé ce film fin, subtil, aigu, séduisant, admirablement dirigé et réalisé… N°101 -Novembre 1959"
-        },
-        {
-          "titre_presse": "Positif",
-          "note": 5.0,
-          "auteur": "Yves Alix",
-          "citation": "(…) la dernière pirouette, la plus audacieuse, pour faire redoubler les rires, met le film entier cul par-dessus tête. N°336 - février 1989"
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 4.0,
-          "auteur": "Samuel Lachize",
-          "citation": "Billy Wilder enfile de gros sabots et entre délibérément dans un magazine de porcelaine, pour tout casser, ce qui fait beaucoup rire. 03/10/1959"
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 1.0,
-          "auteur": "Yvonne Baby",
-          "citation": "Billy Wilder s’est borné à régler habilement les vieux ressorts d’une mécanique à effets sans craindre les situations équivoques, le comique de boulevard, le mauvais goût et les pires clichés. 20/09/1959"
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 1.0,
-          "auteur": "Jeander",
-          "citation": "A vouloir trop « chauffer » le spectateur on finit par faire claquer sa « résistance ». (…) Nous avons échappé au court-circuit d’extrême justesse. 05/10/1959"
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-26186/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 13484
-    }
   },
   {
     "titre": "Soudain (All of a Sudden)",
@@ -6449,7 +6117,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000024105/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 2063
+      "nb_notes_spectateurs": 2065
     }
   },
   {
@@ -6538,7 +6206,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-25803/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.4,
-      "nb_notes_spectateurs": 79192
+      "nb_notes_spectateurs": 79209
     }
   },
   {
@@ -6815,31 +6483,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-48371/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.8,
-      "nb_notes_spectateurs": 28225
-    }
-  },
-  {
-    "titre": "The Debut",
-    "annee": null,
-    "duree_minutes": null,
-    "realisateurs": null,
-    "synopsis": null,
-    "affiche_url": null,
-    "seances": [
-      {
-        "heure": "31/12 20:30",
-        "cinema": "Palace"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000015811",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000015811/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000015811/critiques/spectateurs/",
-      "note_moyenne_spectateurs": null,
-      "nb_notes_spectateurs": null
+      "nb_notes_spectateurs": 28230
     }
   },
   {
@@ -6859,32 +6503,6 @@
       }
     ],
     "allocine": null
-  },
-  {
-    "titre": "The Gay Divorcee",
-    "annee": 1934,
-    "duree_minutes": 104,
-    "realisateurs": [
-      "Mark Sandrich"
-    ],
-    "synopsis": "La première fois que le danseur de claquettes la rencontre, il lui déchire sa robe, mais il sait aussitôt qu’il veut la revoir. Les choses seraient bien plus simples s’il savait que son ami, l’avocat, s’occupe de son divorce.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/9c908741-4849-4680-be3d-c02b593f7e98.jpg",
-    "seances": [
-      {
-        "heure": "31/12 18:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1093",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1093/critiques/presse/",
-      "note_moyenne_presse": null,
-      "nb_critiques_presse": 0,
-      "critiques_presse": [],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1093/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.5,
-      "nb_notes_spectateurs": 59
-    }
   },
   {
     "titre": "The Name of the Rose",
@@ -6940,7 +6558,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-2402/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 39635
+      "nb_notes_spectateurs": 39638
     }
   },
   {
@@ -6953,10 +6571,6 @@
     "synopsis": "Harry est le dernier pickpocket de New York. Les temps sont durs, mais un jour la chance tourne : il dérobe une mystérieuse clef USB qu’il revend à prix d’or. Mais ce précieux butin appartient à une organisation criminelle impitoyable prête à tout pour le récupérer. Harry n’a que quelques heures pour retrouver la clef, et la restituer.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
-      {
-        "heure": "01/01 14:20",
-        "cinema": "Aventure"
-      },
       {
         "heure": "02/01 12:10",
         "cinema": "Aventure"
@@ -6982,7 +6596,7 @@
       "allocine_id": "1000022811",
       "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000022811/critiques/presse/",
       "note_moyenne_presse": 3.7,
-      "nb_critiques_presse": 23,
+      "nb_critiques_presse": 24,
       "critiques_presse": [
         {
           "titre_presse": "Télé 2 semaines",
@@ -7043,6 +6657,12 @@
           "note": 4.0,
           "auteur": "Stéphanie Belpêche",
           "citation": "De tous les plans, John Turturro joue un escroc qui détrousse avec finesse et élégance dans ce polar captivant, au charme fou et poignant (...)."
+        },
+        {
+          "titre_presse": "Le Point",
+          "note": 4.0,
+          "auteur": "Florence Colombani",
+          "citation": "Et l’on savoure le plaisir de redécouvrir New York dans ses contradictions, sa dureté… et surtout son irréductible poésie."
         },
         {
           "titre_presse": "Libération",
@@ -7124,8 +6744,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000022811/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 146
+      "note_moyenne_spectateurs": 3.7,
+      "nb_notes_spectateurs": 210
     }
   },
   {
@@ -7498,6 +7118,10 @@
       {
         "heure": "04/01 18:00",
         "cinema": "Cinematek"
+      },
+      {
+        "heure": "07/01 18:00",
+        "cinema": "Cinematek"
       }
     ],
     "allocine": {
@@ -7606,14 +7230,6 @@
     "synopsis": "Après Banshees of Inisherin, Martin McDonagh enfonce le clou avec cette comédie noire où l’on retrouve son goût des duos mal assortis, ici incarné par les irrésistibles Sam Rockwell et John Malkovich. Quelques jours avant le coup d’État de 1973 au Chili, deux agents de la CIA se retirent sur l’île de Pâques pour méditer sur la moralité de leurs actions.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
-      {
-        "heure": "31/12 14:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "01/01 13:10",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "01/01 16:00",
         "cinema": "Aventure"
@@ -7904,7 +7520,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-298024/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 3077
+      "nb_notes_spectateurs": 3082
     }
   },
   {
@@ -7917,14 +7533,6 @@
     "synopsis": "Lorsque Mac, nourrisson et petit frère de Prue McKeel, est enlevé et emmené dans la forêt par une horde de corbeaux, elle et son camarade de classe Curtis doivent affronter leurs peurs et faire tout ce qu’ils peuvent pour le ramener chez lui avant qu’il ne soit trop tard.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
-      {
-        "heure": "31/12 15:10",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "31/12 16:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "01/01 16:00",
         "cinema": "Palace"
@@ -8155,7 +7763,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-296439/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.4,
-      "nb_notes_spectateurs": 1099
+      "nb_notes_spectateurs": 1139
     }
   },
   {
@@ -8183,26 +7791,6 @@
     "synopsis": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/39ddceef-1ccb-4486-ab27-bbe0bb022d2c.jpg",
     "seances": [
-      {
-        "heure": "31/12 15:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "31/12 15:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "31/12 15:45",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "31/12 17:40",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "01/01 13:00",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "01/01 14:35",
         "cinema": "Palace"
@@ -8580,7 +8168,7 @@
           "titre_presse": "Positif",
           "note": 4.0,
           "auteur": "Christophe Chabert",
-          "citation": "Face à Elizabeth Holmes, condamnée à 11 ans de prison pour escroquerie, Nathan Fiedler tente de lui arracher une introuvable vérité, en déployant des procédés relevant du documentaire comme de la fiction. Film théorique, oui, mais hautement addictif."
+          "citation": "L’acteur-cinéaste déploie des procédés qui relèvent du documentaire comme de la fiction. Film théorique, oui, mais hautement addictif."
         },
         {
           "titre_presse": "Rolling Stone",
@@ -8657,7 +8245,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000051707/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 383
+      "nb_notes_spectateurs": 514
     }
   }
 ]

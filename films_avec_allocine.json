@@ -1,134 +1,5 @@
 [
   {
-    "titre": "Angry Birds : La grande envolée",
-    "annee": 2026,
-    "duree_minutes": 98,
-    "realisateurs": [
-      "John Rice"
-    ],
-    "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/3f78b0b0-7171-4ce4-a82d-1ddf86053461.jpg",
-    "seances": [
-      {
-        "heure": "02/01 12:30",
-        "cinema": "Le Stockel"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "1000004507",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-1000004507/critiques/presse/",
-      "note_moyenne_presse": 2.7,
-      "nb_critiques_presse": 17,
-      "critiques_presse": [
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 4.0,
-          "auteur": "Stéphanie Belpêche",
-          "citation": "Un volet intime et spectaculaire, plein d’humour et d’énergie, qui va régaler toute la famille pour les fêtes."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 4.0,
-          "auteur": "Renaud Baronian",
-          "citation": "Hilarant, ce nouveau long-métrage animé met le paquet sur les situations farfelues et les dialogues comiques hard-core."
-        },
-        {
-          "titre_presse": "Public",
-          "note": 4.0,
-          "auteur": "La rédaction",
-          "citation": "Entre péripéties rocambolesques, humour et tendresse, cette nouvelle comédie d’animation promet de faire rire petits et grands."
-        },
-        {
-          "titre_presse": "Télé 2 semaines",
-          "note": 4.0,
-          "auteur": "Thomas Robert",
-          "citation": "Bourré d’humour et de références pop, ce troisième volet est un régal pour toute la famille."
-        },
-        {
-          "titre_presse": "Télé Loisirs",
-          "note": 4.0,
-          "auteur": "Thomas Robert",
-          "citation": "Bourré d’humour et de références pop, ce troisième volet de la saga Angry Birds est un régal pour toute la famille."
-        },
-        {
-          "titre_presse": "Voici",
-          "note": 4.0,
-          "auteur": "La Rédaction",
-          "citation": "Si l'histoire est un peu attendue, le film est assez rythmé et gorgé de gags pour que les plus jeunes passent un bon moment."
-        },
-        {
-          "titre_presse": "Version Femina",
-          "note": 3.0,
-          "auteur": "Hadrien Machart",
-          "citation": "Ce film d’animation repose sur un langage, un humour, une émotion et un rythme faits pour séduire les petits dès 6 ans. Et ça fonctionne !"
-        },
-        {
-          "titre_presse": "Abus de Ciné",
-          "note": 2.0,
-          "auteur": "Olivier Bachelard",
-          "citation": "Un film d'animation qui ne parvient pas à se démarquer d'autres productions sur la famille."
-        },
-        {
-          "titre_presse": "Dernières Nouvelles d'Alsace",
-          "note": 2.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "(...) une intrigue qui ne casse toujours pas trois pattes à un oiseau et se contente d’un arc narratif sommaire, paraissant balancé à coups de lance-pierres comme dans le jeu."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 2.0,
-          "auteur": "Nathalie Chifflet",
-          "citation": "Rien de très inattendu, ni de très original, ni de très corrosif : il manque à ce troisième \"Angry Birds\", qui en met plein la vue et sans répit, une grande envolée d’inspiration."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 2.0,
-          "auteur": "Pauline Croquet",
-          "citation": "Reste que si le film n’est pas entièrement désagréable et prête à sourire, le scénario fait du rase-mottes."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 2.0,
-          "auteur": "Simon Hoareau",
-          "citation": "Avec son programme survolté et ininterrompu de gags poussifs et d’idées paresseuses, le troisième volet des aventures filmiques des Angry Birds multiplie les écrans de fumée, mais échoue à dissimuler, tant sa vacuité narrative que sa médiocrité visuelle."
-        },
-        {
-          "titre_presse": "Nice-Matin",
-          "note": 2.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Un film d’animation générique, donc, et très hystérique, où tout se perd dans un brouhaha constant censé donner du punch, mais épuisant sur la durée."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 2.0,
-          "auteur": "Thierry Chèze",
-          "citation": "Les plus petits se régaleront, tandis que les parents décrocheront devant une intrigue convenue."
-        },
-        {
-          "titre_presse": "Première",
-          "note": 2.0,
-          "auteur": "Anne Lenoir",
-          "citation": "Dommage que les couleurs, parfois un peu criardes, et une intrigue très prévisible finissent par lasser les plus âgés."
-        },
-        {
-          "titre_presse": "Sud Ouest",
-          "note": 2.0,
-          "auteur": "Cédric Coppola",
-          "citation": "Un propos vu et revu dans le monde de l’animation… et traité de manière générique dans un brouhaha constant, forcément épuisant."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 1.0,
-          "auteur": "Adèle Buijtenhuijs",
-          "citation": "Un troisième opus d’animation raté."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000004507/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.1,
-      "nb_notes_spectateurs": 84
-    }
-  },
-  {
     "titre": "Antoine Castille",
     "annee": 0,
     "duree_minutes": 44,
@@ -157,10 +28,6 @@
     "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6e4bf2c-d3ac-44b7-9601-5f847c59ce70.jpg",
     "seances": [
-      {
-        "heure": "01/01 16:00",
-        "cinema": "Le Stockel"
-      },
       {
         "heure": "02/01 13:50",
         "cinema": "Aventure"
@@ -339,7 +206,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-313265/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 1475
+      "nb_notes_spectateurs": 1496
     }
   },
   {
@@ -523,7 +390,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-269068/critiques/spectateurs/",
       "note_moyenne_spectateurs": 2.9,
-      "nb_notes_spectateurs": 5689
+      "nb_notes_spectateurs": 5829
     }
   },
   {
@@ -807,7 +674,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-312529/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.6,
-      "nb_notes_spectateurs": 1058
+      "nb_notes_spectateurs": 1075
     }
   },
   {
@@ -1171,14 +1038,6 @@
     "affiche_url": null,
     "seances": [
       {
-        "heure": "01/01 15:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "01/01 18:10",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "02/01 15:30",
         "cinema": "Aventure"
       },
@@ -1231,10 +1090,6 @@
     "synopsis": "Un organisateur de soirées new-yorkais, adepte de la fête, voit son mode de vie trépidant bouleversé par l'arrivée d'un fils de 10 ans dont il ignorait l'existence.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/486cbe3a-3552-48a1-a946-a9986e1cc17a.jpg",
     "seances": [
-      {
-        "heure": "01/01 18:00",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "02/01 15:20",
         "cinema": "Galeries"
@@ -1507,7 +1362,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000036932/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 2625
+      "nb_notes_spectateurs": 2653
     }
   },
   {
@@ -1520,10 +1375,6 @@
     "synopsis": "Pierre, un jeune soldat belge, souhaite faire ses preuves sur le champ de bataille durant la Première Guerre mondiale. À l’arrière du front, il rencontre Francis, chargé de trouver un moyen de remonter le moral des troupes.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c79e0d56-5081-4797-beda-2b31048a397d.jpg",
     "seances": [
-      {
-        "heure": "01/01 18:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "02/01 15:45",
         "cinema": "Palace"
@@ -1798,10 +1649,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0b92f2f9-84e0-4c21-b43f-34ddc4440267.jpg",
     "seances": [
       {
-        "heure": "01/01 19:00",
-        "cinema": "Palace"
-      },
-      {
         "heure": "02/01 21:30",
         "cinema": "Palace"
       },
@@ -2036,22 +1883,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d2eaa71b-817b-4028-a27b-e7e09baf7a46.jpg",
     "seances": [
-      {
-        "heure": "01/01 18:20",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "01/01 20:30",
-        "cinema": "Le Stockel"
-      },
-      {
-        "heure": "01/01 20:50",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "01/01 21:15",
-        "cinema": "Palace"
-      },
       {
         "heure": "02/01 18:00",
         "cinema": "Aventure"
@@ -2304,7 +2135,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-324508/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 5790
+      "nb_notes_spectateurs": 6013
     }
   },
   {
@@ -2315,22 +2146,6 @@
     "synopsis": "La famille de Gheorghius, roumano-norvégienne, profondément religieuse et conservatrice, s'installe dans un village au bout d'un fjord en Norvège. Bien que le couple élève ses cinq enfants selon les principes et les valeurs de la Bible, il tisse des liens étroits avec ses nouveaux voisins. Mais lorsqu’un jour Elia, l’aînée des enfants Gheorghiu, se présente à l’école couverte de bleus, l’alerte est donnée et la communauté villageoise se retourne complètement contre le mode d’éducation traditionnel des parents…",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1d0da8f2-f886-42b7-a0c4-619cc71cb2cf.jpg",
     "seances": [
-      {
-        "heure": "01/01 15:00",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "01/01 15:30",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "01/01 15:35",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "01/01 15:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "02/01 15:35",
         "cinema": "Vendôme"
@@ -2645,7 +2460,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-188280/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 4072
+      "nb_notes_spectateurs": 4085
     }
   },
   {
@@ -2684,10 +2499,6 @@
     "synopsis": "Sylvester Stallone, jeune acteur fauché, écrit un scénario qu’un grand studio de cinéma veut lui acheter. Mais le comédien refuse de le vendre à moins de pouvoir jouer le rôle principal. Confronté à des refus à chaque étape, Stallone mise tout sur lui-même et s'obstine à vouloir incarner le personnage qui finira par changer le cours de sa vie à jamais – celui de Rocky Balboa.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/99d6bc9d-2036-4ddb-a9b9-216f00812572.jpg",
     "seances": [
-      {
-        "heure": "01/01 21:25",
-        "cinema": "Vendôme"
-      },
       {
         "heure": "02/01 21:20",
         "cinema": "Aventure"
@@ -2934,7 +2745,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000002678/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 1639
+      "nb_notes_spectateurs": 1768
     }
   },
   {
@@ -3374,94 +3185,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-274111/critiques/spectateurs/",
       "note_moyenne_spectateurs": 2.9,
-      "nb_notes_spectateurs": 797
-    }
-  },
-  {
-    "titre": "Jumanji: Open World",
-    "annee": 2026,
-    "duree_minutes": 126,
-    "realisateurs": [
-      "Jake Kasdan"
-    ],
-    "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/4c5e14da-35f0-42db-b669-42c8facb11ac.jpg",
-    "seances": [
-      {
-        "heure": "01/01 17:55",
-        "cinema": "Le Stockel"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "274111",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-274111/critiques/presse/",
-      "note_moyenne_presse": 3.0,
-      "nb_critiques_presse": 10,
-      "critiques_presse": [
-        {
-          "titre_presse": "Le Journal du Geek",
-          "note": 4.0,
-          "auteur": "Elisa Rahouadj",
-          "citation": "Le chaos promis est finalement plus sage que prévu, mais on ne boude pas le plaisir de retrouver une vraie bonne comédie de Noël au pied du sapin cette année. Une belle conclusion pour une saga qui aura eu le mérite de tout donner."
-        },
-        {
-          "titre_presse": "Le Parisien",
-          "note": 4.0,
-          "auteur": "Catherine Balle",
-          "citation": "Un peu long (2h01) mais réjouissant, ce dernier volet n’oublie pas de glisser au passage quelques petites leçons de morale."
-        },
-        {
-          "titre_presse": "Public",
-          "note": 4.0,
-          "auteur": "La rédaction",
-          "citation": "Entre situations rocambolesques, action spectaculaire et humour déjanté, cette ultime aventure promet de faire vibrer les salles pendant les vacances de Noël !"
-        },
-        {
-          "titre_presse": "20 Minutes",
-          "note": 3.0,
-          "auteur": "Caroline Vié",
-          "citation": "Tous les comédiens grimacent tant et plus et certains changements d’avatars ne sont pas des plus heureux. On concède à tout le monde le mérite d’avoir tenté de se renouveler."
-        },
-        {
-          "titre_presse": "Dernières Nouvelles d'Alsace",
-          "note": 3.0,
-          "auteur": "Thibault Liessi",
-          "citation": "Un film d’action certes drôle et divertissant, mais rarement mémorable."
-        },
-        {
-          "titre_presse": "Le Dauphiné Libéré",
-          "note": 3.0,
-          "auteur": "Thibault Liessi",
-          "citation": "Troisième et ultime volet du \"Jumanji\" version jeu vidéo, \"Bienvenue dans notre monde\" est certes drôle et divertissant, mais rarement mémorable."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 3.0,
-          "auteur": "Jérémy Piette",
-          "citation": "Malgré une intrigue insignifiante, l’ultime opus de la saga au milieu de la jungle, porté par un génial Dwayne Johnson, se révèle malin et joyeusement bouffon."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 3.0,
-          "auteur": "Augustin Pietron-Locatelli",
-          "citation": "Sans renouveler aucunement la formule, ce “Jumanji” nouveau (le 4ᵉ, en comptant celui de Robin Williams) amuse toujours autant en tant que film d’aventures familial à l’ancienne."
-        },
-        {
-          "titre_presse": "Ecran Large",
-          "note": 2.0,
-          "auteur": "Antoine Desrues",
-          "citation": "Après cette trilogie sans idées et l’horrible \"Red One\", il s’agirait d’arrêter de donner du boulot à Jake Kasdan, qui nous a suffisamment prouvé ne pas avoir le talent de son père Lawrence."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 1.0,
-          "auteur": "Nicolas Sintes",
-          "citation": "Ce dernier opus de Jumanji gâche sa troisième vie, et un peu de la nôtre, dans un « divertissement » bas de gamme, bavard, à l’humour lourdingue et à l’action insipide."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-274111/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 2.9,
-      "nb_notes_spectateurs": 797
+      "nb_notes_spectateurs": 849
     }
   },
   {
@@ -3546,69 +3270,6 @@
     }
   },
   {
-    "titre": "L'incroyable Noël de Shaun le mouton",
-    "annee": 2023,
-    "duree_minutes": 52,
-    "realisateurs": [
-      "Steve Cox"
-    ],
-    "synopsis": "Un programme de 2 courts métrages :\nJoyeux Noël, Timmy ! (22 min)\nShaun le mouton, L’échappée de Noël (30 min)\n\nCette année, Noël devrait être parfait ! Sauf qu’avec Shaun et son troupeau d’amis rien ne se passe jamais comme prévu… Les joyeux préparatifs se transforment rapidement en une mission quasi impossible : entre les guirlandes tyroliennes, les paquets cadeaux surprises et les enfants pas vraiment sages, ça ne va pas être une mince affaire de réunir tout le monde autour du sapin. Prêts pour une course poursuite en traineau ? À vos marques, prêts, moutonnez !",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/82d4f379-602d-4cb5-b988-8b52d76cfba0.jpg",
-    "seances": [
-      {
-        "heure": "02/01 11:00",
-        "cinema": "Galeries"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "308778",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-308778/critiques/presse/",
-      "note_moyenne_presse": 3.8,
-      "nb_critiques_presse": 6,
-      "critiques_presse": [
-        {
-          "titre_presse": "Le Parisien",
-          "note": 5.0,
-          "auteur": "Renaud Baronian",
-          "citation": "En réunissant deux anciens courts-métrages du studio d’animation britannique Aardman, ce programme pour les plus jeunes offre, en avance et dès ce mercredi en salles, le plus drôle des films de Noël."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 4.0,
-          "auteur": "Xavier Leherpeur",
-          "citation": "Une recette unique composée de folies scénaristiques et de cascades visuelles jusqu’à l’ultime image de ce cartoon revigorant d’humour absurde. En complément de programme, « Joyeux Noël Timmy », où le neveu de Shaun a commandé au bonhomme rouge un tricycle. Mais sa lettre n’est pas partie… Catastrophe !"
-        },
-        {
-          "titre_presse": "Télé Loisirs",
-          "note": 4.0,
-          "auteur": "Camille Brun",
-          "citation": "Très drôle, le film égratigne le monde égoïste des influenceurs."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 4.0,
-          "auteur": "Cécile Mury",
-          "citation": "Dans ce calendrier de l’avent coloré, rien ne manque au tableau de saison : neige, sapins, cadeaux, guirlandes, quiproquos et péripéties drôles et douces, pour enchanter les petits spectateurs."
-        },
-        {
-          "titre_presse": "Le Journal du Dimanche",
-          "note": 3.0,
-          "auteur": "Stéphanie Belpêche",
-          "citation": "Amusant, tendre et inventif."
-        },
-        {
-          "titre_presse": "Les Fiches du Cinéma",
-          "note": 3.0,
-          "auteur": "Valentine Verhague",
-          "citation": "À l’occasion de Noël, le studio Aardman sort de son chapeau de nouvelles aventures pour Shaun et sa famille. Bien qu’inégal, ce programme bénéficie, dans sa deuxième partie, d’une belle inventivité visuelle, au service d’un récit rocambolesque et ludique."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-308778/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.4,
-      "nb_notes_spectateurs": 79
-    }
-  },
-  {
     "titre": "La Gradiva",
     "annee": 2026,
     "duree_minutes": 145,
@@ -3618,14 +3279,6 @@
     "synopsis": "Un groupe de lycéens français, en voyage scolaire, sont à Naples dans le but de visiter les ruines de Pompéi, mais ils éprouvent, l'un après l'autre, le désir et la colère en découvrant des corps pétrifiés par le Vésuve en 79.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/b784e532-f313-4e4b-ba00-a4dd7fea2c42.jpg",
     "seances": [
-      {
-        "heure": "01/01 17:45",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "01/01 21:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "02/01 17:30",
         "cinema": "Palace"
@@ -3891,38 +3544,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/11b4ebb7-fa7a-4938-864c-bb0a4e7d2244.jpeg",
     "seances": [
       {
-        "heure": "01/01 15:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "01/01 16:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "01/01 18:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "01/01 19:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "01/01 20:30",
-        "cinema": "Cineflagey"
-      },
-      {
-        "heure": "01/01 20:45",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "01/01 20:50",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "02/01 12:15",
-        "cinema": "Galeries"
-      },
-      {
         "heure": "02/01 13:00",
         "cinema": "Vendôme"
       },
@@ -3951,6 +3572,10 @@
         "cinema": "Galeries"
       },
       {
+        "heure": "02/01 20:45",
+        "cinema": "Palace"
+      },
+      {
         "heure": "03/01 13:00",
         "cinema": "Vendôme"
       },
@@ -3973,6 +3598,10 @@
       {
         "heure": "03/01 19:45",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "03/01 21:00",
+        "cinema": "Palace"
       },
       {
         "heure": "04/01 11:30",
@@ -4003,6 +3632,10 @@
         "cinema": "Galeries"
       },
       {
+        "heure": "04/01 21:00",
+        "cinema": "Palace"
+      },
+      {
         "heure": "05/01 12:00",
         "cinema": "Galeries"
       },
@@ -4025,6 +3658,10 @@
       {
         "heure": "05/01 20:50",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "05/01 20:50",
+        "cinema": "Palace"
       }
     ],
     "allocine": {
@@ -4335,22 +3972,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/10262d1c-de29-45c0-8bbc-94d937514636.jpg",
     "seances": [
       {
-        "heure": "01/01 14:45",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "01/01 15:15",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "01/01 18:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "01/01 19:30",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "02/01 14:40",
         "cinema": "Galeries"
       },
@@ -4502,18 +4123,6 @@
     "synopsis": "À l’approche des fêtes et au cœur de l’hiver, Ernest et Célestine nous entraînent dans une série d’aventures tendres, drôles et poétiques. Entre paysages enneigés, préparatifs de Noël, rencontres inattendues et moments de partage, les deux inséparables amis découvrent que la magie de cette saison se cache souvent dans les petites choses du quotidien. Au fil de six histoires pleines de douceur, ils célèbrent l’amitié, la solidarité et l’émerveillement.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e4cf7911-4e72-4392-a41d-a8e9337c9f4f.jpg",
     "seances": [
-      {
-        "heure": "01/01 15:35",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "02/01 10:10",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "02/01 10:45",
-        "cinema": "Palace"
-      },
       {
         "heure": "02/01 15:25",
         "cinema": "Vendôme"
@@ -4803,10 +4412,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/c994b689-87d6-47a0-ac19-6f467f02ecb6.jpg",
     "seances": [
       {
-        "heure": "01/01 20:35",
-        "cinema": "Vendôme"
-      },
-      {
         "heure": "02/01 13:00",
         "cinema": "Palace"
       },
@@ -5083,10 +4688,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1c2ec0f5-5f27-4e30-b46a-f4d2e26ecb87.jpg",
     "seances": [
       {
-        "heure": "02/01 10:10",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "02/01 16:50",
         "cinema": "Vendôme"
       },
@@ -5120,10 +4721,6 @@
     "synopsis": "Deux pré-adolescents ont vécu un événement surnaturel, qui plus tard influence leurs vies. L’un devient un prostitué se lançant dans une vie d’aventures sexuelles, tandis que l’autre se recule dans le fantasme d’un enlèvement extraterrestre. Le style brutal de sincérité d’Araki, dans un film bouleversant qui traite de front l’impact considérable dont les gens apprennent à gérer un passé douloureux et les défenses qu’ils ont construites pour protéger des secrets potentiellement dévastateurs.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/505dcc1f-6329-4bae-bb0c-4ccf21ee776a.jpg",
     "seances": [
-      {
-        "heure": "02/01 11:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "03/01 21:25",
         "cinema": "Palace"
@@ -5569,7 +5166,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000014559/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.9,
-      "nb_notes_spectateurs": 3053
+      "nb_notes_spectateurs": 3088
     }
   },
   {
@@ -5610,10 +5207,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/bdcc9dd4-1ac2-4a61-a2fa-fe1dca96f134.png",
     "seances": [
       {
-        "heure": "01/01 18:00",
-        "cinema": "Cinematek"
-      },
-      {
         "heure": "05/01 20:00",
         "cinema": "Cinematek"
       }
@@ -5628,10 +5221,6 @@
     "synopsis": "",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/21f9f8a5-c5a3-463a-a7a2-4dfb3e466f53.jpeg",
     "seances": [
-      {
-        "heure": "02/01 10:00",
-        "cinema": "Galeries"
-      },
       {
         "heure": "03/01 10:00",
         "cinema": "Galeries"
@@ -5825,14 +5414,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d38e0cb9-0872-4e14-a49a-917752ed054b.jpeg",
     "seances": [
       {
-        "heure": "02/01 12:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "02/01 12:20",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "03/01 12:30",
         "cinema": "Aventure"
       },
@@ -5865,10 +5446,6 @@
     "synopsis": "Directrice d’un établissement pour personnes âgées, Marie-Lou s’efforce d’instaurer une philosophie de prise en charge innovante, fondée sur l’écoute et le respect de la dignité des résidents, malgré les résistances d’une partie de son personnel. Sa rencontre avec Mari, une metteuse en scène japonaise confrontée à un cancer, va profondément infléchir son parcours. En nouant une amitié profonde et solidaire, les deux femmes unissent leurs forces dans un combat commun : rendre possible ce qui semblait impossible.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/1906f8b3-ad2f-4726-8b9e-de349bde70c6.jpg",
     "seances": [
-      {
-        "heure": "02/01 10:30",
-        "cinema": "Palace"
-      },
       {
         "heure": "03/01 10:30",
         "cinema": "Palace"
@@ -6210,39 +5787,6 @@
     }
   },
   {
-    "titre": "Sullivan's Travels",
-    "annee": 1940,
-    "duree_minutes": 90,
-    "realisateurs": [
-      "Preston Sturges"
-    ],
-    "synopsis": "Un réalisateur hollywoodien à succès en a assez de ne tourner que des comédies légères et décide de créer un chef-d’œuvre profond sur la pauvreté et la souffrance humaine. Le seul problème : il n’a jamais connu de vrais problèmes dans sa vie. Il décide donc de parcourir le monde, déguisé en vagabond, pour découvrir la dure réalité de la « vraie vie ».",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/d21354a7-9588-4539-bc54-3e72dc0c7507.jpg",
-    "seances": [
-      {
-        "heure": "01/01 20:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "46946",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-46946/critiques/presse/",
-      "note_moyenne_presse": 4.0,
-      "nb_critiques_presse": 1,
-      "critiques_presse": [
-        {
-          "titre_presse": "Critikat.com",
-          "note": 4.0,
-          "auteur": "Ariane Beauvillard",
-          "citation": "Il est assez rafraîchissant, il faut l'avouer encore aujourd'hui, de voir une telle critique du réalisme à tout rompre condamné à la facticité, et de percevoir une telle générosité chez un réalisateur davantage fasciné par les effets bénéfiques du cinéma que par son vain rôle de miroir social."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-46946/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.1,
-      "nb_notes_spectateurs": 158
-    }
-  },
-  {
     "titre": "Talking to Men Who Have Sex",
     "annee": 2026,
     "duree_minutes": 87,
@@ -6284,207 +5828,6 @@
       }
     ],
     "allocine": null
-  },
-  {
-    "titre": "The Aviator",
-    "annee": 2004,
-    "duree_minutes": 169,
-    "realisateurs": [
-      "Martin Scorsese"
-    ],
-    "synopsis": "Le film retrace l’histoire vraie du réalisateur et constructeur aéronautique Howard Hughes. Animé par une fascination pour les avions, Hughes cherche constamment, dès les années 1930, à repousser les limites dans ce domaine. Parallèlement, il noue des relations amoureuses avec des légendes d’Hollywood, Katharine Hepburn et Ava Gardner, tout en étant de plus en plus en proie à sa phobie des microbes.",
-    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/0c2da03f-a7a1-41c2-a038-30478875faec.jpg",
-    "seances": [
-      {
-        "heure": "01/01 19:00",
-        "cinema": "Cinematek"
-      }
-    ],
-    "allocine": {
-      "allocine_id": "48371",
-      "allocine_url_presse": "https://www.allocine.fr/film/fichefilm-48371/critiques/presse/",
-      "note_moyenne_presse": 4.0,
-      "nb_critiques_presse": 29,
-      "critiques_presse": [
-        {
-          "titre_presse": "Ciné Live",
-          "note": 5.0,
-          "auteur": "Marc Toullec",
-          "citation": "Voir la critique sur www.cinelive.fr"
-        },
-        {
-          "titre_presse": "Elle",
-          "note": 5.0,
-          "auteur": "Elisabeth Quin",
-          "citation": "Grand film euphorisant, train électrique virtuose charriant des images de synthèse et une reconstitution munificente du vieil Hollywood aussi dépravé que puritain (...)."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 5.0,
-          "auteur": "François Forestier",
-          "citation": "Scorsese donne des chef-d'oeuvres, dont cet \"Aviator\" magnifique et emporté (...)."
-        },
-        {
-          "titre_presse": "Le Figaroscope",
-          "note": 5.0,
-          "auteur": "Marie-Noëlle TRANCHANT",
-          "citation": "Avec la maestria qu'on lui connaît, Scorsese conjugue le glamour hollywoodien, la fascination pour le jusqu'au-boutisme éclatant des pilotes et pour le rêve américain, l'isolement et la destruction intérieure de son héros, dans une fresque étourdissante."
-        },
-        {
-          "titre_presse": "Le Monde",
-          "note": 5.0,
-          "auteur": "Florence Colombani",
-          "citation": "Dans sa première partie, le film a toute la beauté de ces héros fitzgeraldiens, qui traversent la vie comme une fête, avec pour seule angoisse l'approche du petit matin. On peut croire, pour un moment encore, que ce brio suffira au cinéaste, que le film sera l'un des plus légers de son auteur, un divertissement luxueux, une oeuvre de commande réussie, en somme. C'est alors que tout bascule et qu'Aviator rejoint le clan des grands films de Martin Scorsese."
-        },
-        {
-          "titre_presse": "Le Point",
-          "note": 5.0,
-          "auteur": "Olivier De Bruyn",
-          "citation": "Voir la critique sur www.lepoint.fr"
-        },
-        {
-          "titre_presse": "Rolling Stone",
-          "note": 5.0,
-          "auteur": "Sabine Gros La Faige",
-          "citation": "Audacieux et glamour, Aviator a le souffle épique d'une production hollywoodienne (...) mais conserve une dimension humaine dans ce portrait dramatique d'un homme rongé par ses démons. (...) Casting parfait, narration maîtrisée de bout en bout et brio visuel: préparez-vous pour trois heures de vol qui passeront à la vitesse de l'éclair."
-        },
-        {
-          "titre_presse": "Studio Magazine",
-          "note": 5.0,
-          "auteur": "Patrick Fabre",
-          "citation": "Voir la critique sur www.studiomag.com"
-        },
-        {
-          "titre_presse": "TéléCinéObs",
-          "note": 5.0,
-          "auteur": "François Forestier",
-          "citation": "La mise en scène est somptueuse. Et Leonardo DiCaprio, qui ne ressemble en rien à Howard Hughes (...), parvient à donner vie à ce personnage hors du commun. Le film dure deux heures quarante-cinq minutes : il passe comme un éclair. L'un des grands films de cette année."
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 5.0,
-          "auteur": "Pierre Murat",
-          "citation": "Pour Immédiatement, on sent le bonheur du cinéaste d'être aux commandes de cette fresque, de cet immense joujou qui ressemble, en fait, aux avions de Howard Hughes, l'homme dont il raconte la vie. Et l'euphorie de Martin Scorsese est communicative."
-        },
-        {
-          "titre_presse": "Brazil",
-          "note": 4.0,
-          "auteur": "Caroline Vié",
-          "citation": "Il manque juste à Aviator le petit supplément d'âme qui en ferait un grand moment de cinéma. En choisissant de livrer une hagiographie de Hughes, Di Caprio a probablement privé Scorcese de l'espace de liberté nécessaire pour mieux traiter les zones d'ombre du personnage. (...) Aviator n'est qu'un très bon film, alors qu'on rêvait de les voir réussir un classique du 7ème Art..."
-        },
-        {
-          "titre_presse": "Cahiers du Cinéma",
-          "note": 4.0,
-          "auteur": "Emmanuel Burdeau",
-          "citation": "De tous les Scorsese, Aviator [est] le plus calme formellement. Anecdotes, portraits et vignettes défilent sans génie ni fureur (...). Pas de trouvaille ébouriffante de casting, pas non plus de narration en polyphonie off; ni fondus fous, ni sample des tubes de l'époque. Nouveauté zéro à tous ces endroits. Démission ? Sagesse plutôt."
-        },
-        {
-          "titre_presse": "Chronic'art.com",
-          "note": 4.0,
-          "auteur": "Jean-Philippe Tessé",
-          "citation": "Scorsese a désormais intégré ce que son amour du cinéma classique américain lui commandait de viser : une logique de studio. (...) une monumentalité gratouillée par une forme de classicisme un brin lisse. Aviator en est l'illustration : sûrement pas Citizen Kane, auquel on pense évidemment (...), on peut même lui préférer nettement Gangs of New York, plus fiévreux, accrocheur, puissant, moins policé."
-        },
-        {
-          "titre_presse": "L'Express",
-          "note": 4.0,
-          "auteur": "Thierry Gandillot",
-          "citation": "Voir la critique sur www.lexpress.fr"
-        },
-        {
-          "titre_presse": "Les Inrockuptibles",
-          "note": 4.0,
-          "auteur": "Jean-marc Lalanne",
-          "citation": "Avec Howard hughes, Martin Scorsese a trouvé matière à façonner un personnage éminemment scorsesien. Pour une fois, Martin Scorsese s'intéresse davantage à la phase de la névrose qu'à celle de son accomplissement dans la psychose."
-        },
-        {
-          "titre_presse": "Libération",
-          "note": 4.0,
-          "auteur": "Alexis BERNIER",
-          "citation": "Assez rythmé et jubilatoire, le film joue à plein régime du parallèle entre l'aviateur et les avions. (...) Si le film ne traite pas l'effondrement final, il en montre avec justesse les prémices. DiCaprio joue du tic compulsif et de la grimace dégoûtée sans cabotinage, à l'occasion de quelques belles séquences de bouffées délirantes. Le mystère Hughes demeure, en dépit des réponses que le film entend apporter. C'est sans doute mieux ainsi."
-        },
-        {
-          "titre_presse": "MCinéma.com",
-          "note": 4.0,
-          "auteur": "Jean-Christophe Derrien",
-          "citation": "THE AVIATOR ne fait sans doute pas partie des chefs-d'oeuvre du réalisateur des AFFRANCHIS, mais il reste une excellente biographie filmée, riche et foisonnante. (...) Il est porté par un casting irréprochable (...). On peut trouver le film un peu long, peut-être pas assez \" Scorsesien \", mais l'ensemble, avec ses reconstitutions fastueuses et ses scènes aériennes hallucinantes, donne un spectacle réussi. Recommandé."
-        },
-        {
-          "titre_presse": "Ouest France",
-          "note": 4.0,
-          "auteur": "La rédaction",
-          "citation": "Scorsese (...) ne signe pas là son film le plus personnel. Mais avec maîtrise, diversité et brio, il compose un grand spectacle de cinéma hollywoodien, rythmé par un superbe bande-son accents d'époque. Dans le panache de séquences haletantes ou l'élégance d'une nostalgie colorée, toutes les palpitations du cinéma nourrissent un divertissement de haute volée."
-        },
-        {
-          "titre_presse": "Paris Match",
-          "note": 4.0,
-          "auteur": "Alain Spira",
-          "citation": "Le seul reproche que l'on puisse faire à la réalisation, toujours magistrale, c'est son classicisme, qui, parfois, frôle l'académisme."
-        },
-        {
-          "titre_presse": "Télé 7 Jours",
-          "note": 4.0,
-          "auteur": "Gérard Lenne",
-          "citation": "Le tout est magistralement fabriqué, (...) Cate Blanchett et Kate Beckinsale redoublent de séduction (...) dans les rôles de Katharine Hepburn et Ava Gardner."
-        },
-        {
-          "titre_presse": "Zurban",
-          "note": 4.0,
-          "auteur": "Olivier Pélisson",
-          "citation": "Si Aviator n'atteint pas les sommets du cinéaste, il se distingue tout de même comme un passionnant spectacle, brillament maîtrisé."
-        },
-        {
-          "titre_presse": "aVoir-aLire.com",
-          "note": 4.0,
-          "auteur": "Romain Le Vern",
-          "citation": "Scorsese excelle dans la peinture de l'âge d'or hollywoodien (...). Sa virtuosité formelle n'est plus à démontrer et s'exprime ici à des degrés divers et impressionnants (...). Seulement voilà, si l'ensemble (...) atteint des sommets pendant les deux délicieuses premières heures - si on les prend à part, le film frôle la perfection -, la suite s'enlise dans une volonté d'exhaustivité qui provoque l'inverse de l'effet recherché."
-        },
-        {
-          "titre_presse": "Cinéastes",
-          "note": 3.0,
-          "auteur": "boris Jeanne",
-          "citation": "(...) un produit long et filmé sans passion, mais avec suffisamment d'ingrédients (on se retrouve dans la cuisine des studios avec ce \" Marty \") pour rentabiliser l'investissement, à l'échelle du film et à l'échelle du spectateur à qui on en met plein les yeux"
-        },
-        {
-          "titre_presse": "Fluctuat.net",
-          "note": 3.0,
-          "auteur": "Anne-Laure Bell",
-          "citation": "A moins de considérer Scorsese comme définitivement vendu à la cause hollywoodienne, peu de chose relèvent de sa signature. (...) Le scénario linéaire est sans surprises et l'ennuyeux respect chronologique de la vie de Hughes vient parfaire une touche hollywoodienne des plus commerciales. Malgré cette lourdeur (...), Aviator mérite d'être vu."
-        },
-        {
-          "titre_presse": "France Soir",
-          "note": 3.0,
-          "auteur": "Richard Gianorio",
-          "citation": "Mise en scène irréprochablement superbe, interprétation irréprochablement superbe et pourtant...(...) curieusement, à l'écran, Hughes manque de dimension mythique. Est-ce parce que la réalisation trop luxueuse de Scorsese torpille l'histoire ? (...) Aviator laisse sur sa faim en s'arrêtant trop tôt."
-        },
-        {
-          "titre_presse": "L'Humanité",
-          "note": 3.0,
-          "auteur": "Michaël Melinard",
-          "citation": "Certes Aviator bénéficie du talent de Martin Scorsese. La mise en scène somptueuse s'accompagne d'une reconstitution sans faille. (...) Pourtant, cette volonté de ressemblance, poussée à son paroxysme, constitue aussi son principal défaut. Elle nuit à la chair même de l'oeuvre. Scorsese perd de vue l'essentiel et Aviator apparaît alors comme le travail soigné d'un élève extrêmement doué soucieux de faire admirer son savoir-faire."
-        },
-        {
-          "titre_presse": "L'Obs",
-          "note": 3.0,
-          "auteur": "Pascal Mérigeau",
-          "citation": "Le film est plaisant à regarder, on se surprend seulement par moments à y chercher Scorsese, son audace, son énergie (...). Aviator manque de surprise et de folie."
-        },
-        {
-          "titre_presse": "Score",
-          "note": 2.0,
-          "auteur": "Miguelito",
-          "citation": "Passé une première demi-heure bluffante, le film ne décolle jamais. Dans The Aviator, la griffe Scorsese, ce costume rital à l'inégalable allure dont raffolent les spectateurs et les producteurs ricains, ces moments de pure virtuosité stylistique (...) semblent absents ou caricaturaux. (...) Scorcese aurait-il perdu la main ?"
-        },
-        {
-          "titre_presse": "Télérama",
-          "note": 2.0,
-          "auteur": "Jacques Morice",
-          "citation": "Contre. Aviator peine à décoller, bloqué sur le plancher des vaches, empêché par un chargement bien trop lourd d'informations. Manque ici la fulgurance et le vertige qu'appelait ce sujet, davantage destiné à Michael Mann (...), un temps choisi pour le réaliser. On retrouve bien dans le scénario des thèmes chers à Scorsese, mais orchestrés sur un mode tellement démonstratif qu'ils frisent la caricature."
-        }
-      ],
-      "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-48371/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 3.8,
-      "nb_notes_spectateurs": 28230
-    }
   },
   {
     "titre": "The Discovery + Greed",
@@ -6571,10 +5914,6 @@
     "synopsis": "Harry est le dernier pickpocket de New York. Les temps sont durs, mais un jour la chance tourne : il dérobe une mystérieuse clef USB qu’il revend à prix d’or. Mais ce précieux butin appartient à une organisation criminelle impitoyable prête à tout pour le récupérer. Harry n’a que quelques heures pour retrouver la clef, et la restituer.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/e484735b-7141-4493-befc-d6effd721576.jpg",
     "seances": [
-      {
-        "heure": "02/01 12:10",
-        "cinema": "Aventure"
-      },
       {
         "heure": "03/01 16:30",
         "cinema": "Aventure"
@@ -6745,7 +6084,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000022811/critiques/spectateurs/",
       "note_moyenne_spectateurs": 3.7,
-      "nb_notes_spectateurs": 210
+      "nb_notes_spectateurs": 278
     }
   },
   {
@@ -6760,6 +6099,10 @@
     "seances": [
       {
         "heure": "03/01 17:00",
+        "cinema": "Cinematek"
+      },
+      {
+        "heure": "08/01 19:00",
         "cinema": "Cinematek"
       }
     ],
@@ -7091,6 +6434,23 @@
     }
   },
   {
+    "titre": "Tou ze (A Simple Life)",
+    "annee": 2011,
+    "duree_minutes": 118,
+    "realisateurs": [
+      "Ann Hui"
+    ],
+    "synopsis": "Roger est un producteur de cinéma célibataire originaire de Hong Kong. En rentrant chez lui un soir, il découvre que sa gouvernante, Ah Tao, est tombée malade. Cette femme âgée travaille pour sa famille depuis soixante ans et a toujours pris soin de lui. Ah Tao est comme une mère pour Roger, et il souhaite ce qu’il y a de mieux pour elle.",
+    "affiche_url": "https://culturekit-assets.imgix.net/2/assets/a6f733d0-08eb-4c53-b3bc-408d3adc62f3.jpg",
+    "seances": [
+      {
+        "heure": "08/01 20:00",
+        "cinema": "Cinematek"
+      }
+    ],
+    "allocine": null
+  },
+  {
     "titre": "Twin Peaks S02",
     "annee": null,
     "duree_minutes": null,
@@ -7177,18 +6537,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/71b8f905-adb0-4263-9134-f8216739bd27.jpg",
     "seances": [
       {
-        "heure": "01/01 21:20",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "01/01 21:30",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "02/01 10:00",
-        "cinema": "Aventure"
-      },
-      {
         "heure": "02/01 21:30",
         "cinema": "Aventure"
       },
@@ -7230,18 +6578,6 @@
     "synopsis": "Après Banshees of Inisherin, Martin McDonagh enfonce le clou avec cette comédie noire où l’on retrouve son goût des duos mal assortis, ici incarné par les irrésistibles Sam Rockwell et John Malkovich. Quelques jours avant le coup d’État de 1973 au Chili, deux agents de la CIA se retirent sur l’île de Pâques pour méditer sur la moralité de leurs actions.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/2ad88318-694c-4fe9-83fb-00c49d3ef377.jpg",
     "seances": [
-      {
-        "heure": "01/01 16:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "01/01 17:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "01/01 18:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "02/01 13:00",
         "cinema": "Aventure"
@@ -7534,18 +6870,6 @@
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/68214d1d-c6af-4e68-b8f3-fd4b5be0b1c6.jpg",
     "seances": [
       {
-        "heure": "01/01 16:00",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "01/01 20:40",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "02/01 11:30",
-        "cinema": "Galeries"
-      },
-      {
         "heure": "02/01 13:40",
         "cinema": "Aventure"
       },
@@ -7763,7 +7087,7 @@
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-296439/critiques/spectateurs/",
       "note_moyenne_spectateurs": 4.4,
-      "nb_notes_spectateurs": 1139
+      "nb_notes_spectateurs": 1164
     }
   },
   {
@@ -7791,42 +7115,6 @@
     "synopsis": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans.",
     "affiche_url": "https://culturekit-assets.imgix.net/2/assets/39ddceef-1ccb-4486-ab27-bbe0bb022d2c.jpg",
     "seances": [
-      {
-        "heure": "01/01 14:35",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "01/01 15:10",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "01/01 16:30",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "01/01 17:25",
-        "cinema": "Galeries"
-      },
-      {
-        "heure": "01/01 18:20",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "01/01 20:00",
-        "cinema": "Vendôme"
-      },
-      {
-        "heure": "01/01 20:30",
-        "cinema": "Palace"
-      },
-      {
-        "heure": "02/01 10:00",
-        "cinema": "Aventure"
-      },
-      {
-        "heure": "02/01 10:00",
-        "cinema": "Palace"
-      },
       {
         "heure": "02/01 13:00",
         "cinema": "Vendôme"
@@ -7934,6 +7222,10 @@
       {
         "heure": "04/01 20:20",
         "cinema": "Galeries"
+      },
+      {
+        "heure": "05/01 11:35",
+        "cinema": "Palace"
       },
       {
         "heure": "05/01 13:00",
@@ -8244,8 +7536,8 @@
         }
       ],
       "allocine_url_spectateurs": "https://www.allocine.fr/film/fichefilm-1000051707/critiques/spectateurs/",
-      "note_moyenne_spectateurs": 4.3,
-      "nb_notes_spectateurs": 514
+      "note_moyenne_spectateurs": 4.2,
+      "nb_notes_spectateurs": 711
     }
   }
 ]
